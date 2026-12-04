@@ -3,13 +3,13 @@
   "session_date_ist": "2026-12-04",
   "market_close_ist": "2026-12-04 23:55 IST",
   "auto_squareoff_ist": "2026-12-04 23:40 IST",
-  "last_updated_ist": "2026-12-04 17:12 IST",
+  "last_updated_ist": "2026-12-04 17:14 IST",
   "starting_capital": 100000.0,
-  "equity": 99594.0,
+  "equity": 99573.0,
   "cash_inr": 89384.08,
   "margin_used_inr": 10615.92,
   "realized_pnl_inr": 0.0,
-  "unrealized_pnl_inr": -406.0,
+  "unrealized_pnl_inr": -427.0,
   "total_fees_inr": 0.0,
   "peak_equity": 100077.0,
   "max_drawdown_pct": 0.57,
@@ -31,7 +31,7 @@
       "margin_locked_inr": 10615.92,
       "fee_per_lot_inr": 25,
       "entry_inr": 12638.0,
-      "live_inr": 12696.0,
+      "live_inr": 12699.0,
       "best_inr": 12627.0,
       "initial_sl_inr": 12752.98,
       "sl_inr": 12752.98,
@@ -40,7 +40,7 @@
       "atr_inr": 63.88,
       "t1_done": false,
       "breakeven_armed": false,
-      "unrealized_pnl_inr": -406.0,
+      "unrealized_pnl_inr": -427.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-04 15:53 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 34.5, 15m RSI 34.4 | Risk \u20b9805"
@@ -351,6 +351,14 @@
     {
       "time_ist": "2026-12-04 17:12 IST",
       "equity": 99594.0
+    },
+    {
+      "time_ist": "2026-12-04 17:13 IST",
+      "equity": 99615.0
+    },
+    {
+      "time_ist": "2026-12-04 17:14 IST",
+      "equity": 99566.0
     }
   ],
   "decision_logs": [
