@@ -3,19 +3,19 @@
   "session_date_ist": "2026-12-04",
   "market_close_ist": "2026-12-04 23:55 IST",
   "auto_squareoff_ist": "2026-12-04 23:40 IST",
-  "last_updated_ist": "2026-12-04 16:33 IST",
+  "last_updated_ist": "2026-12-04 16:35 IST",
   "starting_capital": 100000.0,
-  "equity": 99937.0,
+  "equity": 99958.0,
   "cash_inr": 89384.08,
   "margin_used_inr": 10615.92,
   "realized_pnl_inr": 0.0,
-  "unrealized_pnl_inr": -63.0,
+  "unrealized_pnl_inr": -42.0,
   "total_fees_inr": 0.0,
   "peak_equity": 100077.0,
   "max_drawdown_pct": 0.15,
   "wins": 0,
   "losses": 0,
-  "macro_regime": "SHOCK_VOLATILITY | VIX +10.83% | DXY +0.22% | USDINR \u20b992.97",
+  "macro_regime": "SHOCK_VOLATILITY | VIX +11.05% | DXY +0.24% | USDINR \u20b992.97",
   "shock_mode": true,
   "open_trades": [
     {
@@ -31,7 +31,7 @@
       "margin_locked_inr": 10615.92,
       "fee_per_lot_inr": 25,
       "entry_inr": 12638.0,
-      "live_inr": 12647.0,
+      "live_inr": 12644.0,
       "best_inr": 12627.0,
       "initial_sl_inr": 12752.98,
       "sl_inr": 12752.98,
@@ -40,7 +40,7 @@
       "atr_inr": 63.88,
       "t1_done": false,
       "breakeven_armed": false,
-      "unrealized_pnl_inr": -63.0,
+      "unrealized_pnl_inr": -42.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-04 15:53 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 34.5, 15m RSI 34.4 | Risk \u20b9805"
@@ -211,6 +211,14 @@
     {
       "time_ist": "2026-12-04 16:33 IST",
       "equity": 99937.0
+    },
+    {
+      "time_ist": "2026-12-04 16:34 IST",
+      "equity": 99937.0
+    },
+    {
+      "time_ist": "2026-12-04 16:35 IST",
+      "equity": 99958.0
     }
   ],
   "decision_logs": [
@@ -333,6 +341,14 @@
     {
       "time_ist": "2026-12-04 16:30 IST",
       "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 56.5, 15m RSI 41.5)."
+    },
+    {
+      "time_ist": "2026-12-04 16:33 IST",
+      "message": "SKIPPED [CRUDEOILM]: Oversold (1H RSI 25.2, 15m RSI 28.6) \u2014 avoiding short-into-bounce trap."
+    },
+    {
+      "time_ist": "2026-12-04 16:33 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 57.3, 15m RSI 44.0)."
     }
   ]
 }
