@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-04 20:50 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +14.30% | DXY -0.16% | USDINR ₹92.96`
+- **Updated:** `2026-12-04 20:53 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +14.90% | DXY -0.14% | USDINR ₹92.96`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹99,020.14`** (🔴 **Net P&L:** `-₹979.86` / `-0.98%` | **Fees Paid:** `₹175.00`)
 
 ## Live Green/Red P&L Ticker
@@ -27,6 +27,10 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹979.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-04 20:53 IST]** CAPITAL PROTECTED (₹99,020.14 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-04 20:53 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 56.0, 15m RSI 55.9).
+- **[2026-12-04 20:53 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 60.0, 15m RSI 71.0).
+- **[2026-12-04 20:53 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 23.8, 15m RSI 36.7) — avoiding short-into-bounce trap.
 - **[2026-12-04 20:50 IST]** CAPITAL PROTECTED (₹99,020.14 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-04 20:50 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.0, 15m RSI 53.1).
 - **[2026-12-04 20:50 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 60.3, 15m RSI 72.2).
@@ -43,7 +47,3 @@
 - **[2026-12-04 20:44 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.5, 15m RSI 51.0).
 - **[2026-12-04 20:44 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 59.4, 15m RSI 69.9).
 - **[2026-12-04 20:44 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 26.5, 15m RSI 42.5) — avoiding short-into-bounce trap.
-- **[2026-12-04 20:41 IST]** CAPITAL PROTECTED (₹99,020.14 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
-- **[2026-12-04 20:41 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.5, 15m RSI 51.1).
-- **[2026-12-04 20:41 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 59.4, 15m RSI 70.2).
-- **[2026-12-04 20:41 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 27.8, 15m RSI 44.8) — avoiding short-into-bounce trap.
