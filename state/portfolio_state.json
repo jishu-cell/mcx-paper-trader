@@ -3,55 +3,40 @@
   "session_date_ist": "2026-12-04",
   "market_close_ist": "2026-12-04 23:55 IST",
   "auto_squareoff_ist": "2026-12-04 23:40 IST",
-  "last_updated_ist": "2026-12-04 19:00 IST",
+  "last_updated_ist": "2026-12-04 19:01 IST",
   "starting_capital": 100000.0,
-  "equity": 99426.0,
-  "cash_inr": 89384.08,
-  "margin_used_inr": 10615.92,
-  "realized_pnl_inr": 0.0,
-  "unrealized_pnl_inr": -574.0,
-  "total_fees_inr": 0.0,
+  "equity": 99020.14,
+  "cash_inr": 99020.14,
+  "margin_used_inr": 0,
+  "realized_pnl_inr": -979.86,
+  "unrealized_pnl_inr": 0,
+  "total_fees_inr": 175.0,
   "peak_equity": 100238.0,
-  "max_drawdown_pct": 0.81,
+  "max_drawdown_pct": 1.21,
   "wins": 0,
-  "losses": 0,
+  "losses": 1,
   "macro_regime": "SHOCK_VOLATILITY | VIX +8.67% | DXY +0.16% | USDINR \u20b992.97",
   "shock_mode": true,
-  "open_trades": [
+  "open_trades": [],
+  "closed_trades": [
     {
       "id": "GOLDPETAL-155342",
       "commodity": "GOLD",
       "contract": "GOLDPETAL",
-      "tv_symbol": "MCX:GOLDPETAL1!",
       "side": "SHORT",
-      "lots_initial": 7,
-      "lots_open": 7,
-      "lot_multiplier": 1,
-      "margin_per_lot_inr": 1516.56,
-      "margin_locked_inr": 10615.92,
-      "fee_per_lot_inr": 25,
+      "lots": 7,
+      "margin_inr": 10615.92,
       "entry_inr": 12638.0,
-      "live_inr": 12720.0,
-      "best_inr": 12604.0,
-      "initial_sl_inr": 12752.98,
-      "sl_inr": 12752.98,
-      "t1_inr": 12465.53,
-      "t2_inr": 12316.06,
-      "atr_inr": 63.88,
-      "t1_done": false,
-      "breakeven_armed": false,
-      "unrealized_pnl_inr": -574.0,
-      "partial_realized_inr": 0.0,
+      "exit_inr": 12752.98,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl_inr": -804.86,
+      "fees_inr": 175,
+      "net_pnl_inr": -979.86,
       "opened_at_ist": "2026-12-04 15:53 IST",
-      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 34.5, 15m RSI 34.4 | Risk \u20b9805"
+      "closed_at_ist": "2026-12-04 19:01 IST"
     }
   ],
-  "closed_trades": [],
   "equity_history": [
-    {
-      "time_ist": "2026-12-04 16:30 IST",
-      "equity": 99951.0
-    },
     {
       "time_ist": "2026-12-04 16:31 IST",
       "equity": 99937.0
@@ -527,13 +512,13 @@
     {
       "time_ist": "2026-12-04 19:00 IST",
       "equity": 100098.0
+    },
+    {
+      "time_ist": "2026-12-04 19:01 IST",
+      "equity": 99237.0
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-04 16:11 IST",
-      "message": "SKIPPED [CRUDEOILM]: Oversold (1H RSI 25.4, 15m RSI 29.0) \u2014 avoiding short-into-bounce trap."
-    },
     {
       "time_ist": "2026-12-04 16:11 IST",
       "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.9, 15m RSI 39.9)."
@@ -849,6 +834,10 @@
     {
       "time_ist": "2026-12-04 18:59 IST",
       "message": "WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) \u2014 waiting for spike to settle."
+    },
+    {
+      "time_ist": "2026-12-04 19:01 IST",
+      "message": "CLOSED [GOLDPETAL] SHORT x7 (STOP_LOSS) | Entry \u20b912,638.00 -> Exit \u20b912,752.98 | Net P&L: -\u20b9979.86"
     }
   ]
 }
