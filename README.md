@@ -8,19 +8,19 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-04 17:37 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +8.99% | DXY +0.13% | USDINR ₹92.97`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹99,657.00`** (🔴 **Net P&L:** `-₹343.00` / `-0.34%` | **Fees Paid:** `₹0.00`)
+- **Updated:** `2026-12-04 17:39 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +8.99% | DXY +0.13% | USDINR ₹92.97`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹99,622.00`** (🔴 **Net P&L:** `-₹378.00` / `-0.38%` | **Fees Paid:** `₹0.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹99,657.00 | Net P&L: -₹343.00 (-0.34%) | Cash: ₹89,384.08 | Margin: ₹10,615.92
-- OPEN [GOLDPETAL] SHORT x7 | Entry ₹12,638.00 -> Live ₹12,687.00 | P&L: -₹343.00
+- EQUITY  | ₹99,622.00 | Net P&L: -₹378.00 (-0.38%) | Cash: ₹89,384.08 | Margin: ₹10,615.92
+- OPEN [GOLDPETAL] SHORT x7 | Entry ₹12,638.00 -> Live ₹12,692.00 | P&L: -₹378.00
 ```
 
 ## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **GOLDPETAL** (`GOLD`) | SHORT (x7) | ₹10,615.92 | ₹12,638.00 | **₹12,687.00** | ₹12,752.98 | ₹12,465.53 / ₹12,316.06 | 🔴 **-₹343.00** |
+| **GOLDPETAL** (`GOLD`) | SHORT (x7) | ₹10,615.92 | ₹12,638.00 | **₹12,692.00** | ₹12,752.98 | ₹12,465.53 / ₹12,316.06 | 🔴 **-₹378.00** |
 
 ## Recent Closed Trades (0)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
