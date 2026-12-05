@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-05 23:07 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +17.39% | DXY +0.04% | USDINR ₹92.98`
+- **Updated:** `2026-12-05 23:09 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +17.39% | DXY +0.04% | USDINR ₹92.98`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹99,020.14`** (🔴 **Net P&L:** `-₹979.86` / `-0.98%` | **Fees Paid:** `₹175.00`)
 
 ## Live Green/Red P&L Ticker
@@ -27,7 +27,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹979.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-05 23:04 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
+- **[2026-12-05 23:07 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-05 22:27 IST]** CAPITAL PROTECTED (₹99,020.14 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-04 23:53 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-04 22:27 IST]** CAPITAL PROTECTED (₹99,020.14 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
