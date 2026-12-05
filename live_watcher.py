@@ -9,10 +9,12 @@ Real-Time 5-Second Live Price, Execution & GitHub Sync Watcher for MCX Paper Por
 
 from __future__ import annotations
 
+import os
 import subprocess
 import sys
 import time
 from pathlib import Path
+from typing import Any
 
 ROOT_DIR = Path(__file__).resolve().parent
 LOGS_DIR = ROOT_DIR / "logs"
@@ -38,15 +40,44 @@ def log(msg: str) -> None:
         pass
 
 
+def _hidden_startupinfo() -> Any:
+    if os.name != "nt":
+        return None
+    si = subprocess.STARTUPINFO()
+    si.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+    si.wShowWindow = 0  # SW_HIDE
+    return si
+
+
+def run_git(args: list[str], timeout: int = 20) -> subprocess.CompletedProcess[str]:
+    """Run git silently without spawning visible CMD/conhost windows on Windows."""
+    env = os.environ.copy()
+    env["GCM_INTERACTIVE"] = "never"
+    env["GIT_TERMINAL_PROMPT"] = "0"
+    flags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+    return subprocess.run(
+        ["git", *args],
+        cwd=ROOT_DIR,
+        env=env,
+        stdin=subprocess.DEVNULL,
+        capture_output=True,
+        text=True,
+        check=False,
+        timeout=timeout,
+        creationflags=flags,
+        startupinfo=_hidden_startupinfo(),
+    )
+
+
 def git_sync_push(reason: str) -> None:
     try:
         if not (ROOT_DIR / ".git").exists():
             return
-        subprocess.run(["git", "add", "state/", "reports/", "README.md"], cwd=ROOT_DIR, check=False, capture_output=True, timeout=15)
-        diff = subprocess.run(["git", "diff", "--staged", "--quiet"], cwd=ROOT_DIR, check=False)
+        run_git(["add", "state/", "reports/", "README.md"], timeout=15)
+        diff = run_git(["diff", "--staged", "--quiet"], timeout=15)
         if diff.returncode != 0:
-            subprocess.run(["git", "commit", "-m", f"MCX live sync ({reason})"], cwd=ROOT_DIR, check=False, capture_output=True, timeout=15)
-            push = subprocess.run(["git", "push", "origin", "main"], cwd=ROOT_DIR, check=False, capture_output=True, text=True, timeout=30)
+            run_git(["commit", "-m", f"MCX live sync ({reason})"], timeout=15)
+            push = run_git(["push", "origin", "main"], timeout=30)
             if push.returncode == 0:
                 log(f"GitHub synced ({reason})")
             else:
