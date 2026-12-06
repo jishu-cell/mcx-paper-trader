@@ -87,68 +87,80 @@ def git_sync_push(reason: str) -> None:
 
 
 def main() -> None:
-    log("MCX 5s Live Watcher started (auto-stops after 23:56 IST).")
+    log("MCX Persistent Live Watcher started (Mon-Fri 09:00-23:55 IST live trading; auto-waits overnight/weekends).")
     tv_syms = [MCX_RETAIL_CONTRACTS[c]["tv_symbol"] for c in mp.ALLOWED_COMMODITIES.values()]
     last_full_scan = 0.0
     last_render = 0.0
     last_git_push = 0.0
-    session_date = mp.now_ist().strftime("%Y-%m-%d")
+    eod_pushed_date = ""
 
     while True:
         t = mp.now_ist()
-        if t.strftime("%Y-%m-%d") != session_date or t.strftime("%H:%M") >= "23:56":
-            st = mp.load_state(reset=False)
-            if st.get("open_trades"):
-                tv = fetch_tradingview_futures(tv_syms)
-                live = {s: float(d["close"]) for s, d in tv.items() if isinstance(d, dict) and d.get("close")}
-                mp.mark_to_market_and_manage(st, live, t.replace(hour=23, minute=40))
-                mp.save_state(st)
-            pr.render_all(st, mp.REPORTS_DIR)
-            git_sync_push("eod_close")
-            log(f"MCX session ended. Final Equity: ₹{st['equity']:,.2f} | Net P&L: {pr.fmt_signed_inr(st['equity'] - st['starting_capital'])}.")
-            break
-
         now_ts = time.time()
+        today_str = t.strftime("%Y-%m-%d")
+        market_open = mp.is_mcx_open(t)
+
         try:
             st = mp.load_state(reset=False)
             prev_open_ids = {tr["id"] for tr in st.get("open_trades", [])}
             prev_closed_cnt = len(st.get("closed_trades", []))
 
-            if now_ts - last_full_scan >= 180.0:
-                st = mp.evaluate_and_trade(st, allow_new_entries=True)
-                last_full_scan = time.time()
-                last_render = time.time()
-                new_open_ids = {tr["id"] for tr in st.get("open_trades", [])}
-                log(
-                    f"FULL SCAN | Equity: ₹{st['equity']:,.2f} | Cash: ₹{st['cash_inr']:,.2f} | "
-                    f"Open: {len(new_open_ids)} | Closed: {len(st['closed_trades'])}"
-                )
-                if new_open_ids != prev_open_ids or len(st.get("closed_trades", [])) != prev_closed_cnt:
-                    git_sync_push("trade_event")
+            if market_open:
+                if now_ts - last_full_scan >= 180.0:
+                    st = mp.evaluate_and_trade(st, allow_new_entries=True)
+                    last_full_scan = time.time()
+                    last_render = time.time()
+                    new_open_ids = {tr["id"] for tr in st.get("open_trades", [])}
+                    log(
+                        f"FULL SCAN | Equity: ₹{st['equity']:,.2f} | Cash: ₹{st['cash_inr']:,.2f} | "
+                        f"Open: {len(new_open_ids)} | Closed: {len(st['closed_trades'])}"
+                    )
+                    if new_open_ids != prev_open_ids or len(st.get("closed_trades", [])) != prev_closed_cnt:
+                        git_sync_push("trade_event")
+                        last_git_push = time.time()
+                else:
+                    tv = fetch_tradingview_futures(tv_syms)
+                    live = {s: float(d["close"]) for s, d in tv.items() if isinstance(d, dict) and d.get("close")}
+                    if live:
+                        mp.mark_to_market_and_manage(st, live, t)
+                        mp.save_state(st)
+                        closed_changed = len(st.get("closed_trades", [])) != prev_closed_cnt
+                        if closed_changed or (now_ts - last_render >= 30.0):
+                            pr.render_all(st, mp.REPORTS_DIR)
+                            last_render = time.time()
+                        if closed_changed:
+                            log(f"FAST TICK EXIT | Equity: ₹{st['equity']:,.2f} | Open: {len(st['open_trades'])}")
+                            git_sync_push("fast_tick_exit")
+                            last_git_push = time.time()
+
+                if time.time() - last_git_push >= 120.0:
+                    pr.render_all(st, mp.REPORTS_DIR)
+                    git_sync_push("2m_live_sync")
                     last_git_push = time.time()
             else:
-                tv = fetch_tradingview_futures(tv_syms)
-                live = {s: float(d["close"]) for s, d in tv.items() if isinstance(d, dict) and d.get("close")}
-                if live:
-                    mp.mark_to_market_and_manage(st, live, t)
-                    mp.save_state(st)
-                    closed_changed = len(st.get("closed_trades", [])) != prev_closed_cnt
-                    if closed_changed or (now_ts - last_render >= 30.0):
+                # Market closed: ensure any residual open trade past 23:40 is settled once and wait cleanly for next 09:00 IST open
+                if st.get("open_trades") and t.weekday() < 5 and t.strftime("%H:%M") >= "23:40":
+                    tv = fetch_tradingview_futures(tv_syms)
+                    live = {s: float(d["close"]) for s, d in tv.items() if isinstance(d, dict) and d.get("close")}
+                    if live:
+                        mp.mark_to_market_and_manage(st, live, t)
+                        mp.save_state(st)
                         pr.render_all(st, mp.REPORTS_DIR)
-                        last_render = time.time()
-                    if closed_changed:
-                        log(f"FAST TICK EXIT | Equity: ₹{st['equity']:,.2f} | Open: {len(st['open_trades'])}")
-                        git_sync_push("fast_tick_exit")
-                        last_git_push = time.time()
-
-            if time.time() - last_git_push >= 120.0:
-                pr.render_all(st, mp.REPORTS_DIR)
-                git_sync_push("2m_live_sync")
-                last_git_push = time.time()
+                if now_ts - last_full_scan >= 600.0:
+                    st = mp.evaluate_and_trade(st, allow_new_entries=False)
+                    last_full_scan = time.time()
+                    last_render = time.time()
+                if t.strftime("%H:%M") >= "23:55" and eod_pushed_date != today_str:
+                    pr.render_all(st, mp.REPORTS_DIR)
+                    git_sync_push("eod_close")
+                    eod_pushed_date = today_str
+                elif time.time() - last_git_push >= 600.0:
+                    git_sync_push("market_closed_sync")
+                    last_git_push = time.time()
         except Exception as exc:
             log(f"Watcher cycle error: {exc}")
 
-        time.sleep(5)
+        time.sleep(5 if market_open else 45)
 
 
 if __name__ == "__main__":

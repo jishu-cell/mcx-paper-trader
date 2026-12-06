@@ -20,8 +20,8 @@ ROOT_DIR = Path(__file__).resolve().parent
 STATE_FILE = ROOT_DIR / "state" / "portfolio_state.json"
 REPORTS_DIR = ROOT_DIR / "reports"
 
-ANALYST_SCRIPTS = Path(r"C:\Users\91771\.gemini\config\skills\commodity-market-analyst\scripts")
-ALPHA_SCRIPTS = Path(r"C:\Users\91771\.gemini\config\skills\mcx-alpha-execution\scripts")
+ANALYST_SCRIPTS = Path.home() / ".gemini" / "config" / "skills" / "commodity-market-analyst" / "scripts"
+ALPHA_SCRIPTS = Path.home() / ".gemini" / "config" / "skills" / "mcx-alpha-execution" / "scripts"
 for p in (ANALYST_SCRIPTS, ALPHA_SCRIPTS, ROOT_DIR):
     if str(p) not in sys.path:
         sys.path.insert(0, str(p))
@@ -48,6 +48,19 @@ def now_ist() -> dt.datetime:
 
 def fmt_ist(d: dt.datetime) -> str:
     return d.strftime("%Y-%m-%d %H:%M IST")
+
+
+MCX_HOLIDAYS_2026 = {"2026-12-25"}
+
+
+def is_mcx_open(d: Optional[dt.datetime] = None) -> bool:
+    t = d or now_ist()
+    if t.weekday() >= 5:  # Saturday / Sunday
+        return False
+    if t.strftime("%Y-%m-%d") in MCX_HOLIDAYS_2026:
+        return False
+    hhmm = t.strftime("%H:%M")
+    return "09:00" <= hhmm <= "23:55"
 
 
 def new_initial_state() -> Dict[str, Any]:
@@ -216,15 +229,27 @@ def mark_to_market_and_manage(state: Dict[str, Any], live_prices: Dict[str, floa
                 t_str,
             )
 
-        # 4. Arm breakeven early at +1.15R even for 1-lot trades
+        # 4. Pre-Event Open-Trade Protection (US NFP/CPI window 18:35-19:15 IST)
+        # If open trade is in profit (>= +0.2R) before binary spike, lock Breakeven immediately
         risk_pts = abs(tr["entry_inr"] - tr["initial_sl_inr"])
         gain_pts = (p - tr["entry_inr"]) if side == "LONG" else (tr["entry_inr"] - p)
-        if not tr.get("breakeven_armed") and risk_pts > 0 and gain_pts >= 1.15 * risk_pts:
+        if ("18:35" <= hhmm <= "19:15") and not tr.get("breakeven_armed") and risk_pts > 0 and gain_pts >= 0.20 * risk_pts:
             tr["breakeven_armed"] = True
             tr["sl_inr"] = tr["entry_inr"]
             add_log(
                 state,
-                f"RISK-FREE [{tr['contract']}] +1.15R reached -> SL shifted to Breakeven ₹{tr['entry_inr']:,.2f}",
+                f"PRE-EVENT SHIELD [{tr['contract']}] profit >= +0.20R ahead of US macro spike -> SL locked at Breakeven ₹{tr['entry_inr']:,.2f}",
+                t_str,
+            )
+
+        # 5. Arm breakeven early: +0.85R in Shock Mode (faster snapback defense), +1.15R in Normal Mode
+        be_trigger_r = 0.85 if state.get("shock_mode") else 1.15
+        if not tr.get("breakeven_armed") and risk_pts > 0 and gain_pts >= be_trigger_r * risk_pts:
+            tr["breakeven_armed"] = True
+            tr["sl_inr"] = tr["entry_inr"]
+            add_log(
+                state,
+                f"RISK-FREE [{tr['contract']}] +{be_trigger_r:.2f}R reached -> SL shifted to Breakeven ₹{tr['entry_inr']:,.2f}",
                 t_str,
             )
 
@@ -302,6 +327,19 @@ def evaluate_and_trade(state: Dict[str, Any], allow_new_entries: bool = True) ->
         save_state(state)
         pr.render_all(state, REPORTS_DIR)
         return state
+
+    if not is_mcx_open(t):
+        add_log(state, "MARKET CLOSED: Waiting for next MCX Open (Mon-Fri 09:00 IST).", t_str)
+        save_state(state)
+        pr.render_all(state, REPORTS_DIR)
+        return state
+
+    today_str = t.strftime("%Y-%m-%d")
+    if state.get("session_date_ist") != today_str:
+        state["session_date_ist"] = today_str
+        state["market_close_ist"] = f"{today_str} 23:55 IST"
+        state["auto_squareoff_ist"] = f"{today_str} 23:40 IST"
+        add_log(state, f"NEW MCX SESSION STARTED ({today_str} 09:00 IST) — tracking 09:00-09:45 IST Opening Range.", t_str)
 
     # No new entries after 22:30 IST (less than 70 mins before close) or right in NFP window 18:45-19:15 IST
     if hhmm >= "22:30":
@@ -402,10 +440,15 @@ def evaluate_and_trade(state: Dict[str, Any], allow_new_entries: bool = True) ->
         lots_margin = math.floor(available_margin / margin_per_lot) if margin_per_lot > 0 else 0
         lots = min(lots_risk, lots_margin)
 
+        # Tier-1 Trend Leader 1-Lot Tolerance (up to 1.15% risk in Shock Mode) when margin fits
+        tolerance_cap_inr = state["equity"] * 0.0115
+        if lots == 0 and lots_margin >= 1 and risk_per_lot <= tolerance_cap_inr:
+            lots = 1
+
         if lots <= 0:
             add_log(
                 state,
-                f"SKIPPED [{contract_key}] {side}: 1-lot risk ₹{risk_per_lot:,.0f} or margin ₹{margin_per_lot:,.0f} exceeds safe budget (Max risk ₹{max_risk_inr:,.0f}).",
+                f"SKIPPED [{contract_key}] {side}: 1-lot risk ₹{risk_per_lot:,.0f} (cap ₹{tolerance_cap_inr:,.0f}) or margin ₹{margin_per_lot:,.0f} exceeds safe budget.",
                 t_str,
             )
             continue
