@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-07",
   "market_close_ist": "2026-12-07 23:55 IST",
   "auto_squareoff_ist": "2026-12-07 23:40 IST",
-  "last_updated_ist": "2026-12-07 23:46 IST",
+  "last_updated_ist": "2026-12-07 23:48 IST",
   "starting_capital": 100000.0,
   "equity": 100509.24,
   "cash_inr": 100509.24,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 1.9,
   "wins": 1,
   "losses": 3,
-  "macro_regime": "SHOCK_VOLATILITY | VIX +13.57% | DXY -0.25% | USDINR \u20b992.72",
+  "macro_regime": "SHOCK_VOLATILITY | VIX +13.71% | DXY -0.25% | USDINR \u20b992.72",
   "shock_mode": true,
   "open_trades": [],
   "closed_trades": [
@@ -101,14 +101,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-07 21:47 IST",
-      "equity": 99781.54
-    },
-    {
-      "time_ist": "2026-12-07 21:48 IST",
-      "equity": 99921.54
-    },
     {
       "time_ist": "2026-12-07 21:49 IST",
       "equity": 99936.54
@@ -580,6 +572,14 @@
     {
       "time_ist": "2026-12-07 23:46 IST",
       "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-07 23:47 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-07 23:48 IST",
+      "equity": 100509.24
     }
   ],
   "decision_logs": [
@@ -900,7 +900,7 @@
       "message": "CLOSED [CRUDEOILM] SHORT x1 (EOD_2340_SQUARE_OFF) | Entry \u20b97,751.00 -> Exit \u20b97,638.00 | Net P&L: +\u20b91,040.00"
     },
     {
-      "time_ist": "2026-12-07 23:44 IST",
+      "time_ist": "2026-12-07 23:47 IST",
       "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
     }
   ]
