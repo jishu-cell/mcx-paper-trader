@@ -8,19 +8,19 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-07 19:02 IST` | **Macro Regime:** `NORMAL | VIX +4.89% | DXY -0.23% | USDINR ₹92.72`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹98,761.54`** (🔴 **Net P&L:** `-₹1,238.46` / `-1.24%` | **Fees Paid:** `₹355.00`)
+- **Updated:** `2026-12-07 19:04 IST` | **Macro Regime:** `NORMAL | VIX +4.34% | DXY -0.25% | USDINR ₹92.72`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹98,716.54`** (🔴 **Net P&L:** `-₹1,283.46` / `-1.28%` | **Fees Paid:** `₹355.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹98,761.54 | Net P&L: -₹1,238.46 (-1.24%) | Cash: ₹91,126.74 | Margin: ₹7,789.80
-- OPEN [GOLDPETAL] LONG x5 | Entry ₹12,983.00 -> Live ₹12,952.00 | P&L: -₹155.00
+- EQUITY  | ₹98,716.54 | Net P&L: -₹1,283.46 (-1.28%) | Cash: ₹91,126.74 | Margin: ₹7,789.80
+- OPEN [GOLDPETAL] LONG x5 | Entry ₹12,983.00 -> Live ₹12,943.00 | P&L: -₹200.00
 ```
 
 ## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **GOLDPETAL** (`GOLD`) | LONG (x5) | ₹7,789.80 | ₹12,983.00 | **₹12,952.00** | ₹12,833.69 | ₹13,206.97 / ₹13,401.07 | 🔴 **-₹155.00** |
+| **GOLDPETAL** (`GOLD`) | LONG (x5) | ₹7,789.80 | ₹12,983.00 | **₹12,943.00** | ₹12,833.69 | ₹13,206.97 / ₹13,401.07 | 🔴 **-₹200.00** |
 
 ## Recent Closed Trades (2)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -29,6 +29,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹979.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-07 19:03 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
 - **[2026-12-07 19:02 IST]** CLOSED [CRUDEOILM] SHORT x2 (BREAKEVEN_TRAIL_STOP) | Entry ₹7,772.00 -> Exit ₹7,768.18 | Net P&L: -₹103.60
 - **[2026-12-07 19:00 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
 - **[2026-12-07 18:44 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.0, 15m RSI 55.9).
@@ -48,4 +49,3 @@
 - **[2026-12-07 18:04 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 35.4, 15m RSI 44.4).
 - **[2026-12-07 18:00 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 33.2, 15m RSI 37.9).
 - **[2026-12-07 17:57 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 32.9, 15m RSI 36.9).
-- **[2026-12-07 17:54 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 33.8, 15m RSI 39.5).
