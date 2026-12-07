@@ -3,19 +3,19 @@
   "session_date_ist": "2026-12-07",
   "market_close_ist": "2026-12-07 23:55 IST",
   "auto_squareoff_ist": "2026-12-07 23:40 IST",
-  "last_updated_ist": "2026-12-07 18:03 IST",
+  "last_updated_ist": "2026-12-07 18:05 IST",
   "starting_capital": 100000.0,
-  "equity": 99315.14,
+  "equity": 99500.14,
   "cash_inr": 39935.14,
   "margin_used_inr": 59085.0,
   "realized_pnl_inr": -979.86,
-  "unrealized_pnl_inr": 295.0,
+  "unrealized_pnl_inr": 480.0,
   "total_fees_inr": 175.0,
   "peak_equity": 100238.0,
   "max_drawdown_pct": 1.88,
   "wins": 0,
   "losses": 1,
-  "macro_regime": "NORMAL | VIX +3.05% | DXY -0.25% | USDINR \u20b992.72",
+  "macro_regime": "NORMAL | VIX +3.28% | DXY -0.25% | USDINR \u20b992.72",
   "shock_mode": false,
   "open_trades": [
     {
@@ -31,7 +31,7 @@
       "margin_locked_inr": 7789.8,
       "fee_per_lot_inr": 25,
       "entry_inr": 12983.0,
-      "live_inr": 12958.0,
+      "live_inr": 12971.0,
       "best_inr": 13096.0,
       "initial_sl_inr": 12833.69,
       "sl_inr": 12833.69,
@@ -40,7 +40,7 @@
       "atr_inr": 82.95,
       "t1_done": false,
       "breakeven_armed": false,
-      "unrealized_pnl_inr": -125.0,
+      "unrealized_pnl_inr": -60.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-07 11:49 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 57.6, 15m RSI 49.7 | Risk \u20b9747"
@@ -58,7 +58,7 @@
       "margin_locked_inr": 51295.2,
       "fee_per_lot_inr": 90,
       "entry_inr": 7772.0,
-      "live_inr": 7751.0,
+      "live_inr": 7745.0,
       "best_inr": 7714.0,
       "initial_sl_inr": 7834.65,
       "sl_inr": 7834.65,
@@ -67,7 +67,7 @@
       "atr_inr": 44.75,
       "t1_done": false,
       "breakeven_armed": false,
-      "unrealized_pnl_inr": 420.0,
+      "unrealized_pnl_inr": 540.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-07 15:11 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 50.2, 15m RSI 39.4 | Risk \u20b91,253"
@@ -92,14 +92,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-07 16:04 IST",
-      "equity": 99255.14
-    },
-    {
-      "time_ist": "2026-12-07 16:05 IST",
-      "equity": 99215.14
-    },
     {
       "time_ist": "2026-12-07 16:06 IST",
       "equity": 99045.14
@@ -571,13 +563,17 @@
     {
       "time_ist": "2026-12-07 18:03 IST",
       "equity": 99275.14
+    },
+    {
+      "time_ist": "2026-12-07 18:04 IST",
+      "equity": 99340.14
+    },
+    {
+      "time_ist": "2026-12-07 18:05 IST",
+      "equity": 99445.14
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-07 14:28 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 36.0, 15m RSI 43.1)."
-    },
     {
       "time_ist": "2026-12-07 14:31 IST",
       "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 64.2, 15m RSI 69.3)."
@@ -893,6 +889,10 @@
     {
       "time_ist": "2026-12-07 18:00 IST",
       "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 33.2, 15m RSI 37.9)."
+    },
+    {
+      "time_ist": "2026-12-07 18:04 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 35.4, 15m RSI 44.4)."
     }
   ]
 }
