@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-07 12:10 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +17.39% | DXY +0.03% | USDINR ₹92.70`
+- **Updated:** `2026-12-07 12:12 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +17.39% | DXY +0.03% | USDINR ₹92.71`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹98,870.14`** (🔴 **Net P&L:** `-₹1,129.86` / `-1.13%` | **Fees Paid:** `₹175.00`)
 
 ## Live Green/Red P&L Ticker
@@ -28,6 +28,8 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹979.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-07 12:11 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 36.6, 15m RSI 43.3).
+- **[2026-12-07 12:11 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 58.6, 15m RSI 69.0).
 - **[2026-12-07 12:08 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 36.8, 15m RSI 43.8).
 - **[2026-12-07 12:08 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 57.7, 15m RSI 66.3).
 - **[2026-12-07 12:04 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 37.0, 15m RSI 44.3).
@@ -46,5 +48,3 @@
 - **[2026-12-07 11:46 IST]** CAPITAL PROTECTED (₹99,020.14 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-07 11:46 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 37.9, 15m RSI 46.6).
 - **[2026-12-07 11:46 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.6, 15m RSI 44.4).
-- **[2026-12-07 11:46 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 59.2, 15m RSI 71.1).
-- **[2026-12-07 11:43 IST]** CAPITAL PROTECTED (₹99,020.14 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
