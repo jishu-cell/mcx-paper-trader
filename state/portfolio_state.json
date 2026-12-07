@@ -3,18 +3,18 @@
   "session_date_ist": "2026-12-07",
   "market_close_ist": "2026-12-07 23:55 IST",
   "auto_squareoff_ist": "2026-12-07 23:40 IST",
-  "last_updated_ist": "2026-12-07 19:00 IST",
+  "last_updated_ist": "2026-12-07 19:02 IST",
   "starting_capital": 100000.0,
-  "equity": 99300.14,
-  "cash_inr": 39935.14,
-  "margin_used_inr": 59085.0,
-  "realized_pnl_inr": -979.86,
-  "unrealized_pnl_inr": 280.0,
-  "total_fees_inr": 175.0,
+  "equity": 98761.54,
+  "cash_inr": 91126.74,
+  "margin_used_inr": 7789.8,
+  "realized_pnl_inr": -1083.46,
+  "unrealized_pnl_inr": -155.0,
+  "total_fees_inr": 355.0,
   "peak_equity": 100238.0,
   "max_drawdown_pct": 1.88,
   "wins": 0,
-  "losses": 1,
+  "losses": 2,
   "macro_regime": "NORMAL | VIX +4.89% | DXY -0.23% | USDINR \u20b992.72",
   "shock_mode": false,
   "open_trades": [
@@ -31,7 +31,7 @@
       "margin_locked_inr": 7789.8,
       "fee_per_lot_inr": 25,
       "entry_inr": 12983.0,
-      "live_inr": 12967.0,
+      "live_inr": 12952.0,
       "best_inr": 13096.0,
       "initial_sl_inr": 12833.69,
       "sl_inr": 12833.69,
@@ -40,37 +40,10 @@
       "atr_inr": 82.95,
       "t1_done": false,
       "breakeven_armed": false,
-      "unrealized_pnl_inr": -80.0,
+      "unrealized_pnl_inr": -155.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-07 11:49 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 57.6, 15m RSI 49.7 | Risk \u20b9747"
-    },
-    {
-      "id": "CRUDEOILM-151154",
-      "commodity": "CRUDEOIL",
-      "contract": "CRUDEOILM",
-      "tv_symbol": "MCX:CRUDEOILM1!",
-      "side": "SHORT",
-      "lots_initial": 2,
-      "lots_open": 2,
-      "lot_multiplier": 10,
-      "margin_per_lot_inr": 25647.6,
-      "margin_locked_inr": 51295.2,
-      "fee_per_lot_inr": 90,
-      "entry_inr": 7772.0,
-      "live_inr": 7754.0,
-      "best_inr": 7710.0,
-      "initial_sl_inr": 7834.65,
-      "sl_inr": 7768.18,
-      "t1_inr": 7678.02,
-      "t2_inr": 7596.58,
-      "atr_inr": 44.75,
-      "t1_done": false,
-      "breakeven_armed": true,
-      "unrealized_pnl_inr": 360.0,
-      "partial_realized_inr": 0.0,
-      "opened_at_ist": "2026-12-07 15:11 IST",
-      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 50.2, 15m RSI 39.4 | Risk \u20b91,253"
     }
   ],
   "closed_trades": [
@@ -89,17 +62,25 @@
       "net_pnl_inr": -979.86,
       "opened_at_ist": "2026-12-04 15:53 IST",
       "closed_at_ist": "2026-12-04 19:01 IST"
+    },
+    {
+      "id": "CRUDEOILM-151154",
+      "commodity": "CRUDEOIL",
+      "contract": "CRUDEOILM",
+      "side": "SHORT",
+      "lots": 2,
+      "margin_inr": 51295.2,
+      "entry_inr": 7772.0,
+      "exit_inr": 7768.18,
+      "exit_reason": "BREAKEVEN_TRAIL_STOP",
+      "gross_pnl_inr": 76.4,
+      "fees_inr": 180,
+      "net_pnl_inr": -103.6,
+      "opened_at_ist": "2026-12-07 15:11 IST",
+      "closed_at_ist": "2026-12-07 19:02 IST"
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-07 17:01 IST",
-      "equity": 99235.14
-    },
-    {
-      "time_ist": "2026-12-07 17:02 IST",
-      "equity": 99440.14
-    },
     {
       "time_ist": "2026-12-07 17:03 IST",
       "equity": 99365.14
@@ -571,13 +552,17 @@
     {
       "time_ist": "2026-12-07 19:00 IST",
       "equity": 99220.14
+    },
+    {
+      "time_ist": "2026-12-07 19:01 IST",
+      "equity": 99255.14
+    },
+    {
+      "time_ist": "2026-12-07 19:02 IST",
+      "equity": 98955.14
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-07 14:53 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 35.0, 15m RSI 40.0)."
-    },
     {
       "time_ist": "2026-12-07 14:56 IST",
       "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 56.2, 15m RSI 49.6)."
@@ -893,6 +878,10 @@
     {
       "time_ist": "2026-12-07 19:00 IST",
       "message": "WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) \u2014 waiting for spike to settle."
+    },
+    {
+      "time_ist": "2026-12-07 19:02 IST",
+      "message": "CLOSED [CRUDEOILM] SHORT x2 (BREAKEVEN_TRAIL_STOP) | Entry \u20b97,772.00 -> Exit \u20b97,768.18 | Net P&L: -\u20b9103.60"
     }
   ]
 }
