@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-07 23:48 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +13.71% | DXY -0.25% | USDINR ₹92.72`
+- **Updated:** `2026-12-07 23:50 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +12.69% | DXY -0.25% | USDINR ₹92.72`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹100,509.24`** (🟢 **Net P&L:** `+₹509.24` / `+0.51%` | **Fees Paid:** `₹660.00`)
 
 ## Live Green/Red P&L Ticker
@@ -31,7 +31,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹979.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-07 23:47 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
+- **[2026-12-07 23:50 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-07 23:40 IST]** CLOSED [CRUDEOILM] SHORT x1 (EOD_2340_SQUARE_OFF) | Entry ₹7,751.00 -> Exit ₹7,638.00 | Net P&L: +₹1,040.00
 - **[2026-12-07 23:40 IST]** CLOSED [GOLDPETAL] LONG x5 (EOD_2340_SQUARE_OFF) | Entry ₹12,983.00 -> Exit ₹12,934.00 | Net P&L: -₹370.00
 - **[2026-12-07 23:38 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
