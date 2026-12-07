@@ -3,19 +3,19 @@
   "session_date_ist": "2026-12-07",
   "market_close_ist": "2026-12-07 23:55 IST",
   "auto_squareoff_ist": "2026-12-07 23:40 IST",
-  "last_updated_ist": "2026-12-07 19:15 IST",
+  "last_updated_ist": "2026-12-07 19:17 IST",
   "starting_capital": 100000.0,
-  "equity": 98861.54,
+  "equity": 98911.54,
   "cash_inr": 91126.74,
   "margin_used_inr": 7789.8,
   "realized_pnl_inr": -1083.46,
-  "unrealized_pnl_inr": -55.0,
+  "unrealized_pnl_inr": -5.0,
   "total_fees_inr": 355.0,
   "peak_equity": 100238.0,
   "max_drawdown_pct": 1.88,
   "wins": 0,
   "losses": 2,
-  "macro_regime": "NORMAL | VIX +4.48% | DXY -0.24% | USDINR \u20b992.72",
+  "macro_regime": "NORMAL | VIX +4.71% | DXY -0.26% | USDINR \u20b992.72",
   "shock_mode": false,
   "open_trades": [
     {
@@ -31,7 +31,7 @@
       "margin_locked_inr": 7789.8,
       "fee_per_lot_inr": 25,
       "entry_inr": 12983.0,
-      "live_inr": 12972.0,
+      "live_inr": 12982.0,
       "best_inr": 13096.0,
       "initial_sl_inr": 12833.69,
       "sl_inr": 12833.69,
@@ -40,7 +40,7 @@
       "atr_inr": 82.95,
       "t1_done": false,
       "breakeven_armed": false,
-      "unrealized_pnl_inr": -55.0,
+      "unrealized_pnl_inr": -5.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-07 11:49 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 57.6, 15m RSI 49.7 | Risk \u20b9747"
@@ -81,14 +81,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-07 17:16 IST",
-      "equity": 99690.14
-    },
-    {
-      "time_ist": "2026-12-07 17:17 IST",
-      "equity": 99825.14
-    },
     {
       "time_ist": "2026-12-07 17:18 IST",
       "equity": 99795.14
@@ -560,6 +552,14 @@
     {
       "time_ist": "2026-12-07 19:15 IST",
       "equity": 98846.54
+    },
+    {
+      "time_ist": "2026-12-07 19:16 IST",
+      "equity": 98901.54
+    },
+    {
+      "time_ist": "2026-12-07 19:17 IST",
+      "equity": 98921.54
     }
   ],
   "decision_logs": [
@@ -880,7 +880,7 @@
       "message": "CLOSED [CRUDEOILM] SHORT x2 (BREAKEVEN_TRAIL_STOP) | Entry \u20b97,772.00 -> Exit \u20b97,768.18 | Net P&L: -\u20b9103.60"
     },
     {
-      "time_ist": "2026-12-07 19:12 IST",
+      "time_ist": "2026-12-07 19:15 IST",
       "message": "WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) \u2014 waiting for spike to settle."
     }
   ]
