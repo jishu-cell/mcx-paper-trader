@@ -8,21 +8,21 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-07 21:32 IST` | **Macro Regime:** `NORMAL | VIX +6.74% | DXY -0.23% | USDINR ₹92.72`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹99,461.54`** (🔴 **Net P&L:** `-₹538.46` / `-0.54%` | **Fees Paid:** `₹355.00`)
+- **Updated:** `2026-12-07 21:34 IST` | **Macro Regime:** `NORMAL | VIX +6.74% | DXY -0.23% | USDINR ₹92.72`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹99,566.54`** (🔴 **Net P&L:** `-₹433.46` / `-0.43%` | **Fees Paid:** `₹355.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹99,461.54 | Net P&L: -₹538.46 (-0.54%) | Cash: ₹39,970.14 | Margin: ₹58,946.40
-- OPEN [GOLDPETAL] LONG x5 | Entry ₹12,983.00 -> Live ₹12,956.00 | P&L: -₹135.00
-+ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,751.00 -> Live ₹7,717.00 | P&L: +₹680.00
+- EQUITY  | ₹99,566.54 | Net P&L: -₹433.46 (-0.43%) | Cash: ₹39,970.14 | Margin: ₹58,946.40
+- OPEN [GOLDPETAL] LONG x5 | Entry ₹12,983.00 -> Live ₹12,957.00 | P&L: -₹130.00
++ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,751.00 -> Live ₹7,712.00 | P&L: +₹780.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **GOLDPETAL** (`GOLD`) | LONG (x5) | ₹7,789.80 | ₹12,983.00 | **₹12,956.00** | ₹12,833.69 | ₹13,206.97 / ₹13,401.07 | 🔴 **-₹135.00** |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹51,156.60 | ₹7,751.00 | **₹7,717.00** | ₹7,818.51 | ₹7,649.73 / ₹7,561.97 | 🟢 **+₹680.00** |
+| **GOLDPETAL** (`GOLD`) | LONG (x5) | ₹7,789.80 | ₹12,983.00 | **₹12,957.00** | ₹12,833.69 | ₹13,206.97 / ₹13,401.07 | 🔴 **-₹130.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹51,156.60 | ₹7,751.00 | **₹7,712.00** | ₹7,818.51 | ₹7,649.73 / ₹7,561.97 | 🟢 **+₹780.00** |
 
 ## Recent Closed Trades (2)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
