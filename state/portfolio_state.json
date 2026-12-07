@@ -3,76 +3,21 @@
   "session_date_ist": "2026-12-07",
   "market_close_ist": "2026-12-07 23:55 IST",
   "auto_squareoff_ist": "2026-12-07 23:40 IST",
-  "last_updated_ist": "2026-12-07 23:38 IST",
+  "last_updated_ist": "2026-12-07 23:40 IST",
   "starting_capital": 100000.0,
-  "equity": 100634.24,
-  "cash_inr": 66471.14,
-  "margin_used_inr": 33368.1,
-  "realized_pnl_inr": -160.76,
-  "unrealized_pnl_inr": 795.0,
-  "total_fees_inr": 445.0,
+  "equity": 100509.24,
+  "cash_inr": 100509.24,
+  "margin_used_inr": 0,
+  "realized_pnl_inr": 509.24,
+  "unrealized_pnl_inr": 0,
+  "total_fees_inr": 660.0,
   "peak_equity": 101034.24,
   "max_drawdown_pct": 1.9,
-  "wins": 0,
-  "losses": 2,
+  "wins": 1,
+  "losses": 3,
   "macro_regime": "SHOCK_VOLATILITY | VIX +13.01% | DXY -0.25% | USDINR \u20b992.72",
   "shock_mode": true,
-  "open_trades": [
-    {
-      "id": "GOLDPETAL-114936",
-      "commodity": "GOLD",
-      "contract": "GOLDPETAL",
-      "tv_symbol": "MCX:GOLDPETAL1!",
-      "side": "LONG",
-      "lots_initial": 5,
-      "lots_open": 5,
-      "lot_multiplier": 1,
-      "margin_per_lot_inr": 1557.96,
-      "margin_locked_inr": 7789.8,
-      "fee_per_lot_inr": 25,
-      "entry_inr": 12983.0,
-      "live_inr": 12930.0,
-      "best_inr": 13096.0,
-      "initial_sl_inr": 12833.69,
-      "sl_inr": 12833.69,
-      "t1_inr": 13206.97,
-      "t2_inr": 13401.07,
-      "atr_inr": 82.95,
-      "t1_done": false,
-      "breakeven_armed": false,
-      "unrealized_pnl_inr": -265.0,
-      "partial_realized_inr": 0.0,
-      "opened_at_ist": "2026-12-07 11:49 IST",
-      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 57.6, 15m RSI 49.7 | Risk \u20b9747"
-    },
-    {
-      "id": "CRUDEOILM-191848",
-      "commodity": "CRUDEOIL",
-      "contract": "CRUDEOILM",
-      "tv_symbol": "MCX:CRUDEOILM1!",
-      "side": "SHORT",
-      "lots_initial": 2,
-      "lots_open": 1,
-      "lot_multiplier": 10,
-      "margin_per_lot_inr": 25578.3,
-      "margin_locked_inr": 25578.3,
-      "fee_per_lot_inr": 90,
-      "entry_inr": 7751.0,
-      "live_inr": 7645.0,
-      "best_inr": 7618.0,
-      "initial_sl_inr": 7818.51,
-      "sl_inr": 7680.69,
-      "t1_inr": 7649.73,
-      "t2_inr": 7561.97,
-      "atr_inr": 48.22,
-      "t1_done": true,
-      "breakeven_armed": true,
-      "unrealized_pnl_inr": 1060.0,
-      "partial_realized_inr": 922.7,
-      "opened_at_ist": "2026-12-07 19:18 IST",
-      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 46.9, 15m RSI 46.6 | Risk \u20b91,350"
-    }
-  ],
+  "open_trades": [],
   "closed_trades": [
     {
       "id": "GOLDPETAL-155342",
@@ -121,17 +66,41 @@
       "net_pnl_inr": 922.7,
       "opened_at_ist": "2026-12-07 19:18 IST",
       "closed_at_ist": "2026-12-07 22:07 IST"
+    },
+    {
+      "id": "GOLDPETAL-114936",
+      "commodity": "GOLD",
+      "contract": "GOLDPETAL",
+      "side": "LONG",
+      "lots": 5,
+      "margin_inr": 7789.8,
+      "entry_inr": 12983.0,
+      "exit_inr": 12934.0,
+      "exit_reason": "EOD_2340_SQUARE_OFF",
+      "gross_pnl_inr": -245.0,
+      "fees_inr": 125,
+      "net_pnl_inr": -370.0,
+      "opened_at_ist": "2026-12-07 11:49 IST",
+      "closed_at_ist": "2026-12-07 23:40 IST"
+    },
+    {
+      "id": "CRUDEOILM-191848",
+      "commodity": "CRUDEOIL",
+      "contract": "CRUDEOILM",
+      "side": "SHORT",
+      "lots": 1,
+      "margin_inr": 25578.3,
+      "entry_inr": 7751.0,
+      "exit_inr": 7638.0,
+      "exit_reason": "EOD_2340_SQUARE_OFF",
+      "gross_pnl_inr": 1130.0,
+      "fees_inr": 90,
+      "net_pnl_inr": 1040.0,
+      "opened_at_ist": "2026-12-07 19:18 IST",
+      "closed_at_ist": "2026-12-07 23:40 IST"
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-07 21:39 IST",
-      "equity": 99826.54
-    },
-    {
-      "time_ist": "2026-12-07 21:40 IST",
-      "equity": 99826.54
-    },
     {
       "time_ist": "2026-12-07 21:41 IST",
       "equity": 99826.54
@@ -603,17 +572,17 @@
     {
       "time_ist": "2026-12-07 23:38 IST",
       "equity": 100634.24
+    },
+    {
+      "time_ist": "2026-12-07 23:39 IST",
+      "equity": 100659.24
+    },
+    {
+      "time_ist": "2026-12-07 23:40 IST",
+      "equity": 100509.24
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-07 18:10 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 34.9, 15m RSI 43.1)."
-    },
-    {
-      "time_ist": "2026-12-07 18:13 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 33.8, 15m RSI 40.6)."
-    },
     {
       "time_ist": "2026-12-07 18:16 IST",
       "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 33.7, 15m RSI 40.7)."
@@ -925,6 +894,14 @@
     {
       "time_ist": "2026-12-07 23:38 IST",
       "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
+    },
+    {
+      "time_ist": "2026-12-07 23:40 IST",
+      "message": "CLOSED [GOLDPETAL] LONG x5 (EOD_2340_SQUARE_OFF) | Entry \u20b912,983.00 -> Exit \u20b912,934.00 | Net P&L: -\u20b9370.00"
+    },
+    {
+      "time_ist": "2026-12-07 23:40 IST",
+      "message": "CLOSED [CRUDEOILM] SHORT x1 (EOD_2340_SQUARE_OFF) | Entry \u20b97,751.00 -> Exit \u20b97,638.00 | Net P&L: +\u20b91,040.00"
     }
   ]
 }
