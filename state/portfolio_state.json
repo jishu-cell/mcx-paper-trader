@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-07",
   "market_close_ist": "2026-12-07 23:55 IST",
   "auto_squareoff_ist": "2026-12-07 23:40 IST",
-  "last_updated_ist": "2026-12-07 11:15 IST",
+  "last_updated_ist": "2026-12-07 11:17 IST",
   "starting_capital": 100000.0,
   "equity": 99020.14,
   "cash_inr": 99020.14,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 1.21,
   "wins": 0,
   "losses": 1,
-  "macro_regime": "SHOCK_VOLATILITY | VIX +17.39% | DXY +0.07% | USDINR \u20b992.76",
+  "macro_regime": "SHOCK_VOLATILITY | VIX +17.39% | DXY +0.07% | USDINR \u20b992.74",
   "shock_mode": true,
   "open_trades": [],
   "closed_trades": [
@@ -37,14 +37,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-07 09:16 IST",
-      "equity": 99020.14
-    },
-    {
-      "time_ist": "2026-12-07 09:17 IST",
-      "equity": 99020.14
-    },
     {
       "time_ist": "2026-12-07 09:18 IST",
       "equity": 99020.14
@@ -516,25 +508,17 @@
     {
       "time_ist": "2026-12-07 11:15 IST",
       "equity": 99020.14
+    },
+    {
+      "time_ist": "2026-12-07 11:16 IST",
+      "equity": 99020.14
+    },
+    {
+      "time_ist": "2026-12-07 11:17 IST",
+      "equity": 99020.14
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-04 22:27 IST",
-      "message": "CAPITAL PROTECTED (\u20b999,020.14 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
-    },
-    {
-      "time_ist": "2026-12-04 23:53 IST",
-      "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
-    },
-    {
-      "time_ist": "2026-12-05 22:27 IST",
-      "message": "CAPITAL PROTECTED (\u20b999,020.14 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
-    },
-    {
-      "time_ist": "2026-12-06 23:30 IST",
-      "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
-    },
     {
       "time_ist": "2026-12-07 09:00 IST",
       "message": "NEW MCX SESSION STARTED (2026-12-07 09:00 IST) \u2014 tracking 09:00-09:45 IST Opening Range."
@@ -837,6 +821,22 @@
     },
     {
       "time_ist": "2026-12-07 11:12 IST",
+      "message": "CAPITAL PROTECTED (\u20b999,020.14 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-07 11:15 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 60.0, 15m RSI 72.6)."
+    },
+    {
+      "time_ist": "2026-12-07 11:15 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 56.8, 15m RSI 45.4)."
+    },
+    {
+      "time_ist": "2026-12-07 11:15 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 39.2, 15m RSI 48.8)."
+    },
+    {
+      "time_ist": "2026-12-07 11:15 IST",
       "message": "CAPITAL PROTECTED (\u20b999,020.14 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     }
   ]
