@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-07 09:39 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +17.39% | DXY +0.10% | USDINR ₹92.83`
+- **Updated:** `2026-12-07 09:41 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +17.39% | DXY +0.09% | USDINR ₹92.84`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹99,020.14`** (🔴 **Net P&L:** `-₹979.86` / `-0.98%` | **Fees Paid:** `₹175.00`)
 
 ## Live Green/Red P&L Ticker
@@ -27,6 +27,10 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹979.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-07 09:40 IST]** CAPITAL PROTECTED (₹99,020.14 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-07 09:40 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 39.6, 15m RSI 51.0).
+- **[2026-12-07 09:40 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 56.6, 15m RSI 46.0).
+- **[2026-12-07 09:40 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 60.1, 15m RSI 71.9).
 - **[2026-12-07 09:37 IST]** CAPITAL PROTECTED (₹99,020.14 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-07 09:00 IST]** NEW MCX SESSION STARTED (2026-12-07 09:00 IST) — tracking 09:00-09:45 IST Opening Range.
 - **[2026-12-06 23:30 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
@@ -43,7 +47,3 @@
 - **[2026-12-04 22:21 IST]** CAPITAL PROTECTED (₹99,020.14 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-04 22:21 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 43.2, 15m RSI 39.9).
 - **[2026-12-04 22:21 IST]** SKIPPED [GOLDPETAL]: Overbought (1H RSI 65.1, 15m RSI 74.0) — skipping chase.
-- **[2026-12-04 22:21 IST]** SKIPPED [CRUDEOILM] SHORT: 1-lot risk ₹944 or margin ₹25,568 exceeds safe budget (Max risk ₹891).
-- **[2026-12-04 22:18 IST]** CAPITAL PROTECTED (₹99,020.14 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
-- **[2026-12-04 22:18 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 43.8, 15m RSI 40.9).
-- **[2026-12-04 22:18 IST]** SKIPPED [GOLDPETAL]: Overbought (1H RSI 65.1, 15m RSI 73.4) — skipping chase.
