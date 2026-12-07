@@ -8,21 +8,21 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-07 18:34 IST` | **Macro Regime:** `NORMAL | VIX +5.49% | DXY -0.21% | USDINR ₹92.72`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹100,025.14`** (🟢 **Net P&L:** `+₹25.14` / `+0.03%` | **Fees Paid:** `₹175.00`)
+- **Updated:** `2026-12-07 18:37 IST` | **Macro Regime:** `NORMAL | VIX +5.49% | DXY -0.21% | USDINR ₹92.72`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹99,865.14`** (🔴 **Net P&L:** `-₹134.86` / `-0.13%` | **Fees Paid:** `₹175.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-+ EQUITY  | ₹100,025.14 | Net P&L: +₹25.14 (+0.03%) | Cash: ₹39,935.14 | Margin: ₹59,085.00
-- OPEN [GOLDPETAL] LONG x5 | Entry ₹12,983.00 -> Live ₹12,960.00 | P&L: -₹115.00
-+ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,772.00 -> Live ₹7,716.00 | P&L: +₹1,120.00
+- EQUITY  | ₹99,865.14 | Net P&L: -₹134.86 (-0.13%) | Cash: ₹39,935.14 | Margin: ₹59,085.00
+- OPEN [GOLDPETAL] LONG x5 | Entry ₹12,983.00 -> Live ₹12,964.00 | P&L: -₹95.00
++ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,772.00 -> Live ₹7,725.00 | P&L: +₹940.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **GOLDPETAL** (`GOLD`) | LONG (x5) | ₹7,789.80 | ₹12,983.00 | **₹12,960.00** | ₹12,833.69 | ₹13,206.97 / ₹13,401.07 | 🔴 **-₹115.00** |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹51,295.20 | ₹7,772.00 | **₹7,716.00** | ₹7,834.65 | ₹7,678.02 / ₹7,596.58 | 🟢 **+₹1,120.00** |
+| **GOLDPETAL** (`GOLD`) | LONG (x5) | ₹7,789.80 | ₹12,983.00 | **₹12,964.00** | ₹12,833.69 | ₹13,206.97 / ₹13,401.07 | 🔴 **-₹95.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹51,295.20 | ₹7,772.00 | **₹7,725.00** | ₹7,768.18 | ₹7,678.02 / ₹7,596.58 | 🟢 **+₹940.00** |
 
 ## Recent Closed Trades (1)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -30,6 +30,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹979.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-07 18:35 IST]** PRE-EVENT SHIELD [CRUDEOILM] profit >= +0.20R ahead of US macro spike -> SL locked at Breakeven ₹7,772.00
 - **[2026-12-07 18:34 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 33.4, 15m RSI 39.7).
 - **[2026-12-07 18:31 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 32.9, 15m RSI 38.2).
 - **[2026-12-07 18:28 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 33.4, 15m RSI 39.7).
@@ -49,4 +50,3 @@
 - **[2026-12-07 17:45 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 35.5, 15m RSI 43.9).
 - **[2026-12-07 17:42 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 36.9, 15m RSI 46.7).
 - **[2026-12-07 17:39 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 35.4, 15m RSI 43.8).
-- **[2026-12-07 17:36 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 34.0, 15m RSI 41.2).
