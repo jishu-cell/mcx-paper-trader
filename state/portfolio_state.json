@@ -15,7 +15,7 @@
   "max_drawdown_pct": 1.9,
   "wins": 3,
   "losses": 4,
-  "macro_regime": "NORMAL | VIX -5.85% | DXY +0.08% | USDINR \u20b992.53",
+  "macro_regime": "NORMAL | VIX -6.19% | DXY +0.09% | USDINR \u20b992.53",
   "shock_mode": false,
   "open_trades": [],
   "closed_trades": [
