@@ -3,49 +3,21 @@
   "session_date_ist": "2026-12-08",
   "market_close_ist": "2026-12-08 23:55 IST",
   "auto_squareoff_ist": "2026-12-08 23:40 IST",
-  "last_updated_ist": "2026-12-08 18:50 IST",
+  "last_updated_ist": "2026-12-08 18:52 IST",
   "starting_capital": 100000.0,
-  "equity": 102602.24,
-  "cash_inr": 81583.49,
-  "margin_used_inr": 20743.75,
-  "realized_pnl_inr": 2327.24,
-  "unrealized_pnl_inr": 275.0,
-  "total_fees_inr": 740.0,
+  "equity": 102222.24,
+  "cash_inr": 102222.24,
+  "margin_used_inr": 0,
+  "realized_pnl_inr": 2222.24,
+  "unrealized_pnl_inr": 0,
+  "total_fees_inr": 820.0,
   "peak_equity": 103132.24,
   "max_drawdown_pct": 1.9,
   "wins": 2,
-  "losses": 3,
-  "macro_regime": "NORMAL | VIX -4.39% | DXY +0.21% | USDINR \u20b992.53",
+  "losses": 4,
+  "macro_regime": "NORMAL | VIX -4.30% | DXY +0.20% | USDINR \u20b992.53",
   "shock_mode": false,
-  "open_trades": [
-    {
-      "id": "NATGASMINI-173247",
-      "commodity": "NATURALGAS",
-      "contract": "NATGASMINI",
-      "tv_symbol": "MCX:NATGASMINI1!",
-      "side": "LONG",
-      "lots_initial": 1,
-      "lots_open": 1,
-      "lot_multiplier": 250,
-      "margin_per_lot_inr": 20743.75,
-      "margin_locked_inr": 20743.75,
-      "fee_per_lot_inr": 80,
-      "entry_inr": 332.0,
-      "live_inr": 333.1,
-      "best_inr": 334.5,
-      "initial_sl_inr": 328.22,
-      "sl_inr": 332.0,
-      "t1_inr": 337.67,
-      "t2_inr": 342.58,
-      "atr_inr": 2.7,
-      "t1_done": false,
-      "breakeven_armed": true,
-      "unrealized_pnl_inr": 275.0,
-      "partial_realized_inr": 0.0,
-      "opened_at_ist": "2026-12-08 17:32 IST",
-      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 57.9, 15m RSI 48.2 | Risk \u20b9945"
-    }
-  ],
+  "open_trades": [],
   "closed_trades": [
     {
       "id": "GOLDPETAL-155342",
@@ -152,17 +124,25 @@
       "net_pnl_inr": 1870.0,
       "opened_at_ist": "2026-12-08 11:35 IST",
       "closed_at_ist": "2026-12-08 17:00 IST"
+    },
+    {
+      "id": "NATGASMINI-173247",
+      "commodity": "NATURALGAS",
+      "contract": "NATGASMINI",
+      "side": "LONG",
+      "lots": 1,
+      "margin_inr": 20743.75,
+      "entry_inr": 332.0,
+      "exit_inr": 331.9,
+      "exit_reason": "BREAKEVEN_TRAIL_STOP",
+      "gross_pnl_inr": -25.0,
+      "fees_inr": 80,
+      "net_pnl_inr": -105.0,
+      "opened_at_ist": "2026-12-08 17:32 IST",
+      "closed_at_ist": "2026-12-08 18:52 IST"
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-08 16:51 IST",
-      "equity": 102657.24
-    },
-    {
-      "time_ist": "2026-12-08 16:52 IST",
-      "equity": 102732.24
-    },
     {
       "time_ist": "2026-12-08 16:53 IST",
       "equity": 102682.24
@@ -634,17 +614,17 @@
     {
       "time_ist": "2026-12-08 18:50 IST",
       "equity": 102502.24
+    },
+    {
+      "time_ist": "2026-12-08 18:51 IST",
+      "equity": 102602.24
+    },
+    {
+      "time_ist": "2026-12-08 18:52 IST",
+      "equity": 102352.24
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-08 17:08 IST",
-      "message": "CAPITAL PROTECTED (\u20b9102,327.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
-    },
-    {
-      "time_ist": "2026-12-08 17:11 IST",
-      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 53.6, 15m RSI 68.6)."
-    },
     {
       "time_ist": "2026-12-08 17:11 IST",
       "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.2, 15m RSI 54.3)."
@@ -956,6 +936,14 @@
     {
       "time_ist": "2026-12-08 18:49 IST",
       "message": "WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) \u2014 waiting for spike to settle."
+    },
+    {
+      "time_ist": "2026-12-08 18:52 IST",
+      "message": "CLOSED [NATGASMINI] LONG x1 (BREAKEVEN_TRAIL_STOP) | Entry \u20b9332.00 -> Exit \u20b9331.90 | Net P&L: -\u20b9105.00"
+    },
+    {
+      "time_ist": "2026-12-08 18:52 IST",
+      "message": "WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) \u2014 waiting for spike to settle."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -975,5 +963,5 @@
       "timestamp_ist": "2026-12-08 11:32 IST"
     }
   ],
-  "last_updated_ts": 1796736048
+  "last_updated_ts": 1796736175
 }
