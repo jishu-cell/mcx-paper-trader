@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-08 09:38 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +7.34% | DXY +0.07% | USDINR ₹92.59`
+- **Updated:** `2026-12-08 09:40 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +7.34% | DXY +0.07% | USDINR ₹92.53`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹100,509.24`** (🟢 **Net P&L:** `+₹509.24` / `+0.51%` | **Fees Paid:** `₹660.00`)
 
 ## Live Green/Red P&L Ticker
@@ -31,6 +31,10 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹979.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-08 09:40 IST]** CAPITAL PROTECTED (₹100,509.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-08 09:40 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.7, 15m RSI 62.9).
+- **[2026-12-08 09:40 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 57.7, 15m RSI 58.3).
+- **[2026-12-08 09:40 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 29.8, 15m RSI 44.7).
 - **[2026-12-08 09:37 IST]** CAPITAL PROTECTED (₹100,509.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-08 09:00 IST]** NEW MCX SESSION STARTED (2026-12-08 09:00 IST) — tracking 09:00-09:45 IST Opening Range.
 - **[2026-12-07 23:53 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
@@ -47,7 +51,3 @@
 - **[2026-12-07 22:07 IST]** TRAIL ARMED [CRUDEOILM] reached T1 ₹7,649.73 -> SL moved to Breakeven ₹7,751.00
 - **[2026-12-07 22:07 IST]** CLOSED [CRUDEOILM] SHORT x1 (T1_PARTIAL_1.5R) | Entry ₹7,751.00 -> Exit ₹7,649.73 | Net P&L: +₹922.70
 - **[2026-12-07 22:04 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 40.5, 15m RSI 51.3).
-- **[2026-12-07 21:57 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 42.0, 15m RSI 52.9).
-- **[2026-12-07 21:54 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 44.0, 15m RSI 55.5).
-- **[2026-12-07 21:52 IST]** RISK-FREE [CRUDEOILM] +0.85R reached -> SL shifted to Breakeven ₹7,751.00
-- **[2026-12-07 21:51 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 44.3, 15m RSI 54.8).
