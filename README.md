@@ -8,19 +8,19 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-08 23:11 IST` | **Macro Regime:** `NORMAL | VIX -3.74% | DXY +0.04% | USDINR ₹92.53`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹103,622.24`** (🟢 **Net P&L:** `+₹3,622.24` / `+3.62%` | **Fees Paid:** `₹820.00`)
+- **Updated:** `2026-12-08 23:13 IST` | **Macro Regime:** `NORMAL | VIX -3.65% | DXY +0.04% | USDINR ₹92.53`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹103,547.24`** (🟢 **Net P&L:** `+₹3,547.24` / `+3.55%` | **Fees Paid:** `₹820.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-+ EQUITY  | ₹103,622.24 | Net P&L: +₹3,622.24 (+3.62%) | Cash: ₹81,378.49 | Margin: ₹20,843.75
-+ OPEN [NATGASMINI] LONG x1 | Entry ₹333.60 -> Live ₹339.20 | P&L: +₹1,400.00
++ EQUITY  | ₹103,547.24 | Net P&L: +₹3,547.24 (+3.55%) | Cash: ₹81,378.49 | Margin: ₹20,843.75
++ OPEN [NATGASMINI] LONG x1 | Entry ₹333.60 -> Live ₹338.90 | P&L: +₹1,325.00
 ```
 
 ## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹20,843.75 | ₹333.60 | **₹339.20** | ₹336.14 | ₹339.35 / ₹344.32 | 🟢 **+₹1,400.00** |
+| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹20,843.75 | ₹333.60 | **₹338.90** | ₹336.14 | ₹339.35 / ₹344.32 | 🟢 **+₹1,325.00** |
 
 ## Recent Closed Trades (7)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -34,7 +34,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-08 23:08 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
+- **[2026-12-08 23:11 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-08 22:38 IST]** TRAIL ARMED [NATGASMINI] reached T1 ₹339.35 -> SL moved to Breakeven ₹333.60
 - **[2026-12-08 22:37 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-08 22:28 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.7, 15m RSI 46.3).
