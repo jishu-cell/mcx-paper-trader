@@ -8,19 +8,19 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-08 13:30 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +7.34% | DXY +0.07% | USDINR ₹92.60`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹101,407.24`** (🟢 **Net P&L:** `+₹1,407.24` / `+1.41%` | **Fees Paid:** `₹660.00`)
+- **Updated:** `2026-12-08 13:32 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +7.34% | DXY +0.07% | USDINR ₹92.60`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹101,432.24`** (🟢 **Net P&L:** `+₹1,432.24` / `+1.43%` | **Fees Paid:** `₹660.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-+ EQUITY  | ₹101,407.24 | Net P&L: +₹1,407.24 (+1.41%) | Cash: ₹79,982.24 | Margin: ₹20,475.00
-+ OPEN [NATGASMINI] LONG x1 | Entry ₹327.70 -> Live ₹331.50 | P&L: +₹950.00
++ EQUITY  | ₹101,432.24 | Net P&L: +₹1,432.24 (+1.43%) | Cash: ₹79,982.24 | Margin: ₹20,475.00
++ OPEN [NATGASMINI] LONG x1 | Entry ₹327.70 -> Live ₹331.60 | P&L: +₹975.00
 ```
 
 ## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹20,475.00 | ₹327.70 | **₹331.50** | ₹328.98 | ₹333.55 / ₹338.62 | 🟢 **+₹950.00** |
+| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹20,475.00 | ₹327.70 | **₹331.60** | ₹329.08 | ₹333.55 / ₹338.62 | 🟢 **+₹975.00** |
 
 ## Recent Closed Trades (5)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
