@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-07",
   "market_close_ist": "2026-12-07 23:55 IST",
   "auto_squareoff_ist": "2026-12-07 23:40 IST",
-  "last_updated_ist": "2026-12-08 08:31 IST",
+  "last_updated_ist": "2026-12-08 08:42 IST",
   "starting_capital": 100000.0,
   "equity": 100509.24,
   "cash_inr": 100509.24,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 1.9,
   "wins": 1,
   "losses": 3,
-  "macro_regime": "SHOCK_VOLATILITY | VIX +7.34% | DXY +0.07% | USDINR \u20b992.71",
+  "macro_regime": "SHOCK_VOLATILITY | VIX +7.34% | DXY +0.06% | USDINR \u20b992.71",
   "shock_mode": true,
   "open_trades": [],
   "closed_trades": [
@@ -101,10 +101,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-07 22:45 IST",
-      "equity": 100849.24
-    },
     {
       "time_ist": "2026-12-07 22:46 IST",
       "equity": 100909.24
@@ -579,6 +575,10 @@
     },
     {
       "time_ist": "2026-12-08 08:31 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 08:42 IST",
       "equity": 100509.24
     }
   ],
