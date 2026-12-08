@@ -34,6 +34,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-09 03:24 IST]** MISSED_RUN_LOGGED: 208 min gap detected before MCX check.
 - **[2026-12-09 03:14 IST]** MISSED_RUN_LOGGED: 198 min gap detected before MCX check.
 - **[2026-12-09 03:03 IST]** MISSED_RUN_LOGGED: 187 min gap detected before MCX check.
 - **[2026-12-09 02:53 IST]** MISSED_RUN_LOGGED: 177 min gap detected before MCX check.
@@ -53,4 +54,3 @@
 - **[2026-12-09 00:24 IST]** MISSED_RUN_LOGGED: 28 min gap detected before MCX check.
 - **[2026-12-09 00:14 IST]** MISSED_RUN_LOGGED: 18 min gap detected before MCX check.
 - **[2026-12-08 23:52 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
-- **[2026-12-08 23:34 IST]** CLOSED [NATGASMINI] LONG x1 (BREAKEVEN_TRAIL_STOP) | Entry ₹333.60 -> Exit ₹336.00 | Net P&L: +₹520.00
