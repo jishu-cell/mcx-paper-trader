@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-08 09:15 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +7.34% | DXY +0.07% | USDINR ₹92.47`
+- **Updated:** `2026-12-08 09:17 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +7.34% | DXY +0.07% | USDINR ₹92.48`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹100,509.24`** (🟢 **Net P&L:** `+₹509.24` / `+0.51%` | **Fees Paid:** `₹660.00`)
 
 ## Live Green/Red P&L Ticker
@@ -31,7 +31,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹979.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-08 09:12 IST]** CAPITAL PROTECTED (₹100,509.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-08 09:15 IST]** CAPITAL PROTECTED (₹100,509.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-08 09:00 IST]** NEW MCX SESSION STARTED (2026-12-08 09:00 IST) — tracking 09:00-09:45 IST Opening Range.
 - **[2026-12-07 23:53 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-07 23:40 IST]** CLOSED [CRUDEOILM] SHORT x1 (EOD_2340_SQUARE_OFF) | Entry ₹7,751.00 -> Exit ₹7,638.00 | Net P&L: +₹1,040.00
