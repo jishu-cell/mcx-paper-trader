@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-08 09:44 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +7.34% | DXY +0.06% | USDINR ₹92.58`
+- **Updated:** `2026-12-08 09:46 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +7.34% | DXY +0.06% | USDINR ₹92.59`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹100,509.24`** (🟢 **Net P&L:** `+₹509.24` / `+0.51%` | **Fees Paid:** `₹660.00`)
 
 ## Live Green/Red P&L Ticker
@@ -31,6 +31,10 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹979.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-08 09:46 IST]** CAPITAL PROTECTED (₹100,509.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-08 09:46 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 49.9, 15m RSI 60.9).
+- **[2026-12-08 09:46 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.6, 15m RSI 53.4).
+- **[2026-12-08 09:46 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 29.7, 15m RSI 44.0).
 - **[2026-12-08 09:43 IST]** CAPITAL PROTECTED (₹100,509.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-08 09:43 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.7, 15m RSI 63.3).
 - **[2026-12-08 09:43 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 57.4, 15m RSI 57.5).
@@ -47,7 +51,3 @@
 - **[2026-12-07 23:38 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-07 22:26 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 43.0, 15m RSI 53.7).
 - **[2026-12-07 22:23 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 42.0, 15m RSI 52.7).
-- **[2026-12-07 22:20 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 42.0, 15m RSI 52.8).
-- **[2026-12-07 22:17 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.7, 15m RSI 52.3).
-- **[2026-12-07 22:14 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.7, 15m RSI 52.5).
-- **[2026-12-07 22:10 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 38.2, 15m RSI 48.5).
