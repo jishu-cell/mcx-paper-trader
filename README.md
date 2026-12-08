@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-08 23:36 IST` | **Macro Regime:** `NORMAL | VIX -5.03% | DXY +0.07% | USDINR ₹92.53`
+- **Updated:** `2026-12-08 23:38 IST` | **Macro Regime:** `NORMAL | VIX -5.55% | DXY +0.07% | USDINR ₹92.53`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹102,742.24`** (🟢 **Net P&L:** `+₹2,742.24` / `+2.74%` | **Fees Paid:** `₹900.00`)
 
 ## Live Green/Red P&L Ticker
@@ -34,7 +34,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-08 23:34 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
+- **[2026-12-08 23:37 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-08 23:34 IST]** CLOSED [NATGASMINI] LONG x1 (BREAKEVEN_TRAIL_STOP) | Entry ₹333.60 -> Exit ₹336.00 | Net P&L: +₹520.00
 - **[2026-12-08 23:32 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-08 22:38 IST]** TRAIL ARMED [NATGASMINI] reached T1 ₹339.35 -> SL moved to Breakeven ₹333.60
