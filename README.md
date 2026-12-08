@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-08 18:08 IST` | **Macro Regime:** `NORMAL | VIX -5.03% | DXY +0.26% | USDINR ₹92.53`
+- **Updated:** `2026-12-08 18:10 IST` | **Macro Regime:** `NORMAL | VIX -4.77% | DXY +0.28% | USDINR ₹92.53`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹102,377.24`** (🟢 **Net P&L:** `+₹2,377.24` / `+2.38%` | **Fees Paid:** `₹740.00`)
 
 ## Live Green/Red P&L Ticker
@@ -33,6 +33,8 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-08 18:09 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.9, 15m RSI 42.7).
+- **[2026-12-08 18:09 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.0, 15m RSI 56.5).
 - **[2026-12-08 18:06 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.9, 15m RSI 43.0).
 - **[2026-12-08 18:06 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.0, 15m RSI 57.6).
 - **[2026-12-08 18:03 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.9, 15m RSI 39.2).
@@ -51,5 +53,3 @@
 - **[2026-12-08 17:45 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.0, 15m RSI 62.7).
 - **[2026-12-08 17:41 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.9, 15m RSI 52.7).
 - **[2026-12-08 17:41 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.0, 15m RSI 61.8).
-- **[2026-12-08 17:38 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.9, 15m RSI 52.7).
-- **[2026-12-08 17:38 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 53.2, 15m RSI 64.3).
