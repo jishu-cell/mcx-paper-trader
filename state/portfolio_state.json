@@ -3,21 +3,49 @@
   "session_date_ist": "2026-12-08",
   "market_close_ist": "2026-12-08 23:55 IST",
   "auto_squareoff_ist": "2026-12-08 23:40 IST",
-  "last_updated_ist": "2026-12-08 11:19 IST",
+  "last_updated_ist": "2026-12-08 11:35 IST",
   "starting_capital": 100000.0,
-  "equity": 100509.24,
-  "cash_inr": 100509.24,
-  "margin_used_inr": 0,
-  "realized_pnl_inr": 509.24,
-  "unrealized_pnl_inr": 0,
+  "equity": 100432.24,
+  "cash_inr": 79982.24,
+  "margin_used_inr": 20475.0,
+  "realized_pnl_inr": 457.24,
+  "unrealized_pnl_inr": -25.0,
   "total_fees_inr": 660.0,
   "peak_equity": 101034.24,
   "max_drawdown_pct": 1.9,
   "wins": 1,
   "losses": 3,
-  "macro_regime": "SHOCK_VOLATILITY | VIX +7.34% | DXY +0.07% | USDINR \u20b992.51",
+  "macro_regime": "SHOCK_VOLATILITY | VIX +7.34% | DXY +0.07% | USDINR \u20b992.48",
   "shock_mode": true,
-  "open_trades": [],
+  "open_trades": [
+    {
+      "id": "NATGASMINI-113522",
+      "commodity": "NATURALGAS",
+      "contract": "NATGASMINI",
+      "tv_symbol": "MCX:NATGASMINI1!",
+      "side": "LONG",
+      "lots_initial": 1,
+      "lots_open": 1,
+      "lot_multiplier": 250,
+      "margin_per_lot_inr": 20475.0,
+      "margin_locked_inr": 20475.0,
+      "fee_per_lot_inr": 80,
+      "entry_inr": 327.7,
+      "live_inr": 327.6,
+      "best_inr": 327.7,
+      "initial_sl_inr": 323.8,
+      "sl_inr": 323.8,
+      "t1_inr": 333.55,
+      "t2_inr": 338.62,
+      "atr_inr": 2.17,
+      "t1_done": false,
+      "breakeven_armed": false,
+      "unrealized_pnl_inr": -25.0,
+      "partial_realized_inr": 0.0,
+      "opened_at_ist": "2026-12-08 11:35 IST",
+      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 53.9, 15m RSI 64.4 | Risk \u20b9975"
+    }
+  ],
   "closed_trades": [
     {
       "id": "GOLDPETAL-155342",
@@ -29,11 +57,13 @@
       "entry_inr": 12638.0,
       "exit_inr": 12752.98,
       "exit_reason": "STOP_LOSS",
-      "gross_pnl_inr": -804.86,
+      "gross_pnl_inr": -811.86,
       "fees_inr": 175,
-      "net_pnl_inr": -979.86,
+      "net_pnl_inr": -986.86,
       "opened_at_ist": "2026-12-04 15:53 IST",
-      "closed_at_ist": "2026-12-04 19:01 IST"
+      "closed_at_ist": "2026-12-04 19:01 IST",
+      "as_booked_net_pnl_inr": -979.86,
+      "slippage_cost_inr": 7.0
     },
     {
       "id": "CRUDEOILM-151154",
@@ -45,11 +75,13 @@
       "entry_inr": 7772.0,
       "exit_inr": 7768.18,
       "exit_reason": "BREAKEVEN_TRAIL_STOP",
-      "gross_pnl_inr": 76.4,
+      "gross_pnl_inr": 56.4,
       "fees_inr": 180,
-      "net_pnl_inr": -103.6,
+      "net_pnl_inr": -123.6,
       "opened_at_ist": "2026-12-07 15:11 IST",
-      "closed_at_ist": "2026-12-07 19:02 IST"
+      "closed_at_ist": "2026-12-07 19:02 IST",
+      "as_booked_net_pnl_inr": -103.6,
+      "slippage_cost_inr": 20.0
     },
     {
       "id": "CRUDEOILM-191848",
@@ -61,11 +93,13 @@
       "entry_inr": 7751.0,
       "exit_inr": 7649.73,
       "exit_reason": "T1_PARTIAL_1.5R",
-      "gross_pnl_inr": 1012.7,
+      "gross_pnl_inr": 1002.7,
       "fees_inr": 90,
-      "net_pnl_inr": 922.7,
+      "net_pnl_inr": 912.7,
       "opened_at_ist": "2026-12-07 19:18 IST",
-      "closed_at_ist": "2026-12-07 22:07 IST"
+      "closed_at_ist": "2026-12-07 22:07 IST",
+      "as_booked_net_pnl_inr": 922.7,
+      "slippage_cost_inr": 10.0
     },
     {
       "id": "GOLDPETAL-114936",
@@ -77,11 +111,13 @@
       "entry_inr": 12983.0,
       "exit_inr": 12934.0,
       "exit_reason": "EOD_2340_SQUARE_OFF",
-      "gross_pnl_inr": -245.0,
+      "gross_pnl_inr": -250.0,
       "fees_inr": 125,
-      "net_pnl_inr": -370.0,
+      "net_pnl_inr": -375.0,
       "opened_at_ist": "2026-12-07 11:49 IST",
-      "closed_at_ist": "2026-12-07 23:40 IST"
+      "closed_at_ist": "2026-12-07 23:40 IST",
+      "as_booked_net_pnl_inr": -370.0,
+      "slippage_cost_inr": 5.0
     },
     {
       "id": "CRUDEOILM-191848",
@@ -93,26 +129,16 @@
       "entry_inr": 7751.0,
       "exit_inr": 7638.0,
       "exit_reason": "EOD_2340_SQUARE_OFF",
-      "gross_pnl_inr": 1130.0,
+      "gross_pnl_inr": 1120.0,
       "fees_inr": 90,
-      "net_pnl_inr": 1040.0,
+      "net_pnl_inr": 1030.0,
       "opened_at_ist": "2026-12-07 19:18 IST",
-      "closed_at_ist": "2026-12-07 23:40 IST"
+      "closed_at_ist": "2026-12-07 23:40 IST",
+      "as_booked_net_pnl_inr": 1040.0,
+      "slippage_cost_inr": 10.0
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-08 09:19 IST",
-      "equity": 100509.24
-    },
-    {
-      "time_ist": "2026-12-08 09:20 IST",
-      "equity": 100509.24
-    },
-    {
-      "time_ist": "2026-12-08 09:21 IST",
-      "equity": 100509.24
-    },
     {
       "time_ist": "2026-12-08 09:22 IST",
       "equity": 100509.24
@@ -580,21 +606,21 @@
     {
       "time_ist": "2026-12-08 11:19 IST",
       "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:20 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:21 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:35 IST",
+      "equity": 100457.24
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-08 10:20 IST",
-      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 29.7, 15m RSI 44.8)."
-    },
-    {
-      "time_ist": "2026-12-08 10:20 IST",
-      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.2, 15m RSI 50.7)."
-    },
-    {
-      "time_ist": "2026-12-08 10:20 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.1, 15m RSI 50.5)."
-    },
     {
       "time_ist": "2026-12-08 10:20 IST",
       "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
@@ -902,6 +928,36 @@
     {
       "time_ist": "2026-12-08 11:18 IST",
       "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 11:35 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 32.1, 15m RSI 50.6)."
+    },
+    {
+      "time_ist": "2026-12-08 11:35 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 56.3, 15m RSI 54.6)."
+    },
+    {
+      "time_ist": "2026-12-08 11:35 IST",
+      "message": "OPENED [NATGASMINI] LONG x1 @ \u20b9327.60 | Margin \u20b920,475 | SL \u20b9323.80 | T1 \u20b9333.55 | T2 \u20b9338.62"
     }
-  ]
+  ],
+  "audit_as_booked_snapshot": {
+    "captured_at_ist": "2026-12-08 11:32 IST",
+    "equity": 100509.24,
+    "realized_pnl_inr": 509.24,
+    "unrealized_pnl_inr": 0
+  },
+  "adjustments": [
+    {
+      "migration_tag": "AUDIT_2026_12_08",
+      "trade_id": "MCX-ALL-CLOSED",
+      "old_value": 100509.24,
+      "new_value": 100457.24,
+      "delta_inr": -52.0,
+      "reason": "Applied >=1 tick exit slippage across 5 closed MCX trades (\u20b952.00 total).",
+      "timestamp_ist": "2026-12-08 11:32 IST"
+    }
+  ],
+  "last_updated_ts": 1796709922
 }

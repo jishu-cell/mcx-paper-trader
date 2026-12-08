@@ -1,0 +1,907 @@
+{
+  "started_at_ist": "2026-12-04 15:53 IST",
+  "session_date_ist": "2026-12-08",
+  "market_close_ist": "2026-12-08 23:55 IST",
+  "auto_squareoff_ist": "2026-12-08 23:40 IST",
+  "last_updated_ist": "2026-12-08 11:21 IST",
+  "starting_capital": 100000.0,
+  "equity": 100509.24,
+  "cash_inr": 100509.24,
+  "margin_used_inr": 0,
+  "realized_pnl_inr": 509.24,
+  "unrealized_pnl_inr": 0,
+  "total_fees_inr": 660.0,
+  "peak_equity": 101034.24,
+  "max_drawdown_pct": 1.9,
+  "wins": 1,
+  "losses": 3,
+  "macro_regime": "SHOCK_VOLATILITY | VIX +7.34% | DXY +0.07% | USDINR \u20b992.51",
+  "shock_mode": true,
+  "open_trades": [],
+  "closed_trades": [
+    {
+      "id": "GOLDPETAL-155342",
+      "commodity": "GOLD",
+      "contract": "GOLDPETAL",
+      "side": "SHORT",
+      "lots": 7,
+      "margin_inr": 10615.92,
+      "entry_inr": 12638.0,
+      "exit_inr": 12752.98,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl_inr": -804.86,
+      "fees_inr": 175,
+      "net_pnl_inr": -979.86,
+      "opened_at_ist": "2026-12-04 15:53 IST",
+      "closed_at_ist": "2026-12-04 19:01 IST"
+    },
+    {
+      "id": "CRUDEOILM-151154",
+      "commodity": "CRUDEOIL",
+      "contract": "CRUDEOILM",
+      "side": "SHORT",
+      "lots": 2,
+      "margin_inr": 51295.2,
+      "entry_inr": 7772.0,
+      "exit_inr": 7768.18,
+      "exit_reason": "BREAKEVEN_TRAIL_STOP",
+      "gross_pnl_inr": 76.4,
+      "fees_inr": 180,
+      "net_pnl_inr": -103.6,
+      "opened_at_ist": "2026-12-07 15:11 IST",
+      "closed_at_ist": "2026-12-07 19:02 IST"
+    },
+    {
+      "id": "CRUDEOILM-191848",
+      "commodity": "CRUDEOIL",
+      "contract": "CRUDEOILM",
+      "side": "SHORT",
+      "lots": 1,
+      "margin_inr": 25578.3,
+      "entry_inr": 7751.0,
+      "exit_inr": 7649.73,
+      "exit_reason": "T1_PARTIAL_1.5R",
+      "gross_pnl_inr": 1012.7,
+      "fees_inr": 90,
+      "net_pnl_inr": 922.7,
+      "opened_at_ist": "2026-12-07 19:18 IST",
+      "closed_at_ist": "2026-12-07 22:07 IST"
+    },
+    {
+      "id": "GOLDPETAL-114936",
+      "commodity": "GOLD",
+      "contract": "GOLDPETAL",
+      "side": "LONG",
+      "lots": 5,
+      "margin_inr": 7789.8,
+      "entry_inr": 12983.0,
+      "exit_inr": 12934.0,
+      "exit_reason": "EOD_2340_SQUARE_OFF",
+      "gross_pnl_inr": -245.0,
+      "fees_inr": 125,
+      "net_pnl_inr": -370.0,
+      "opened_at_ist": "2026-12-07 11:49 IST",
+      "closed_at_ist": "2026-12-07 23:40 IST"
+    },
+    {
+      "id": "CRUDEOILM-191848",
+      "commodity": "CRUDEOIL",
+      "contract": "CRUDEOILM",
+      "side": "SHORT",
+      "lots": 1,
+      "margin_inr": 25578.3,
+      "entry_inr": 7751.0,
+      "exit_inr": 7638.0,
+      "exit_reason": "EOD_2340_SQUARE_OFF",
+      "gross_pnl_inr": 1130.0,
+      "fees_inr": 90,
+      "net_pnl_inr": 1040.0,
+      "opened_at_ist": "2026-12-07 19:18 IST",
+      "closed_at_ist": "2026-12-07 23:40 IST"
+    }
+  ],
+  "equity_history": [
+    {
+      "time_ist": "2026-12-08 09:21 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:22 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:23 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:24 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:25 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:26 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:27 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:28 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:29 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:30 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:31 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:32 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:33 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:34 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:35 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:36 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:37 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:38 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:39 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:40 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:41 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:42 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:43 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:44 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:45 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:46 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:47 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:48 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:49 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:50 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:51 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:52 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:53 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:54 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:55 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:56 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:57 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:58 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 09:59 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:00 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:01 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:02 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:03 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:04 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:05 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:06 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:07 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:08 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:09 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:10 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:11 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:12 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:13 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:14 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:15 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:16 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:17 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:18 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:19 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:20 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:22 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:23 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:24 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:25 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:26 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:27 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:28 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:29 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:30 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:31 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:32 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:33 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:34 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:35 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:36 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:37 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:38 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:39 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:40 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:41 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:42 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:43 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:44 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:45 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:46 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:47 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:48 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:49 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:50 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:51 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:52 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:53 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:54 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:55 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:56 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:57 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:58 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 10:59 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:00 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:01 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:02 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:03 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:04 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:05 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:06 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:07 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:08 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:09 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:10 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:11 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:12 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:13 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:14 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:15 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:16 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:17 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:18 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:19 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:20 IST",
+      "equity": 100509.24
+    },
+    {
+      "time_ist": "2026-12-08 11:21 IST",
+      "equity": 100509.24
+    }
+  ],
+  "decision_logs": [
+    {
+      "time_ist": "2026-12-08 10:20 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 29.7, 15m RSI 44.8)."
+    },
+    {
+      "time_ist": "2026-12-08 10:20 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.2, 15m RSI 50.7)."
+    },
+    {
+      "time_ist": "2026-12-08 10:20 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.1, 15m RSI 50.5)."
+    },
+    {
+      "time_ist": "2026-12-08 10:20 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 10:23 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 29.4, 15m RSI 43.5)."
+    },
+    {
+      "time_ist": "2026-12-08 10:23 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.6, 15m RSI 47.2)."
+    },
+    {
+      "time_ist": "2026-12-08 10:23 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.1, 15m RSI 50.5)."
+    },
+    {
+      "time_ist": "2026-12-08 10:23 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 10:26 IST",
+      "message": "SKIPPED [CRUDEOILM]: Oversold (1H RSI 28.9, 15m RSI 40.7) \u2014 avoiding short-into-bounce trap."
+    },
+    {
+      "time_ist": "2026-12-08 10:26 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.6, 15m RSI 44.6)."
+    },
+    {
+      "time_ist": "2026-12-08 10:26 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.2, 15m RSI 50.5)."
+    },
+    {
+      "time_ist": "2026-12-08 10:26 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 10:29 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 29.5, 15m RSI 44.2)."
+    },
+    {
+      "time_ist": "2026-12-08 10:29 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.8, 15m RSI 47.5)."
+    },
+    {
+      "time_ist": "2026-12-08 10:29 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.1, 15m RSI 50.5)."
+    },
+    {
+      "time_ist": "2026-12-08 10:29 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 10:32 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 28.9, 15m RSI 40.7)."
+    },
+    {
+      "time_ist": "2026-12-08 10:32 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.5, 15m RSI 43.4)."
+    },
+    {
+      "time_ist": "2026-12-08 10:32 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.2, 15m RSI 51.3)."
+    },
+    {
+      "time_ist": "2026-12-08 10:32 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 10:35 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 29.1, 15m RSI 41.6)."
+    },
+    {
+      "time_ist": "2026-12-08 10:35 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.3, 15m RSI 44.6)."
+    },
+    {
+      "time_ist": "2026-12-08 10:35 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.2, 15m RSI 51.3)."
+    },
+    {
+      "time_ist": "2026-12-08 10:35 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 10:38 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 29.4, 15m RSI 43.1)."
+    },
+    {
+      "time_ist": "2026-12-08 10:38 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.9, 15m RSI 45.8)."
+    },
+    {
+      "time_ist": "2026-12-08 10:38 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.8, 15m RSI 50.4)."
+    },
+    {
+      "time_ist": "2026-12-08 10:38 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 10:41 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 29.8, 15m RSI 44.3)."
+    },
+    {
+      "time_ist": "2026-12-08 10:41 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.9, 15m RSI 47.7)."
+    },
+    {
+      "time_ist": "2026-12-08 10:41 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.5, 15m RSI 49.6)."
+    },
+    {
+      "time_ist": "2026-12-08 10:41 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 10:44 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 30.1, 15m RSI 45.4)."
+    },
+    {
+      "time_ist": "2026-12-08 10:44 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.8, 15m RSI 51.7)."
+    },
+    {
+      "time_ist": "2026-12-08 10:44 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.8, 15m RSI 50.4)."
+    },
+    {
+      "time_ist": "2026-12-08 10:44 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 10:47 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 29.5, 15m RSI 43.6)."
+    },
+    {
+      "time_ist": "2026-12-08 10:47 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 53.3, 15m RSI 48.7)."
+    },
+    {
+      "time_ist": "2026-12-08 10:47 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.6, 15m RSI 52.2)."
+    },
+    {
+      "time_ist": "2026-12-08 10:47 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 10:50 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 31.6, 15m RSI 49.6)."
+    },
+    {
+      "time_ist": "2026-12-08 10:50 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 53.0, 15m RSI 47.9)."
+    },
+    {
+      "time_ist": "2026-12-08 10:50 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 47.7, 15m RSI 55.1)."
+    },
+    {
+      "time_ist": "2026-12-08 10:50 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 10:54 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 31.8, 15m RSI 50.2)."
+    },
+    {
+      "time_ist": "2026-12-08 10:54 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.3, 15m RSI 47.3)."
+    },
+    {
+      "time_ist": "2026-12-08 10:54 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.2, 15m RSI 51.3)."
+    },
+    {
+      "time_ist": "2026-12-08 10:54 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 10:57 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 30.5, 15m RSI 47.3)."
+    },
+    {
+      "time_ist": "2026-12-08 10:57 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.5, 15m RSI 46.5)."
+    },
+    {
+      "time_ist": "2026-12-08 10:57 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.1, 15m RSI 48.7)."
+    },
+    {
+      "time_ist": "2026-12-08 10:57 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 11:00 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 30.8, 15m RSI 47.8)."
+    },
+    {
+      "time_ist": "2026-12-08 11:00 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.0, 15m RSI 45.9)."
+    },
+    {
+      "time_ist": "2026-12-08 11:00 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 44.8, 15m RSI 47.8)."
+    },
+    {
+      "time_ist": "2026-12-08 11:00 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 11:03 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 30.7, 15m RSI 47.2)."
+    },
+    {
+      "time_ist": "2026-12-08 11:03 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.9, 15m RSI 43.4)."
+    },
+    {
+      "time_ist": "2026-12-08 11:03 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.2, 15m RSI 51.3)."
+    },
+    {
+      "time_ist": "2026-12-08 11:03 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 11:06 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 31.1, 15m RSI 48.4)."
+    },
+    {
+      "time_ist": "2026-12-08 11:06 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.5, 15m RSI 45.0)."
+    },
+    {
+      "time_ist": "2026-12-08 11:06 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.9, 15m RSI 53.0)."
+    },
+    {
+      "time_ist": "2026-12-08 11:06 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 11:09 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 33.1, 15m RSI 53.1)."
+    },
+    {
+      "time_ist": "2026-12-08 11:09 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.6, 15m RSI 45.0)."
+    },
+    {
+      "time_ist": "2026-12-08 11:09 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.1, 15m RSI 54.4)."
+    },
+    {
+      "time_ist": "2026-12-08 11:09 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 11:12 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 34.1, 15m RSI 56.0)."
+    },
+    {
+      "time_ist": "2026-12-08 11:12 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.9, 15m RSI 48.1)."
+    },
+    {
+      "time_ist": "2026-12-08 11:12 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 47.7, 15m RSI 54.4)."
+    },
+    {
+      "time_ist": "2026-12-08 11:12 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 11:15 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 32.4, 15m RSI 51.2)."
+    },
+    {
+      "time_ist": "2026-12-08 11:15 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 53.7, 15m RSI 49.9)."
+    },
+    {
+      "time_ist": "2026-12-08 11:15 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 47.7, 15m RSI 54.4)."
+    },
+    {
+      "time_ist": "2026-12-08 11:15 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-08 11:18 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 34.0, 15m RSI 54.6)."
+    },
+    {
+      "time_ist": "2026-12-08 11:18 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 53.3, 15m RSI 49.0)."
+    },
+    {
+      "time_ist": "2026-12-08 11:18 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 49.4, 15m RSI 57.6)."
+    },
+    {
+      "time_ist": "2026-12-08 11:18 IST",
+      "message": "CAPITAL PROTECTED (\u20b9100,509.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    }
+  ]
+}
