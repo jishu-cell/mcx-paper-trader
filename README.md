@@ -8,19 +8,19 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-08 20:05 IST` | **Macro Regime:** `NORMAL | VIX -3.40% | DXY +0.12% | USDINR ₹92.53`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹101,997.24`** (🟢 **Net P&L:** `+₹1,997.24` / `+2.00%` | **Fees Paid:** `₹820.00`)
+- **Updated:** `2026-12-08 20:07 IST` | **Macro Regime:** `NORMAL | VIX -3.14% | DXY +0.11% | USDINR ₹92.53`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹102,147.24`** (🟢 **Net P&L:** `+₹2,147.24` / `+2.15%` | **Fees Paid:** `₹820.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-+ EQUITY  | ₹101,997.24 | Net P&L: +₹1,997.24 (+2.00%) | Cash: ₹81,378.49 | Margin: ₹20,843.75
-- OPEN [NATGASMINI] LONG x1 | Entry ₹333.60 -> Live ₹332.70 | P&L: -₹225.00
++ EQUITY  | ₹102,147.24 | Net P&L: +₹2,147.24 (+2.15%) | Cash: ₹81,378.49 | Margin: ₹20,843.75
+- OPEN [NATGASMINI] LONG x1 | Entry ₹333.60 -> Live ₹333.30 | P&L: -₹75.00
 ```
 
 ## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹20,843.75 | ₹333.60 | **₹332.70** | ₹329.77 | ₹339.35 / ₹344.32 | 🔴 **-₹225.00** |
+| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹20,843.75 | ₹333.60 | **₹333.30** | ₹329.77 | ₹339.35 / ₹344.32 | 🔴 **-₹75.00** |
 
 ## Recent Closed Trades (7)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -34,6 +34,8 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-08 20:05 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.5, 15m RSI 53.5).
+- **[2026-12-08 20:05 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 53.4, 15m RSI 39.4).
 - **[2026-12-08 20:02 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.5, 15m RSI 51.1).
 - **[2026-12-08 20:02 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 53.4, 15m RSI 38.6).
 - **[2026-12-08 19:59 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.5, 15m RSI 48.0).
@@ -52,5 +54,3 @@
 - **[2026-12-08 19:39 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 53.4, 15m RSI 60.4).
 - **[2026-12-08 19:36 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.9, 15m RSI 44.1).
 - **[2026-12-08 19:36 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.2, 15m RSI 57.8).
-- **[2026-12-08 19:33 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 49.8, 15m RSI 46.3).
-- **[2026-12-08 19:33 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.3, 15m RSI 55.6).
