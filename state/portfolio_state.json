@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-09",
   "market_close_ist": "2026-12-09 23:55 IST",
   "auto_squareoff_ist": "2026-12-09 23:40 IST",
-  "last_updated_ist": "2026-12-09 09:02 IST",
+  "last_updated_ist": "2026-12-09 09:04 IST",
   "starting_capital": 100000.0,
   "equity": 102742.24,
   "cash_inr": 102742.24,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 1.9,
   "wins": 3,
   "losses": 4,
-  "macro_regime": "NORMAL | VIX -6.15% | DXY -0.03% | USDINR \u20b992.53",
+  "macro_regime": "NORMAL | VIX -6.15% | DXY -0.03% | USDINR \u20b992.68",
   "shock_mode": false,
   "open_trades": [],
   "closed_trades": [
@@ -159,14 +159,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-08 21:59 IST",
-      "equity": 103147.24
-    },
-    {
-      "time_ist": "2026-12-08 22:00 IST",
-      "equity": 103047.24
-    },
     {
       "time_ist": "2026-12-08 22:01 IST",
       "equity": 103172.24
@@ -638,6 +630,14 @@
     {
       "time_ist": "2026-12-09 09:02 IST",
       "equity": 102742.24
+    },
+    {
+      "time_ist": "2026-12-09 09:03 IST",
+      "equity": 102742.24
+    },
+    {
+      "time_ist": "2026-12-09 09:04 IST",
+      "equity": 102742.24
     }
   ],
   "decision_logs": [
@@ -958,7 +958,7 @@
       "message": "NEW MCX SESSION STARTED (2026-12-09 09:00 IST) \u2014 tracking 09:00-09:45 IST Opening Range."
     },
     {
-      "time_ist": "2026-12-09 09:00 IST",
+      "time_ist": "2026-12-09 09:03 IST",
       "message": "CAPITAL PROTECTED (\u20b9102,742.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     }
   ],
@@ -979,7 +979,7 @@
       "timestamp_ist": "2026-12-08 11:32 IST"
     }
   ],
-  "last_updated_ts": 1796787130,
+  "last_updated_ts": 1796787258,
   "missed_runs": [
     {
       "detected_at_ist": "2026-12-09 00:24 IST",
