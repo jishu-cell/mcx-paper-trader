@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-09",
   "market_close_ist": "2026-12-09 23:55 IST",
   "auto_squareoff_ist": "2026-12-09 23:40 IST",
-  "last_updated_ist": "2026-12-09 17:53 IST",
+  "last_updated_ist": "2026-12-09 17:55 IST",
   "starting_capital": 100000.0,
   "equity": 99453.24,
   "cash_inr": 56556.68,
@@ -12,7 +12,7 @@
   "unrealized_pnl_inr": -884.0,
   "total_fees_inr": 1160.0,
   "peak_equity": 103747.24,
-  "max_drawdown_pct": 4.14,
+  "max_drawdown_pct": 4.18,
   "wins": 3,
   "losses": 6,
   "macro_regime": "NORMAL | VIX +3.85% | DXY -0.02% | USDINR \u20b992.52",
@@ -246,14 +246,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-09 15:54 IST",
-      "equity": 100853.24
-    },
-    {
-      "time_ist": "2026-12-09 15:55 IST",
-      "equity": 100903.24
-    },
     {
       "time_ist": "2026-12-09 15:56 IST",
       "equity": 100854.24
@@ -725,6 +717,14 @@
     {
       "time_ist": "2026-12-09 17:53 IST",
       "equity": 99501.24
+    },
+    {
+      "time_ist": "2026-12-09 17:54 IST",
+      "equity": 99459.24
+    },
+    {
+      "time_ist": "2026-12-09 17:55 IST",
+      "equity": 99415.24
     }
   ],
   "decision_logs": [
@@ -1066,7 +1066,7 @@
       "timestamp_ist": "2026-12-08 11:32 IST"
     }
   ],
-  "last_updated_ts": 1796819006,
+  "last_updated_ts": 1796819135,
   "missed_runs": [
     {
       "detected_at_ist": "2026-12-09 00:24 IST",
