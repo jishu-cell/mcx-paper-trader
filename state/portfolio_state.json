@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-09",
   "market_close_ist": "2026-12-09 23:55 IST",
   "auto_squareoff_ist": "2026-12-09 23:40 IST",
-  "last_updated_ist": "2026-12-09 13:46 IST",
+  "last_updated_ist": "2026-12-09 13:49 IST",
   "starting_capital": 100000.0,
   "equity": 101342.24,
   "cash_inr": 101342.24,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 2.32,
   "wins": 3,
   "losses": 5,
-  "macro_regime": "NORMAL | VIX -6.15% | DXY +0.04% | USDINR \u20b992.47",
+  "macro_regime": "NORMAL | VIX -6.15% | DXY +0.07% | USDINR \u20b992.47",
   "shock_mode": false,
   "open_trades": [],
   "closed_trades": [
@@ -175,18 +175,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-09 11:46 IST",
-      "equity": 102742.24
-    },
-    {
-      "time_ist": "2026-12-09 11:47 IST",
-      "equity": 102742.24
-    },
-    {
-      "time_ist": "2026-12-09 11:48 IST",
-      "equity": 102742.24
-    },
     {
       "time_ist": "2026-12-09 11:49 IST",
       "equity": 102662.24
@@ -654,25 +642,21 @@
     {
       "time_ist": "2026-12-09 13:46 IST",
       "equity": 101342.24
+    },
+    {
+      "time_ist": "2026-12-09 13:47 IST",
+      "equity": 101342.24
+    },
+    {
+      "time_ist": "2026-12-09 13:48 IST",
+      "equity": 101342.24
+    },
+    {
+      "time_ist": "2026-12-09 13:49 IST",
+      "equity": 101342.24
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-09 12:19 IST",
-      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.9, 15m RSI 43.3)."
-    },
-    {
-      "time_ist": "2026-12-09 12:19 IST",
-      "message": "SKIPPED [NATGASMINI] LONG: 1-lot risk \u20b9898 (cap \u20b91,185) or margin \u20b920,875 exceeds safe budget."
-    },
-    {
-      "time_ist": "2026-12-09 12:22 IST",
-      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.9, 15m RSI 43.8)."
-    },
-    {
-      "time_ist": "2026-12-09 12:22 IST",
-      "message": "SKIPPED [NATGASMINI] LONG: 1-lot risk \u20b9898 (cap \u20b91,184) or margin \u20b920,838 exceeds safe budget."
-    },
     {
       "time_ist": "2026-12-09 12:25 IST",
       "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.9, 15m RSI 43.6)."
@@ -976,6 +960,22 @@
     {
       "time_ist": "2026-12-09 13:45 IST",
       "message": "CAPITAL PROTECTED (\u20b9101,342.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-09 13:48 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 57.7, 15m RSI 62.9)."
+    },
+    {
+      "time_ist": "2026-12-09 13:48 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.4, 15m RSI 49.3)."
+    },
+    {
+      "time_ist": "2026-12-09 13:48 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.4, 15m RSI 50.2)."
+    },
+    {
+      "time_ist": "2026-12-09 13:48 IST",
+      "message": "CAPITAL PROTECTED (\u20b9101,342.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -995,7 +995,7 @@
       "timestamp_ist": "2026-12-08 11:32 IST"
     }
   ],
-  "last_updated_ts": 1796804219,
+  "last_updated_ts": 1796804344,
   "missed_runs": [
     {
       "detected_at_ist": "2026-12-09 00:24 IST",
