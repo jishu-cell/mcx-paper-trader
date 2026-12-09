@@ -8,21 +8,21 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-09 15:34 IST` | **Macro Regime:** `NORMAL | VIX +5.63% | DXY +0.02% | USDINR ₹92.52`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹101,277.24`** (🟢 **Net P&L:** `+₹1,277.24` / `+1.28%` | **Fees Paid:** `₹1,080.00`)
+- **Updated:** `2026-12-09 15:37 IST` | **Macro Regime:** `NORMAL | VIX +5.63% | DXY +0.02% | USDINR ₹92.52`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹101,137.24`** (🟢 **Net P&L:** `+₹1,137.24` / `+1.14%` | **Fees Paid:** `₹1,080.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-+ EQUITY  | ₹101,277.24 | Net P&L: +₹1,277.24 (+1.28%) | Cash: ₹55,366.39 | Margin: ₹45,975.85
-+ OPEN [NATGASMINI] LONG x1 | Entry ₹333.80 -> Live ₹334.10 | P&L: +₹75.00
-- OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,611.00 -> Live ₹7,625.00 | P&L: -₹140.00
++ EQUITY  | ₹101,137.24 | Net P&L: +₹1,137.24 (+1.14%) | Cash: ₹55,366.39 | Margin: ₹45,975.85
++ OPEN [NATGASMINI] LONG x1 | Entry ₹333.80 -> Live ₹333.90 | P&L: +₹25.00
+- OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,611.00 -> Live ₹7,634.00 | P&L: -₹230.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹20,856.25 | ₹333.80 | **₹334.10** | ₹330.19 | ₹339.22 / ₹343.91 | 🟢 **+₹75.00** |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹25,119.60 | ₹7,611.00 | **₹7,625.00** | ₹7,676.06 | ₹7,513.41 / ₹7,428.83 | 🔴 **-₹140.00** |
+| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹20,856.25 | ₹333.80 | **₹333.90** | ₹330.19 | ₹339.22 / ₹343.91 | 🟢 **+₹25.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹25,119.60 | ₹7,611.00 | **₹7,634.00** | ₹7,676.06 | ₹7,513.41 / ₹7,428.83 | 🔴 **-₹230.00** |
 
 ## Recent Closed Trades (9)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
