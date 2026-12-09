@@ -754,10 +754,6 @@
   ],
   "decision_logs": [
     {
-      "time_ist": "2026-12-09 20:06 IST",
-      "message": "RISK-FREE [NATGASMINI] +1.15R reached -> SL shifted to Breakeven \u20b9336.10"
-    },
-    {
       "time_ist": "2026-12-09 20:08 IST",
       "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 59.9, 15m RSI 60.6)."
     },
@@ -1072,6 +1068,10 @@
     {
       "time_ist": "2026-12-10 04:30 IST",
       "message": "MISSED_RUN_LOGGED: 274 min gap detected before MCX check."
+    },
+    {
+      "time_ist": "2026-12-10 04:40 IST",
+      "message": "MISSED_RUN_LOGGED: 284 min gap detected before MCX check."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1093,10 +1093,6 @@
   ],
   "last_updated_ts": 1796840756,
   "missed_runs": [
-    {
-      "detected_at_ist": "2026-12-09 04:49 IST",
-      "gap_minutes": 293
-    },
     {
       "detected_at_ist": "2026-12-09 05:00 IST",
       "gap_minutes": 304
@@ -1292,6 +1288,10 @@
     {
       "detected_at_ist": "2026-12-10 04:30 IST",
       "gap_minutes": 274
+    },
+    {
+      "detected_at_ist": "2026-12-10 04:40 IST",
+      "gap_minutes": 284
     }
   ]
 }
