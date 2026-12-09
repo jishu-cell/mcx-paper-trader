@@ -15,7 +15,7 @@
   "max_drawdown_pct": 4.78,
   "wins": 5,
   "losses": 9,
-  "macro_regime": "NORMAL | VIX +0.55% | DXY +0.07% | USDINR \u20b992.43",
+  "macro_regime": "NORMAL | VIX -2.34% | DXY -0.03% | USDINR \u20b992.43",
   "shock_mode": false,
   "open_trades": [],
   "closed_trades": [
@@ -754,10 +754,6 @@
   ],
   "decision_logs": [
     {
-      "time_ist": "2026-12-09 19:40 IST",
-      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.5, 15m RSI 54.9)."
-    },
-    {
       "time_ist": "2026-12-09 19:44 IST",
       "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 59.9, 15m RSI 64.3)."
     },
@@ -1072,6 +1068,10 @@
     {
       "time_ist": "2026-12-10 01:30 IST",
       "message": "MISSED_RUN_LOGGED: 94 min gap detected before MCX check."
+    },
+    {
+      "time_ist": "2026-12-10 01:41 IST",
+      "message": "MISSED_RUN_LOGGED: 105 min gap detected before MCX check."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1093,10 +1093,6 @@
   ],
   "last_updated_ts": 1796840756,
   "missed_runs": [
-    {
-      "detected_at_ist": "2026-12-09 01:49 IST",
-      "gap_minutes": 113
-    },
     {
       "detected_at_ist": "2026-12-09 02:00 IST",
       "gap_minutes": 124
@@ -1292,6 +1288,10 @@
     {
       "detected_at_ist": "2026-12-10 01:30 IST",
       "gap_minutes": 94
+    },
+    {
+      "detected_at_ist": "2026-12-10 01:41 IST",
+      "gap_minutes": 105
     }
   ]
 }
