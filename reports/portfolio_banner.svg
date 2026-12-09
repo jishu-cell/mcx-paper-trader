@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 215">
   <rect width="920" height="215" rx="14" fill="#0b1120" stroke="#1e293b"/>
   <text x="24" y="34" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">MCX COMMODITY LIVE PAPER PORTFOLIO (₹1,00,000)</text>
-  <text x="24" y="54" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Updated: 2026-12-09 15:03 IST  |  NORMAL | VIX +4.12% | DXY +0.03% | USDINR ₹92.59</text>
+  <text x="24" y="54" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Updated: 2026-12-09 15:05 IST  |  NORMAL | VIX +4.35% | DXY +0.02% | USDINR ₹92.59</text>
   <rect x="705" y="18" width="192" height="28" rx="14" fill="#1e293b"/>
   <text x="801" y="36" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">Auto Square-Off: 23:40 IST</text>
   <rect x="24" y="76" width="210" height="112" rx="10" fill="#111827" stroke="#1f2937"/>
   <text x="38" y="98" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">TOTAL EQUITY</text>
-  <text x="38" y="132" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700">₹101,167.24</text>
+  <text x="38" y="132" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700">₹101,292.24</text>
   <text x="38" y="160" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Start: ₹1,00,000.00</text>
   <rect x="246" y="76" width="210" height="112" rx="10" fill="#111827" stroke="#1f2937"/>
   <text x="260" y="98" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">NET P&amp;L (AFTER FEES)</text>
-  <text x="260" y="132" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700">+₹1,167.24</text>
-  <text x="260" y="160" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">+1.17%</text>
+  <text x="260" y="132" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700">+₹1,292.24</text>
+  <text x="260" y="160" fill="#22c55e" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">+1.29%</text>
   <rect x="468" y="76" width="210" height="112" rx="10" fill="#111827" stroke="#1f2937"/>
   <text x="482" y="98" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">CASH / MARGIN LOCKED</text>
   <text x="482" y="132" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">₹80,485.99</text>
