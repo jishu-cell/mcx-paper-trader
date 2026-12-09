@@ -8,18 +8,19 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-09 19:32 IST` | **Macro Regime:** `NORMAL | VIX +0.14% | DXY -0.14% | USDINR ₹92.43`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹99,275.24`** (🔴 **Net P&L:** `-₹724.76` / `-0.72%` | **Fees Paid:** `₹1,550.00`)
+- **Updated:** `2026-12-09 19:34 IST` | **Macro Regime:** `NORMAL | VIX -0.05% | DXY -0.15% | USDINR ₹92.43`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹99,250.24`** (🔴 **Net P&L:** `-₹749.76` / `-0.75%` | **Fees Paid:** `₹1,550.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹99,275.24 | Net P&L: -₹724.76 (-0.72%) | Cash: ₹99,275.24 | Margin: ₹0.00
+- EQUITY  | ₹99,250.24 | Net P&L: -₹749.76 (-0.75%) | Cash: ₹78,275.24 | Margin: ₹21,000.00
+- OPEN [NATGASMINI] LONG x1 | Entry ₹336.10 -> Live ₹336.00 | P&L: -₹25.00
 ```
 
-## Active Open Positions (0)
+## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| *None* | - | - | - | - | - | - | Capital protected in cash |
+| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹21,000.00 | ₹336.10 | **₹336.00** | ₹332.15 | ₹342.03 / ₹347.16 | 🔴 **-₹25.00** |
 
 ## Recent Closed Trades (12)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -38,6 +39,9 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-09 19:34 IST]** OPENED [NATGASMINI] LONG x1 @ ₹336.00 | Margin ₹21,000 | SL ₹332.15 | T1 ₹342.03 | T2 ₹347.16
+- **[2026-12-09 19:34 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.8, 15m RSI 51.5).
+- **[2026-12-09 19:34 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 59.6, 15m RSI 63.7).
 - **[2026-12-09 19:31 IST]** CAPITAL PROTECTED (₹99,275.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-09 19:31 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.3, 15m RSI 55.1).
 - **[2026-12-09 19:31 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.5, 15m RSI 54.8).
@@ -55,6 +59,3 @@
 - **[2026-12-09 19:22 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 53.4, 15m RSI 56.4).
 - **[2026-12-09 19:22 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.1, 15m RSI 60.1).
 - **[2026-12-09 19:19 IST]** CAPITAL PROTECTED (₹99,275.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
-- **[2026-12-09 19:19 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 47.6, 15m RSI 48.5).
-- **[2026-12-09 19:19 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 53.4, 15m RSI 56.6).
-- **[2026-12-09 19:19 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.1, 15m RSI 57.3).
