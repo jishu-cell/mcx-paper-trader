@@ -41,6 +41,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-10 03:16 IST]** MISSED_RUN_LOGGED: 200 min gap detected before MCX check.
 - **[2026-12-10 03:05 IST]** MISSED_RUN_LOGGED: 189 min gap detected before MCX check.
 - **[2026-12-10 02:55 IST]** MISSED_RUN_LOGGED: 179 min gap detected before MCX check.
 - **[2026-12-10 02:44 IST]** MISSED_RUN_LOGGED: 168 min gap detected before MCX check.
@@ -60,4 +61,3 @@
 - **[2026-12-10 00:16 IST]** MISSED_RUN_LOGGED: 20 min gap detected before MCX check.
 - **[2026-12-09 23:55 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-09 23:40 IST]** CLOSED [NATGASMINI] LONG x1 (EOD_2340_SQUARE_OFF) | Entry ₹335.60 -> Exit ₹341.70 | Net P&L: +₹1,445.00
-- **[2026-12-09 23:40 IST]** CLOSED [GOLDPETAL] LONG x19 (EOD_2340_SQUARE_OFF) | Entry ₹13,003.00 -> Exit ₹12,987.00 | Net P&L: -₹779.00
