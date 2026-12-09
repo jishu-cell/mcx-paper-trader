@@ -8,21 +8,21 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-09 18:34 IST` | **Macro Regime:** `NORMAL | VIX +1.60% | DXY -0.05% | USDINR ₹92.43`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹99,427.24`** (🔴 **Net P&L:** `-₹572.76` / `-0.57%` | **Fees Paid:** `₹1,160.00`)
+- **Updated:** `2026-12-09 18:36 IST` | **Macro Regime:** `NORMAL | VIX +1.88% | DXY -0.08% | USDINR ₹92.43`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹99,463.24`** (🔴 **Net P&L:** `-₹536.76` / `-0.54%` | **Fees Paid:** `₹1,160.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹99,427.24 | Net P&L: -₹572.76 (-0.57%) | Cash: ₹56,556.68 | Margin: ₹43,780.56
-- OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,611.00 -> Live ₹7,660.00 | P&L: -₹490.00
-- OPEN [GOLDPETAL] LONG x12 | Entry ₹12,960.00 -> Live ₹12,925.00 | P&L: -₹420.00
+- EQUITY  | ₹99,463.24 | Net P&L: -₹536.76 (-0.54%) | Cash: ₹56,556.68 | Margin: ₹43,780.56
+- OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,611.00 -> Live ₹7,666.00 | P&L: -₹550.00
+- OPEN [GOLDPETAL] LONG x12 | Entry ₹12,960.00 -> Live ₹12,933.00 | P&L: -₹324.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹25,119.60 | ₹7,611.00 | **₹7,660.00** | ₹7,676.06 | ₹7,513.41 / ₹7,428.83 | 🔴 **-₹490.00** |
-| **GOLDPETAL** (`GOLD`) | LONG (x12) | ₹18,660.96 | ₹12,960.00 | **₹12,925.00** | ₹12,876.33 | ₹13,085.50 / ₹13,194.28 | 🔴 **-₹420.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹25,119.60 | ₹7,611.00 | **₹7,666.00** | ₹7,676.06 | ₹7,513.41 / ₹7,428.83 | 🔴 **-₹550.00** |
+| **GOLDPETAL** (`GOLD`) | LONG (x12) | ₹18,660.96 | ₹12,960.00 | **₹12,933.00** | ₹12,876.33 | ₹13,085.50 / ₹13,194.28 | 🔴 **-₹324.00** |
 
 ## Recent Closed Trades (10)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -39,6 +39,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-09 18:36 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 43.5, 15m RSI 43.5).
 - **[2026-12-09 18:33 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 43.2, 15m RSI 43.0).
 - **[2026-12-09 18:30 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 43.0, 15m RSI 42.6).
 - **[2026-12-09 18:26 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 43.5, 15m RSI 43.0).
@@ -58,4 +59,3 @@
 - **[2026-12-09 17:31 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.5, 15m RSI 43.6).
 - **[2026-12-09 17:28 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.4, 15m RSI 41.0).
 - **[2026-12-09 17:22 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.4, 15m RSI 38.3).
-- **[2026-12-09 17:19 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.4, 15m RSI 37.7).
