@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-09 19:02 IST` | **Macro Regime:** `NORMAL | VIX +0.78% | DXY -0.11% | USDINR ₹92.43`
+- **Updated:** `2026-12-09 19:04 IST` | **Macro Regime:** `NORMAL | VIX +1.01% | DXY -0.10% | USDINR ₹92.43`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹99,767.24`** (🔴 **Net P&L:** `-₹232.76` / `-0.23%` | **Fees Paid:** `₹1,160.00`)
 
 ## Live Green/Red P&L Ticker
@@ -39,7 +39,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-09 19:01 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
+- **[2026-12-09 19:04 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
 - **[2026-12-09 18:42 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 47.6, 15m RSI 49.5).
 - **[2026-12-09 18:36 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 43.5, 15m RSI 43.5).
 - **[2026-12-09 18:33 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 43.2, 15m RSI 43.0).
