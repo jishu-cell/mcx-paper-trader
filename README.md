@@ -8,23 +8,23 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-09 16:16 IST` | **Macro Regime:** `NORMAL | VIX +5.22% | DXY +0.00% | USDINR ₹92.52`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹100,941.24`** (🟢 **Net P&L:** `+₹941.24` / `+0.94%` | **Fees Paid:** `₹1,080.00`)
+- **Updated:** `2026-12-09 16:18 IST` | **Macro Regime:** `NORMAL | VIX +4.86% | DXY +0.02% | USDINR ₹92.52`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹101,137.24`** (🟢 **Net P&L:** `+₹1,137.24` / `+1.14%` | **Fees Paid:** `₹1,080.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-+ EQUITY  | ₹100,941.24 | Net P&L: +₹941.24 (+0.94%) | Cash: ₹36,705.43 | Margin: ₹64,636.81
++ EQUITY  | ₹101,137.24 | Net P&L: +₹1,137.24 (+1.14%) | Cash: ₹36,705.43 | Margin: ₹64,636.81
 - OPEN [NATGASMINI] LONG x1 | Entry ₹333.80 -> Live ₹333.30 | P&L: -₹125.00
-- OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,611.00 -> Live ₹7,623.00 | P&L: -₹120.00
-- OPEN [GOLDPETAL] LONG x12 | Entry ₹12,960.00 -> Live ₹12,947.00 | P&L: -₹156.00
+- OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,611.00 -> Live ₹7,613.00 | P&L: -₹20.00
+- OPEN [GOLDPETAL] LONG x12 | Entry ₹12,960.00 -> Live ₹12,955.00 | P&L: -₹60.00
 ```
 
 ## Active Open Positions (3)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹20,856.25 | ₹333.80 | **₹333.30** | ₹330.19 | ₹339.22 / ₹343.91 | 🔴 **-₹125.00** |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹25,119.60 | ₹7,611.00 | **₹7,623.00** | ₹7,676.06 | ₹7,513.41 / ₹7,428.83 | 🔴 **-₹120.00** |
-| **GOLDPETAL** (`GOLD`) | LONG (x12) | ₹18,660.96 | ₹12,960.00 | **₹12,947.00** | ₹12,876.33 | ₹13,085.50 / ₹13,194.28 | 🔴 **-₹156.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹25,119.60 | ₹7,611.00 | **₹7,613.00** | ₹7,676.06 | ₹7,513.41 / ₹7,428.83 | 🔴 **-₹20.00** |
+| **GOLDPETAL** (`GOLD`) | LONG (x12) | ₹18,660.96 | ₹12,960.00 | **₹12,955.00** | ₹12,876.33 | ₹13,085.50 / ₹13,194.28 | 🔴 **-₹60.00** |
 
 ## Recent Closed Trades (9)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
