@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-09 13:51 IST` | **Macro Regime:** `NORMAL | VIX -6.15% | DXY +0.07% | USDINR ₹92.47`
+- **Updated:** `2026-12-09 13:53 IST` | **Macro Regime:** `NORMAL | VIX -6.15% | DXY +0.05% | USDINR ₹92.46`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹101,342.24`** (🟢 **Net P&L:** `+₹1,342.24` / `+1.34%` | **Fees Paid:** `₹1,080.00`)
 
 ## Live Green/Red P&L Ticker
@@ -35,6 +35,10 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-09 13:52 IST]** CAPITAL PROTECTED (₹101,342.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-09 13:52 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.4, 15m RSI 49.6).
+- **[2026-12-09 13:52 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.4, 15m RSI 46.9).
+- **[2026-12-09 13:52 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 57.7, 15m RSI 62.2).
 - **[2026-12-09 13:48 IST]** CAPITAL PROTECTED (₹101,342.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-09 13:48 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.4, 15m RSI 50.2).
 - **[2026-12-09 13:48 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.4, 15m RSI 49.3).
@@ -51,7 +55,3 @@
 - **[2026-12-09 13:38 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.4, 15m RSI 47.9).
 - **[2026-12-09 13:38 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.5, 15m RSI 55.8).
 - **[2026-12-09 13:35 IST]** CAPITAL PROTECTED (₹101,342.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
-- **[2026-12-09 13:35 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 49.9, 15m RSI 46.7).
-- **[2026-12-09 13:35 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.0, 15m RSI 56.7).
-- **[2026-12-09 13:35 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 57.1, 15m RSI 60.8).
-- **[2026-12-09 13:32 IST]** CAPITAL PROTECTED (₹101,342.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
