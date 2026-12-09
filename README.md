@@ -8,21 +8,21 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-09 20:24 IST` | **Macro Regime:** `NORMAL | VIX -1.88% | DXY -0.10% | USDINR ₹92.43`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹100,228.24`** (🟢 **Net P&L:** `+₹228.24` / `+0.23%` | **Fees Paid:** `₹1,550.00`)
+- **Updated:** `2026-12-09 20:26 IST` | **Macro Regime:** `NORMAL | VIX -1.88% | DXY -0.10% | USDINR ₹92.43`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹100,063.24`** (🟢 **Net P&L:** `+₹63.24` / `+0.06%` | **Fees Paid:** `₹1,550.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-+ EQUITY  | ₹100,228.24 | Net P&L: +₹228.24 (+0.23%) | Cash: ₹48,630.68 | Margin: ₹50,644.56
-+ OPEN [NATGASMINI] LONG x1 | Entry ₹336.10 -> Live ₹339.00 | P&L: +₹725.00
-+ OPEN [GOLDPETAL] LONG x19 | Entry ₹13,003.00 -> Live ₹13,015.00 | P&L: +₹228.00
++ EQUITY  | ₹100,063.24 | Net P&L: +₹63.24 (+0.06%) | Cash: ₹48,630.68 | Margin: ₹50,644.56
++ OPEN [NATGASMINI] LONG x1 | Entry ₹336.10 -> Live ₹339.10 | P&L: +₹750.00
++ OPEN [GOLDPETAL] LONG x19 | Entry ₹13,003.00 -> Live ₹13,005.00 | P&L: +₹38.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹21,000.00 | ₹336.10 | **₹339.00** | ₹337.43 | ₹342.03 / ₹347.16 | 🟢 **+₹725.00** |
-| **GOLDPETAL** (`GOLD`) | LONG (x19) | ₹29,644.56 | ₹13,003.00 | **₹13,015.00** | ₹12,926.02 | ₹13,118.47 / ₹13,218.54 | 🟢 **+₹228.00** |
+| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹21,000.00 | ₹336.10 | **₹339.10** | ₹337.43 | ₹342.03 / ₹347.16 | 🟢 **+₹750.00** |
+| **GOLDPETAL** (`GOLD`) | LONG (x19) | ₹29,644.56 | ₹13,003.00 | **₹13,005.00** | ₹12,926.02 | ₹13,118.47 / ₹13,218.54 | 🟢 **+₹38.00** |
 
 ## Recent Closed Trades (12)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
