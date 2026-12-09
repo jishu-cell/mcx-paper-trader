@@ -1,9 +1,9 @@
 {
   "started_at_ist": "2026-12-04 15:53 IST",
-  "session_date_ist": "2026-12-08",
-  "market_close_ist": "2026-12-08 23:55 IST",
-  "auto_squareoff_ist": "2026-12-08 23:40 IST",
-  "last_updated_ist": "2026-12-08 23:55 IST",
+  "session_date_ist": "2026-12-09",
+  "market_close_ist": "2026-12-09 23:55 IST",
+  "auto_squareoff_ist": "2026-12-09 23:40 IST",
+  "last_updated_ist": "2026-12-09 09:00 IST",
   "starting_capital": 100000.0,
   "equity": 102742.24,
   "cash_inr": 102742.24,
@@ -159,10 +159,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-08 21:56 IST",
-      "equity": 103097.24
-    },
     {
       "time_ist": "2026-12-08 21:57 IST",
       "equity": 102972.24
@@ -638,21 +634,13 @@
     {
       "time_ist": "2026-12-08 23:55 IST",
       "equity": 102742.24
+    },
+    {
+      "time_ist": "2026-12-09 09:00 IST",
+      "equity": 102742.24
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-08 21:52 IST",
-      "message": "RISK-FREE [NATGASMINI] +1.15R reached -> SL shifted to Breakeven \u20b9333.60"
-    },
-    {
-      "time_ist": "2026-12-08 21:54 IST",
-      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 39.6, 15m RSI 39.8)."
-    },
-    {
-      "time_ist": "2026-12-08 21:54 IST",
-      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.7, 15m RSI 48.0)."
-    },
     {
       "time_ist": "2026-12-08 21:57 IST",
       "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 39.6, 15m RSI 39.8)."
@@ -960,6 +948,18 @@
     {
       "time_ist": "2026-12-09 08:53 IST",
       "message": "MISSED_RUN_LOGGED: 537 min gap detected before MCX check."
+    },
+    {
+      "time_ist": "2026-12-09 09:00 IST",
+      "message": "MISSED_RUN_LOGGED: 544 min gap detected before MCX check."
+    },
+    {
+      "time_ist": "2026-12-09 09:00 IST",
+      "message": "NEW MCX SESSION STARTED (2026-12-09 09:00 IST) \u2014 tracking 09:00-09:45 IST Opening Range."
+    },
+    {
+      "time_ist": "2026-12-09 09:00 IST",
+      "message": "CAPITAL PROTECTED (\u20b9102,742.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -979,12 +979,8 @@
       "timestamp_ist": "2026-12-08 11:32 IST"
     }
   ],
-  "last_updated_ts": 1796754359,
+  "last_updated_ts": 1796787005,
   "missed_runs": [
-    {
-      "detected_at_ist": "2026-12-09 00:14 IST",
-      "gap_minutes": 18
-    },
     {
       "detected_at_ist": "2026-12-09 00:24 IST",
       "gap_minutes": 28
@@ -1180,6 +1176,10 @@
     {
       "detected_at_ist": "2026-12-09 08:53 IST",
       "gap_minutes": 537
+    },
+    {
+      "detected_at_ist": "2026-12-09 09:00 IST",
+      "gap_minutes": 544
     }
   ]
 }
