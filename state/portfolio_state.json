@@ -5,17 +5,17 @@
   "auto_squareoff_ist": "2026-12-09 23:40 IST",
   "last_updated_ist": "2026-12-09 21:06 IST",
   "starting_capital": 100000.0,
-  "equity": 99856.24,
-  "cash_inr": 69850.68,
-  "margin_used_inr": 29644.56,
+  "equity": 99831.24,
+  "cash_inr": 48881.93,
+  "margin_used_inr": 50613.31,
   "realized_pnl_inr": -504.76,
-  "unrealized_pnl_inr": 361.0,
+  "unrealized_pnl_inr": 336.0,
   "total_fees_inr": 1630.0,
   "peak_equity": 103747.24,
   "max_drawdown_pct": 4.62,
   "wins": 4,
   "losses": 8,
-  "macro_regime": "NORMAL | VIX -3.11% | DXY -0.12% | USDINR \u20b992.43",
+  "macro_regime": "NORMAL | VIX -3.25% | DXY -0.14% | USDINR \u20b992.43",
   "shock_mode": false,
   "open_trades": [
     {
@@ -44,6 +44,33 @@
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-09 20:17 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 54.5, 15m RSI 59.4 | Risk \u20b91,463"
+    },
+    {
+      "id": "NATGASMINI-210658",
+      "commodity": "NATURALGAS",
+      "contract": "NATGASMINI",
+      "tv_symbol": "MCX:NATGASMINI1!",
+      "side": "LONG",
+      "lots_initial": 1,
+      "lots_open": 1,
+      "lot_multiplier": 250,
+      "margin_per_lot_inr": 20968.75,
+      "margin_locked_inr": 20968.75,
+      "fee_per_lot_inr": 80,
+      "entry_inr": 335.6,
+      "live_inr": 335.5,
+      "best_inr": 335.6,
+      "initial_sl_inr": 331.19,
+      "sl_inr": 331.19,
+      "t1_inr": 342.22,
+      "t2_inr": 347.95,
+      "atr_inr": 3.15,
+      "t1_done": false,
+      "breakeven_armed": false,
+      "unrealized_pnl_inr": -25.0,
+      "partial_realized_inr": 0.0,
+      "opened_at_ist": "2026-12-09 21:06 IST",
+      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 64.3, 15m RSI 58.7 | Risk \u20b91,102"
     }
   ],
   "closed_trades": [
@@ -750,14 +777,6 @@
   ],
   "decision_logs": [
     {
-      "time_ist": "2026-12-09 18:42 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 47.6, 15m RSI 49.5)."
-    },
-    {
-      "time_ist": "2026-12-09 19:07 IST",
-      "message": "WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) \u2014 waiting for spike to settle."
-    },
-    {
       "time_ist": "2026-12-09 19:07 IST",
       "message": "PRE-EVENT SHIELD [GOLDPETAL] profit >= +0.20R ahead of US macro spike -> SL locked at Breakeven \u20b912,960.00"
     },
@@ -1068,6 +1087,14 @@
     {
       "time_ist": "2026-12-09 21:03 IST",
       "message": "SKIPPED [NATGASMINI]: Extended above 15m EMA20 (+1.01%) \u2014 waiting pullback."
+    },
+    {
+      "time_ist": "2026-12-09 21:06 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 62.5, 15m RSI 60.7)."
+    },
+    {
+      "time_ist": "2026-12-09 21:06 IST",
+      "message": "OPENED [NATGASMINI] LONG x1 @ \u20b9335.50 | Margin \u20b920,969 | SL \u20b9331.19 | T1 \u20b9342.22 | T2 \u20b9347.95"
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1087,7 +1114,7 @@
       "timestamp_ist": "2026-12-08 11:32 IST"
     }
   ],
-  "last_updated_ts": 1796830608,
+  "last_updated_ts": 1796830618,
   "missed_runs": [
     {
       "detected_at_ist": "2026-12-09 00:24 IST",
