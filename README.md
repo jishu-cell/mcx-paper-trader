@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-09 10:09 IST` | **Macro Regime:** `NORMAL | VIX -6.15% | DXY +0.00% | USDINR ₹92.55`
+- **Updated:** `2026-12-09 10:11 IST` | **Macro Regime:** `NORMAL | VIX -6.15% | DXY +0.00% | USDINR ₹92.55`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹102,742.24`** (🟢 **Net P&L:** `+₹2,742.24` / `+2.74%` | **Fees Paid:** `₹900.00`)
 
 ## Live Green/Red P&L Ticker
@@ -34,6 +34,10 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-09 10:10 IST]** CAPITAL PROTECTED (₹102,742.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-09 10:10 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.7, 15m RSI 49.1).
+- **[2026-12-09 10:10 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.6, 15m RSI 62.6).
+- **[2026-12-09 10:10 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.5, 15m RSI 57.8).
 - **[2026-12-09 10:07 IST]** CAPITAL PROTECTED (₹102,742.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-09 10:07 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.7, 15m RSI 53.4).
 - **[2026-12-09 10:07 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.6, 15m RSI 61.6).
@@ -50,7 +54,3 @@
 - **[2026-12-09 09:00 IST]** NEW MCX SESSION STARTED (2026-12-09 09:00 IST) — tracking 09:00-09:45 IST Opening Range.
 - **[2026-12-09 09:00 IST]** MISSED_RUN_LOGGED: 544 min gap detected before MCX check.
 - **[2026-12-09 08:53 IST]** MISSED_RUN_LOGGED: 537 min gap detected before MCX check.
-- **[2026-12-09 08:42 IST]** MISSED_RUN_LOGGED: 526 min gap detected before MCX check.
-- **[2026-12-09 08:32 IST]** MISSED_RUN_LOGGED: 516 min gap detected before MCX check.
-- **[2026-12-09 08:21 IST]** MISSED_RUN_LOGGED: 505 min gap detected before MCX check.
-- **[2026-12-09 08:10 IST]** MISSED_RUN_LOGGED: 494 min gap detected before MCX check.
