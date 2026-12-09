@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-09 23:55 IST` | **Macro Regime:** `NORMAL | VIX -4.81% | DXY -0.15% | USDINR ₹92.43`
+- **Updated:** `2026-12-09 23:55 IST` | **Macro Regime:** `NORMAL | VIX -4.76% | DXY -0.17% | USDINR ₹92.43`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹100,161.24`** (🟢 **Net P&L:** `+₹161.24` / `+0.16%` | **Fees Paid:** `₹2,185.00`)
 
 ## Live Green/Red P&L Ticker
@@ -41,6 +41,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-10 02:55 IST]** MISSED_RUN_LOGGED: 179 min gap detected before MCX check.
 - **[2026-12-10 02:44 IST]** MISSED_RUN_LOGGED: 168 min gap detected before MCX check.
 - **[2026-12-10 02:33 IST]** MISSED_RUN_LOGGED: 157 min gap detected before MCX check.
 - **[2026-12-10 02:23 IST]** MISSED_RUN_LOGGED: 147 min gap detected before MCX check.
@@ -60,4 +61,3 @@
 - **[2026-12-09 23:40 IST]** CLOSED [NATGASMINI] LONG x1 (EOD_2340_SQUARE_OFF) | Entry ₹335.60 -> Exit ₹341.70 | Net P&L: +₹1,445.00
 - **[2026-12-09 23:40 IST]** CLOSED [GOLDPETAL] LONG x19 (EOD_2340_SQUARE_OFF) | Entry ₹13,003.00 -> Exit ₹12,987.00 | Net P&L: -₹779.00
 - **[2026-12-09 23:36 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
-- **[2026-12-09 23:23 IST]** TRAIL ARMED [NATGASMINI] reached T1 ₹342.22 -> SL moved to Breakeven ₹335.60
