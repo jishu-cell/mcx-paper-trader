@@ -8,23 +8,23 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-09 16:49 IST` | **Macro Regime:** `NORMAL | VIX +3.99% | DXY +0.02% | USDINR ₹92.52`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹100,227.24`** (🟢 **Net P&L:** `+₹227.24` / `+0.23%` | **Fees Paid:** `₹1,080.00`)
+- **Updated:** `2026-12-09 16:51 IST` | **Macro Regime:** `NORMAL | VIX +4.03% | DXY +0.03% | USDINR ₹92.48`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹100,104.24`** (🟢 **Net P&L:** `+₹104.24` / `+0.10%` | **Fees Paid:** `₹1,080.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-+ EQUITY  | ₹100,227.24 | Net P&L: +₹227.24 (+0.23%) | Cash: ₹36,705.43 | Margin: ₹64,636.81
-- OPEN [NATGASMINI] LONG x1 | Entry ₹333.80 -> Live ₹331.30 | P&L: -₹625.00
-- OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,611.00 -> Live ₹7,630.00 | P&L: -₹190.00
-- OPEN [GOLDPETAL] LONG x12 | Entry ₹12,960.00 -> Live ₹12,935.00 | P&L: -₹300.00
++ EQUITY  | ₹100,104.24 | Net P&L: +₹104.24 (+0.10%) | Cash: ₹36,705.43 | Margin: ₹64,636.81
+- OPEN [NATGASMINI] LONG x1 | Entry ₹333.80 -> Live ₹330.80 | P&L: -₹750.00
+- OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,611.00 -> Live ₹7,631.00 | P&L: -₹200.00
+- OPEN [GOLDPETAL] LONG x12 | Entry ₹12,960.00 -> Live ₹12,936.00 | P&L: -₹288.00
 ```
 
 ## Active Open Positions (3)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹20,856.25 | ₹333.80 | **₹331.30** | ₹330.19 | ₹339.22 / ₹343.91 | 🔴 **-₹625.00** |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹25,119.60 | ₹7,611.00 | **₹7,630.00** | ₹7,676.06 | ₹7,513.41 / ₹7,428.83 | 🔴 **-₹190.00** |
-| **GOLDPETAL** (`GOLD`) | LONG (x12) | ₹18,660.96 | ₹12,960.00 | **₹12,935.00** | ₹12,876.33 | ₹13,085.50 / ₹13,194.28 | 🔴 **-₹300.00** |
+| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹20,856.25 | ₹333.80 | **₹330.80** | ₹330.19 | ₹339.22 / ₹343.91 | 🔴 **-₹750.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹25,119.60 | ₹7,611.00 | **₹7,631.00** | ₹7,676.06 | ₹7,513.41 / ₹7,428.83 | 🔴 **-₹200.00** |
+| **GOLDPETAL** (`GOLD`) | LONG (x12) | ₹18,660.96 | ₹12,960.00 | **₹12,936.00** | ₹12,876.33 | ₹13,085.50 / ₹13,194.28 | 🔴 **-₹288.00** |
 
 ## Recent Closed Trades (9)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
