@@ -8,25 +8,24 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-09 20:55 IST` | **Macro Regime:** `NORMAL | VIX -5.04% | DXY -0.14% | USDINR ₹92.43`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹100,251.24`** (🟢 **Net P&L:** `+₹251.24` / `+0.25%` | **Fees Paid:** `₹1,550.00`)
+- **Updated:** `2026-12-09 20:56 IST` | **Macro Regime:** `NORMAL | VIX -5.04% | DXY -0.14% | USDINR ₹92.43`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹100,198.24`** (🟢 **Net P&L:** `+₹198.24` / `+0.20%` | **Fees Paid:** `₹1,630.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-+ EQUITY  | ₹100,251.24 | Net P&L: +₹251.24 (+0.25%) | Cash: ₹48,630.68 | Margin: ₹50,644.56
-+ OPEN [NATGASMINI] LONG x1 | Entry ₹336.10 -> Live ₹337.80 | P&L: +₹425.00
-+ OPEN [GOLDPETAL] LONG x19 | Entry ₹13,003.00 -> Live ₹13,032.00 | P&L: +₹551.00
++ EQUITY  | ₹100,198.24 | Net P&L: +₹198.24 (+0.20%) | Cash: ₹69,850.68 | Margin: ₹29,644.56
++ OPEN [GOLDPETAL] LONG x19 | Entry ₹13,003.00 -> Live ₹13,040.00 | P&L: +₹703.00
 ```
 
-## Active Open Positions (2)
+## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹21,000.00 | ₹336.10 | **₹337.80** | ₹337.43 | ₹342.03 / ₹347.16 | 🟢 **+₹425.00** |
-| **GOLDPETAL** (`GOLD`) | LONG (x19) | ₹29,644.56 | ₹13,003.00 | **₹13,032.00** | ₹12,926.02 | ₹13,118.47 / ₹13,218.54 | 🟢 **+₹551.00** |
+| **GOLDPETAL** (`GOLD`) | LONG (x19) | ₹29,644.56 | ₹13,003.00 | **₹13,040.00** | ₹12,926.02 | ₹13,118.47 / ₹13,218.54 | 🟢 **+₹703.00** |
 
-## Recent Closed Trades (12)
+## Recent Closed Trades (13)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
 | :--- | :--- | ---: | :--- | ---: | ---: | :--- |
+| **NATGASMINI** | LONG x1 | ₹336.10 → ₹337.30 | BREAKEVEN_TRAIL_STOP | ₹80.00 | 🟢 **+₹220.00** | 2026-12-09 20:56 IST |
 | **CRUDEOILM** | SHORT x1 | ₹7,611.00 → ₹7,677.00 | STOP_LOSS | ₹90.00 | 🔴 **-₹750.00** | 2026-12-09 19:15 IST |
 | **GOLDPETAL** | LONG x12 | ₹12,960.00 → ₹12,959.00 | BREAKEVEN_TRAIL_STOP | ₹300.00 | 🔴 **-₹312.00** | 2026-12-09 19:12 IST |
 | **NATGASMINI** | LONG x1 | ₹333.80 → ₹330.10 | STOP_LOSS | ₹80.00 | 🔴 **-₹1,005.00** | 2026-12-09 17:00 IST |
@@ -41,6 +40,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-09 20:56 IST]** CLOSED [NATGASMINI] LONG x1 (BREAKEVEN_TRAIL_STOP) | Entry ₹336.10 -> Exit ₹337.30 | Net P&L: +₹220.00
 - **[2026-12-09 20:54 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 62.5, 15m RSI 66.0).
 - **[2026-12-09 20:51 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 62.5, 15m RSI 66.2).
 - **[2026-12-09 20:48 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 62.5, 15m RSI 67.0).
@@ -60,4 +60,3 @@
 - **[2026-12-09 20:08 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.5, 15m RSI 58.6).
 - **[2026-12-09 20:08 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 59.9, 15m RSI 60.6).
 - **[2026-12-09 20:06 IST]** RISK-FREE [NATGASMINI] +1.15R reached -> SL shifted to Breakeven ₹336.10
-- **[2026-12-09 20:05 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.5, 15m RSI 58.8).
