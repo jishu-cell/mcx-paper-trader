@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-10 16:07 IST` | **Macro Regime:** `NORMAL | VIX +3.33% | DXY +0.11% | USDINR ₹92.76`
+- **Updated:** `2026-12-10 16:09 IST` | **Macro Regime:** `NORMAL | VIX +3.38% | DXY +0.12% | USDINR ₹92.76`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹97,546.24`** (🔴 **Net P&L:** `-₹2,453.76` / `-2.45%` | **Fees Paid:** `₹2,445.00`)
 
 ## Live Green/Red P&L Ticker
@@ -43,6 +43,10 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-10 16:09 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-10 16:09 IST]** SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered.
+- **[2026-12-10 16:09 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.6 < 20.0.
+- **[2026-12-10 16:09 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 16.7 < 20.0.
 - **[2026-12-10 16:06 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-10 16:06 IST]** SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered.
 - **[2026-12-10 16:06 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.6 < 20.0.
@@ -59,7 +63,3 @@
 - **[2026-12-10 15:57 IST]** SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered.
 - **[2026-12-10 15:57 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.6 < 20.0.
 - **[2026-12-10 15:57 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 16.7 < 20.0.
-- **[2026-12-10 15:53 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
-- **[2026-12-10 15:53 IST]** SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered.
-- **[2026-12-10 15:53 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.6 < 20.0.
-- **[2026-12-10 15:53 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 16.7 < 20.0.
