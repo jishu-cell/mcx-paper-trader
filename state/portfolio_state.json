@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-10",
   "market_close_ist": "2026-12-10 23:55 IST",
   "auto_squareoff_ist": "2026-12-10 23:40 IST",
-  "last_updated_ist": "2026-12-10 10:47 IST",
+  "last_updated_ist": "2026-12-10 10:50 IST",
   "starting_capital": 100000.0,
   "equity": 100161.24,
   "cash_inr": 100161.24,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 4.78,
   "wins": 5,
   "losses": 9,
-  "macro_regime": "NORMAL | VIX -5.04% | DXY +0.02% | USDINR \u20b992.68",
+  "macro_regime": "NORMAL | VIX -5.04% | DXY +0.01% | USDINR \u20b992.67",
   "shock_mode": false,
   "open_trades": [],
   "closed_trades": [
@@ -271,18 +271,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-09 23:44 IST",
-      "equity": 100161.24
-    },
-    {
-      "time_ist": "2026-12-09 23:45 IST",
-      "equity": 100161.24
-    },
-    {
-      "time_ist": "2026-12-09 23:46 IST",
-      "equity": 100161.24
-    },
     {
       "time_ist": "2026-12-09 23:47 IST",
       "equity": 100161.24
@@ -750,6 +738,18 @@
     {
       "time_ist": "2026-12-10 10:47 IST",
       "equity": 100161.24
+    },
+    {
+      "time_ist": "2026-12-10 10:48 IST",
+      "equity": 100161.24
+    },
+    {
+      "time_ist": "2026-12-10 10:49 IST",
+      "equity": 100161.24
+    },
+    {
+      "time_ist": "2026-12-10 10:50 IST",
+      "equity": 100161.24
     }
   ],
   "decision_logs": [
@@ -1070,7 +1070,7 @@
       "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 57.6, 15m RSI 51.5)."
     },
     {
-      "time_ist": "2026-12-10 10:44 IST",
+      "time_ist": "2026-12-10 10:48 IST",
       "message": "CAPITAL PROTECTED (\u20b9100,161.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     }
   ],
@@ -1091,7 +1091,7 @@
       "timestamp_ist": "2026-12-08 11:32 IST"
     }
   ],
-  "last_updated_ts": 1796879875,
+  "last_updated_ts": 1796880001,
   "missed_runs": [
     {
       "detected_at_ist": "2026-12-10 00:27 IST",
