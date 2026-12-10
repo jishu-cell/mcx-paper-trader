@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-10",
   "market_close_ist": "2026-12-10 23:55 IST",
   "auto_squareoff_ist": "2026-12-10 23:40 IST",
-  "last_updated_ist": "2026-12-10 16:30 IST",
+  "last_updated_ist": "2026-12-10 16:32 IST",
   "starting_capital": 100000.0,
   "equity": 97546.24,
   "cash_inr": 97546.24,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 5.98,
   "wins": 5,
   "losses": 11,
-  "macro_regime": "NORMAL | VIX +3.28% | DXY +0.11% | USDINR \u20b992.68",
+  "macro_regime": "NORMAL | VIX +3.91% | DXY +0.11% | USDINR \u20b992.68",
   "shock_mode": false,
   "open_trades": [],
   "closed_trades": [
@@ -303,14 +303,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-10 14:31 IST",
-      "equity": 99086.24
-    },
-    {
-      "time_ist": "2026-12-10 14:32 IST",
-      "equity": 99106.24
-    },
     {
       "time_ist": "2026-12-10 14:33 IST",
       "equity": 99206.24
@@ -782,26 +774,18 @@
     {
       "time_ist": "2026-12-10 16:30 IST",
       "equity": 97546.24
+    },
+    {
+      "time_ist": "2026-12-10 16:31 IST",
+      "equity": 97546.24
+    },
+    {
+      "time_ist": "2026-12-10 16:32 IST",
+      "equity": 97546.24
     }
   ],
   "decision_logs": [
     {
-      "time_ist": "2026-12-10 15:26 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.7, 15m RSI 50.9)."
-    },
-    {
-      "time_ist": "2026-12-10 15:29 IST",
-      "message": "SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0."
-    },
-    {
-      "time_ist": "2026-12-10 15:29 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.7, 15m RSI 50.9)."
-    },
-    {
-      "time_ist": "2026-12-10 15:31 IST",
-      "message": "CLOSED [CRUDEOILM] SHORT x2 (STOP_LOSS) | Entry \u20b97,600.00 -> Exit \u20b97,664.00 | Net P&L: -\u20b91,460.00"
-    },
-    {
       "time_ist": "2026-12-10 15:32 IST",
       "message": "SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 17.1 < 20.0."
     },
@@ -1103,6 +1087,22 @@
     },
     {
       "time_ist": "2026-12-10 16:27 IST",
+      "message": "CAPITAL PROTECTED (\u20b997,546.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-10 16:30 IST",
+      "message": "SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 15.8 < 20.0."
+    },
+    {
+      "time_ist": "2026-12-10 16:30 IST",
+      "message": "SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.8 < 20.0."
+    },
+    {
+      "time_ist": "2026-12-10 16:30 IST",
+      "message": "SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered."
+    },
+    {
+      "time_ist": "2026-12-10 16:30 IST",
       "message": "CAPITAL PROTECTED (\u20b997,546.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     }
   ],
@@ -1123,7 +1123,7 @@
       "timestamp_ist": "2026-12-08 11:32 IST"
     }
   ],
-  "last_updated_ts": 1796900422,
+  "last_updated_ts": 1796900549,
   "missed_runs": [
     {
       "detected_at_ist": "2026-12-10 00:27 IST",
