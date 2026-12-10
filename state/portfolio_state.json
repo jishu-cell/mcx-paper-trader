@@ -15,7 +15,7 @@
   "max_drawdown_pct": 4.78,
   "wins": 5,
   "losses": 9,
-  "macro_regime": "NORMAL | VIX -5.04% | DXY +0.02% | USDINR \u20b992.43",
+  "macro_regime": "NORMAL | VIX -5.04% | DXY +0.04% | USDINR \u20b992.43",
   "shock_mode": false,
   "open_trades": [],
   "closed_trades": [
@@ -754,10 +754,6 @@
   ],
   "decision_logs": [
     {
-      "time_ist": "2026-12-09 20:57 IST",
-      "message": "SKIPPED [NATGASMINI]: Extended above 15m EMA20 (+1.37%) \u2014 waiting pullback."
-    },
-    {
       "time_ist": "2026-12-09 21:00 IST",
       "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 62.5, 15m RSI 60.7)."
     },
@@ -1072,6 +1068,10 @@
     {
       "time_ist": "2026-12-10 08:12 IST",
       "message": "MISSED_RUN_LOGGED: 496 min gap detected before MCX check."
+    },
+    {
+      "time_ist": "2026-12-10 08:22 IST",
+      "message": "MISSED_RUN_LOGGED: 507 min gap detected before MCX check."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1093,10 +1093,6 @@
   ],
   "last_updated_ts": 1796840756,
   "missed_runs": [
-    {
-      "detected_at_ist": "2026-12-09 08:32 IST",
-      "gap_minutes": 516
-    },
     {
       "detected_at_ist": "2026-12-09 08:42 IST",
       "gap_minutes": 526
@@ -1292,6 +1288,10 @@
     {
       "detected_at_ist": "2026-12-10 08:12 IST",
       "gap_minutes": 496
+    },
+    {
+      "detected_at_ist": "2026-12-10 08:22 IST",
+      "gap_minutes": 507
     }
   ]
 }
