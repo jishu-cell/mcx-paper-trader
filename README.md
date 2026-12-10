@@ -8,19 +8,19 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-10 14:44 IST` | **Macro Regime:** `NORMAL | VIX +5.35% | DXY +0.25% | USDINR ₹92.78`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹99,066.24`** (🔴 **Net P&L:** `-₹933.76` / `-0.93%` | **Fees Paid:** `₹2,265.00`)
+- **Updated:** `2026-12-10 14:46 IST` | **Macro Regime:** `NORMAL | VIX +4.39% | DXY +0.22% | USDINR ₹92.78`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹99,086.24`** (🔴 **Net P&L:** `-₹913.76` / `-0.91%` | **Fees Paid:** `₹2,265.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹99,066.24 | Net P&L: -₹933.76 (-0.93%) | Cash: ₹48,839.64 | Margin: ₹50,166.60
-+ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,600.00 -> Live ₹7,597.00 | P&L: +₹60.00
+- EQUITY  | ₹99,086.24 | Net P&L: -₹913.76 (-0.91%) | Cash: ₹48,839.64 | Margin: ₹50,166.60
++ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,600.00 -> Live ₹7,596.00 | P&L: +₹80.00
 ```
 
 ## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹50,166.60 | ₹7,600.00 | **₹7,597.00** | ₹7,662.59 | ₹7,506.11 / ₹7,424.75 | 🟢 **+₹60.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹50,166.60 | ₹7,600.00 | **₹7,596.00** | ₹7,662.59 | ₹7,506.11 / ₹7,424.75 | 🟢 **+₹80.00** |
 
 ## Recent Closed Trades (16)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -43,6 +43,8 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-10 14:46 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
+- **[2026-12-10 14:46 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 14:43 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
 - **[2026-12-10 14:43 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 14:40 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
@@ -61,5 +63,3 @@
 - **[2026-12-10 14:22 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 44.2, 15m RSI 46.6).
 - **[2026-12-10 14:19 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.8, 15m RSI 30.1).
 - **[2026-12-10 14:19 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 44.2, 15m RSI 42.0).
-- **[2026-12-10 14:16 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.8, 15m RSI 29.8).
-- **[2026-12-10 14:16 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 44.2, 15m RSI 44.1).
