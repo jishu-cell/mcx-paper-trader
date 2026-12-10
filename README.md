@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-10 21:19 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +12.69% | DXY +0.72% | USDINR ₹92.66`
+- **Updated:** `2026-12-10 21:21 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +12.49% | DXY +0.71% | USDINR ₹92.66`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹97,546.24`** (🔴 **Net P&L:** `-₹2,453.76` / `-2.45%` | **Fees Paid:** `₹2,445.00`)
 
 ## Live Green/Red P&L Ticker
@@ -43,6 +43,10 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-10 21:19 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-10 21:19 IST]** SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered.
+- **[2026-12-10 21:19 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 16.3 < 20.0.
+- **[2026-12-10 21:19 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 15.0 < 20.0.
 - **[2026-12-10 21:16 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-10 21:16 IST]** SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered.
 - **[2026-12-10 21:16 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 16.3 < 20.0.
@@ -59,7 +63,3 @@
 - **[2026-12-10 21:06 IST]** SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered.
 - **[2026-12-10 21:06 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 16.3 < 20.0.
 - **[2026-12-10 21:06 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 15.0 < 20.0.
-- **[2026-12-10 21:03 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
-- **[2026-12-10 21:03 IST]** SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered.
-- **[2026-12-10 21:03 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 16.3 < 20.0.
-- **[2026-12-10 21:03 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 15.0 < 20.0.
