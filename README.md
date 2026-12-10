@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-10 15:31 IST` | **Macro Regime:** `NORMAL | VIX +3.14% | DXY +0.15% | USDINR ₹92.75`
+- **Updated:** `2026-12-10 15:33 IST` | **Macro Regime:** `NORMAL | VIX +2.89% | DXY +0.15% | USDINR ₹92.76`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹97,546.24`** (🔴 **Net P&L:** `-₹2,453.76` / `-2.45%` | **Fees Paid:** `₹2,445.00`)
 
 ## Live Green/Red P&L Ticker
@@ -43,6 +43,10 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-10 15:32 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-10 15:32 IST]** SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered.
+- **[2026-12-10 15:32 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.6 < 20.0.
+- **[2026-12-10 15:32 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 15:31 IST]** CLOSED [CRUDEOILM] SHORT x2 (STOP_LOSS) | Entry ₹7,600.00 -> Exit ₹7,664.00 | Net P&L: -₹1,460.00
 - **[2026-12-10 15:29 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.7, 15m RSI 50.9).
 - **[2026-12-10 15:29 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
@@ -59,7 +63,3 @@
 - **[2026-12-10 15:10 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
 - **[2026-12-10 15:10 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 15:07 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
-- **[2026-12-10 15:07 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
-- **[2026-12-10 15:04 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
-- **[2026-12-10 15:04 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
-- **[2026-12-10 15:01 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
