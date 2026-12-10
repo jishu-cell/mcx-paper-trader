@@ -15,7 +15,7 @@
   "max_drawdown_pct": 5.98,
   "wins": 5,
   "losses": 11,
-  "macro_regime": "SHOCK_VOLATILITY | VIX +25.81% | DXY +0.98% | USDINR \u20b992.66",
+  "macro_regime": "SHOCK_VOLATILITY | VIX +24.12% | DXY +1.00% | USDINR \u20b992.66",
   "shock_mode": true,
   "open_trades": [],
   "closed_trades": [
@@ -787,10 +787,6 @@
   "decision_logs": [
     {
       "time_ist": "2026-12-10 21:37 IST",
-      "message": "SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 15.6 < 20.0."
-    },
-    {
-      "time_ist": "2026-12-10 21:37 IST",
       "message": "SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered."
     },
     {
@@ -1104,6 +1100,10 @@
     {
       "time_ist": "2026-12-11 02:10 IST",
       "message": "MISSED_RUN_LOGGED: 134 min gap detected before MCX check."
+    },
+    {
+      "time_ist": "2026-12-11 02:21 IST",
+      "message": "MISSED_RUN_LOGGED: 145 min gap detected before MCX check."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1125,10 +1125,6 @@
   ],
   "last_updated_ts": 1796927157,
   "missed_runs": [
-    {
-      "detected_at_ist": "2026-12-10 02:33 IST",
-      "gap_minutes": 157
-    },
     {
       "detected_at_ist": "2026-12-10 02:44 IST",
       "gap_minutes": 168
@@ -1324,6 +1320,10 @@
     {
       "detected_at_ist": "2026-12-11 02:10 IST",
       "gap_minutes": 134
+    },
+    {
+      "detected_at_ist": "2026-12-11 02:21 IST",
+      "gap_minutes": 145
     }
   ],
   "daily_start_date": "2026-12-10",
