@@ -8,19 +8,19 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-10 15:11 IST` | **Macro Regime:** `NORMAL | VIX +3.67% | DXY +0.16% | USDINR ₹92.78`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹98,226.24`** (🔴 **Net P&L:** `-₹1,773.76` / `-1.77%` | **Fees Paid:** `₹2,265.00`)
+- **Updated:** `2026-12-10 15:14 IST` | **Macro Regime:** `NORMAL | VIX +3.33% | DXY +0.17% | USDINR ₹92.74`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹98,346.24`** (🔴 **Net P&L:** `-₹1,653.76` / `-1.65%` | **Fees Paid:** `₹2,265.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹98,226.24 | Net P&L: -₹1,773.76 (-1.77%) | Cash: ₹48,839.64 | Margin: ₹50,166.60
-- OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,600.00 -> Live ₹7,639.00 | P&L: -₹780.00
+- EQUITY  | ₹98,346.24 | Net P&L: -₹1,653.76 (-1.65%) | Cash: ₹48,839.64 | Margin: ₹50,166.60
+- OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,600.00 -> Live ₹7,633.00 | P&L: -₹660.00
 ```
 
 ## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹50,166.60 | ₹7,600.00 | **₹7,639.00** | ₹7,662.59 | ₹7,506.11 / ₹7,424.75 | 🔴 **-₹780.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹50,166.60 | ₹7,600.00 | **₹7,633.00** | ₹7,662.59 | ₹7,506.11 / ₹7,424.75 | 🔴 **-₹660.00** |
 
 ## Recent Closed Trades (16)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -43,6 +43,8 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-10 15:13 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
+- **[2026-12-10 15:13 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 15:10 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
 - **[2026-12-10 15:10 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 15:07 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
@@ -61,5 +63,3 @@
 - **[2026-12-10 14:49 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 14:46 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
 - **[2026-12-10 14:46 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
-- **[2026-12-10 14:43 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
-- **[2026-12-10 14:43 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
