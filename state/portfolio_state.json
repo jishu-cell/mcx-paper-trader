@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-10",
   "market_close_ist": "2026-12-10 23:55 IST",
   "auto_squareoff_ist": "2026-12-10 23:40 IST",
-  "last_updated_ist": "2026-12-10 18:56 IST",
+  "last_updated_ist": "2026-12-10 18:58 IST",
   "starting_capital": 100000.0,
   "equity": 97546.24,
   "cash_inr": 97546.24,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 5.98,
   "wins": 5,
   "losses": 11,
-  "macro_regime": "NORMAL | VIX +2.27% | DXY +0.24% | USDINR \u20b992.68",
+  "macro_regime": "NORMAL | VIX +1.74% | DXY +0.22% | USDINR \u20b992.68",
   "shock_mode": false,
   "open_trades": [],
   "closed_trades": [
@@ -303,14 +303,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-10 16:57 IST",
-      "equity": 97546.24
-    },
-    {
-      "time_ist": "2026-12-10 16:58 IST",
-      "equity": 97546.24
-    },
     {
       "time_ist": "2026-12-10 16:59 IST",
       "equity": 97546.24
@@ -782,6 +774,14 @@
     {
       "time_ist": "2026-12-10 18:56 IST",
       "equity": 97546.24
+    },
+    {
+      "time_ist": "2026-12-10 18:57 IST",
+      "equity": 97546.24
+    },
+    {
+      "time_ist": "2026-12-10 18:58 IST",
+      "equity": 97546.24
     }
   ],
   "decision_logs": [
@@ -1102,7 +1102,7 @@
       "message": "CAPITAL PROTECTED (\u20b997,546.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     },
     {
-      "time_ist": "2026-12-10 18:55 IST",
+      "time_ist": "2026-12-10 18:58 IST",
       "message": "WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) \u2014 waiting for spike to settle."
     }
   ],
@@ -1123,7 +1123,7 @@
       "timestamp_ist": "2026-12-08 11:32 IST"
     }
   ],
-  "last_updated_ts": 1796909206,
+  "last_updated_ts": 1796909334,
   "missed_runs": [
     {
       "detected_at_ist": "2026-12-10 00:27 IST",
