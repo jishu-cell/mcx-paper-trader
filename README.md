@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-10 23:33 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +18.62% | DXY +0.81% | USDINR ₹92.66`
+- **Updated:** `2026-12-10 23:36 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +20.36% | DXY +0.79% | USDINR ₹92.66`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹97,546.24`** (🔴 **Net P&L:** `-₹2,453.76` / `-2.45%` | **Fees Paid:** `₹2,445.00`)
 
 ## Live Green/Red P&L Ticker
@@ -43,7 +43,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-10 23:31 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
+- **[2026-12-10 23:34 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-10 22:27 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-10 22:27 IST]** SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered.
 - **[2026-12-10 22:27 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 15.6 < 20.0.
