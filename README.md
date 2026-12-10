@@ -9,22 +9,22 @@
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
 - **Updated:** `2026-12-10 15:31 IST` | **Macro Regime:** `NORMAL | VIX +3.14% | DXY +0.15% | USDINR ₹92.75`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹97,846.24`** (🔴 **Net P&L:** `-₹2,153.76` / `-2.15%` | **Fees Paid:** `₹2,265.00`)
+- **Portfolio Value:** `₹1,00,000.00` → **`₹97,546.24`** (🔴 **Net P&L:** `-₹2,453.76` / `-2.45%` | **Fees Paid:** `₹2,445.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹97,846.24 | Net P&L: -₹2,153.76 (-2.15%) | Cash: ₹48,839.64 | Margin: ₹50,166.60
-- OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,600.00 -> Live ₹7,658.00 | P&L: -₹1,160.00
+- EQUITY  | ₹97,546.24 | Net P&L: -₹2,453.76 (-2.45%) | Cash: ₹97,546.24 | Margin: ₹0.00
 ```
 
-## Active Open Positions (1)
+## Active Open Positions (0)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹50,166.60 | ₹7,600.00 | **₹7,658.00** | ₹7,662.59 | ₹7,506.11 / ₹7,424.75 | 🔴 **-₹1,160.00** |
+| *None* | - | - | - | - | - | - | Capital protected in cash |
 
-## Recent Closed Trades (16)
+## Recent Closed Trades (17)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
 | :--- | :--- | ---: | :--- | ---: | ---: | :--- |
+| **CRUDEOILM** | SHORT x2 | ₹7,600.00 → ₹7,664.00 | STOP_LOSS | ₹180.00 | 🔴 **-₹1,460.00** | 2026-12-10 15:31 IST |
 | **NATGASMINI** | LONG x1 | ₹341.90 → ₹337.60 | STOP_LOSS | ₹80.00 | 🔴 **-₹1,155.00** | 2026-12-10 12:23 IST |
 | **NATGASMINI** | LONG x1 | ₹335.60 → ₹341.70 | EOD_2340_SQUARE_OFF | ₹80.00 | 🟢 **+₹1,445.00** | 2026-12-09 23:40 IST |
 | **GOLDPETAL** | LONG x19 | ₹13,003.00 → ₹12,987.00 | EOD_2340_SQUARE_OFF | ₹475.00 | 🔴 **-₹779.00** | 2026-12-09 23:40 IST |
@@ -43,6 +43,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-10 15:31 IST]** CLOSED [CRUDEOILM] SHORT x2 (STOP_LOSS) | Entry ₹7,600.00 -> Exit ₹7,664.00 | Net P&L: -₹1,460.00
 - **[2026-12-10 15:29 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.7, 15m RSI 50.9).
 - **[2026-12-10 15:29 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 15:26 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.7, 15m RSI 50.9).
@@ -62,4 +63,3 @@
 - **[2026-12-10 15:04 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
 - **[2026-12-10 15:04 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 15:01 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
-- **[2026-12-10 15:01 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.

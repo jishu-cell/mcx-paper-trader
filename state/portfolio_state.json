@@ -5,47 +5,19 @@
   "auto_squareoff_ist": "2026-12-10 23:40 IST",
   "last_updated_ist": "2026-12-10 15:31 IST",
   "starting_capital": 100000.0,
-  "equity": 97846.24,
-  "cash_inr": 48839.64,
-  "margin_used_inr": 50166.6,
-  "realized_pnl_inr": -993.76,
-  "unrealized_pnl_inr": -1160.0,
-  "total_fees_inr": 2265.0,
+  "equity": 97546.24,
+  "cash_inr": 97546.24,
+  "margin_used_inr": 0,
+  "realized_pnl_inr": -2453.76,
+  "unrealized_pnl_inr": 0,
+  "total_fees_inr": 2445.0,
   "peak_equity": 103747.24,
-  "max_drawdown_pct": 5.69,
+  "max_drawdown_pct": 5.98,
   "wins": 5,
-  "losses": 10,
+  "losses": 11,
   "macro_regime": "NORMAL | VIX +3.14% | DXY +0.15% | USDINR \u20b992.75",
   "shock_mode": false,
-  "open_trades": [
-    {
-      "id": "CRUDEOILM-135204",
-      "commodity": "CRUDEOIL",
-      "contract": "CRUDEOILM",
-      "tv_symbol": "MCX:CRUDEOILM1!",
-      "side": "SHORT",
-      "lots_initial": 2,
-      "lots_open": 2,
-      "lot_multiplier": 10,
-      "margin_per_lot_inr": 25083.3,
-      "margin_locked_inr": 50166.6,
-      "fee_per_lot_inr": 90,
-      "entry_inr": 7600.0,
-      "live_inr": 7658.0,
-      "best_inr": 7585.0,
-      "initial_sl_inr": 7662.59,
-      "sl_inr": 7662.59,
-      "t1_inr": 7506.11,
-      "t2_inr": 7424.75,
-      "atr_inr": 44.71,
-      "t1_done": false,
-      "breakeven_armed": false,
-      "unrealized_pnl_inr": -1160.0,
-      "partial_realized_inr": 0.0,
-      "opened_at_ist": "2026-12-10 13:52 IST",
-      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 48.7, 15m RSI 41.0 | Risk \u20b91,252"
-    }
-  ],
+  "open_trades": [],
   "closed_trades": [
     {
       "id": "GOLDPETAL-155342",
@@ -312,6 +284,22 @@
       "net_pnl_inr": -1155.0,
       "opened_at_ist": "2026-12-10 11:31 IST",
       "closed_at_ist": "2026-12-10 12:23 IST"
+    },
+    {
+      "id": "CRUDEOILM-135204",
+      "commodity": "CRUDEOIL",
+      "contract": "CRUDEOILM",
+      "side": "SHORT",
+      "lots": 2,
+      "margin_inr": 50166.6,
+      "entry_inr": 7600.0,
+      "exit_inr": 7664.0,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl_inr": -1280.0,
+      "fees_inr": 180,
+      "net_pnl_inr": -1460.0,
+      "opened_at_ist": "2026-12-10 13:52 IST",
+      "closed_at_ist": "2026-12-10 15:31 IST"
     }
   ],
   "equity_history": [
@@ -798,10 +786,6 @@
   ],
   "decision_logs": [
     {
-      "time_ist": "2026-12-10 13:39 IST",
-      "message": "CAPITAL PROTECTED (\u20b999,006.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
-    },
-    {
       "time_ist": "2026-12-10 13:42 IST",
       "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.7, 15m RSI 53.8)."
     },
@@ -1116,6 +1100,10 @@
     {
       "time_ist": "2026-12-10 15:29 IST",
       "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.7, 15m RSI 50.9)."
+    },
+    {
+      "time_ist": "2026-12-10 15:31 IST",
+      "message": "CLOSED [CRUDEOILM] SHORT x2 (STOP_LOSS) | Entry \u20b97,600.00 -> Exit \u20b97,664.00 | Net P&L: -\u20b91,460.00"
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1135,7 +1123,7 @@
       "timestamp_ist": "2026-12-08 11:32 IST"
     }
   ],
-  "last_updated_ts": 1796896863,
+  "last_updated_ts": 1796896889,
   "missed_runs": [
     {
       "detected_at_ist": "2026-12-10 00:27 IST",
