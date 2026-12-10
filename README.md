@@ -8,19 +8,19 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-10 15:28 IST` | **Macro Regime:** `NORMAL | VIX +3.91% | DXY +0.14% | USDINR ₹92.75`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹98,066.24`** (🔴 **Net P&L:** `-₹1,933.76` / `-1.93%` | **Fees Paid:** `₹2,265.00`)
+- **Updated:** `2026-12-10 15:31 IST` | **Macro Regime:** `NORMAL | VIX +3.14% | DXY +0.15% | USDINR ₹92.75`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹97,846.24`** (🔴 **Net P&L:** `-₹2,153.76` / `-2.15%` | **Fees Paid:** `₹2,265.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹98,066.24 | Net P&L: -₹1,933.76 (-1.93%) | Cash: ₹48,839.64 | Margin: ₹50,166.60
-- OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,600.00 -> Live ₹7,647.00 | P&L: -₹940.00
+- EQUITY  | ₹97,846.24 | Net P&L: -₹2,153.76 (-2.15%) | Cash: ₹48,839.64 | Margin: ₹50,166.60
+- OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,600.00 -> Live ₹7,658.00 | P&L: -₹1,160.00
 ```
 
 ## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹50,166.60 | ₹7,600.00 | **₹7,647.00** | ₹7,662.59 | ₹7,506.11 / ₹7,424.75 | 🔴 **-₹940.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹50,166.60 | ₹7,600.00 | **₹7,658.00** | ₹7,662.59 | ₹7,506.11 / ₹7,424.75 | 🔴 **-₹1,160.00** |
 
 ## Recent Closed Trades (16)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -43,6 +43,8 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-10 15:29 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.7, 15m RSI 50.9).
+- **[2026-12-10 15:29 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 15:26 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.7, 15m RSI 50.9).
 - **[2026-12-10 15:26 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 15:23 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 45.7, 15m RSI 48.5).
@@ -61,5 +63,3 @@
 - **[2026-12-10 15:04 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 15:01 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
 - **[2026-12-10 15:01 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
-- **[2026-12-10 14:58 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
-- **[2026-12-10 14:58 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
