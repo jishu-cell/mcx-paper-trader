@@ -15,7 +15,7 @@
   "max_drawdown_pct": 4.78,
   "wins": 5,
   "losses": 9,
-  "macro_regime": "NORMAL | VIX -5.04% | DXY -0.09% | USDINR \u20b992.43",
+  "macro_regime": "NORMAL | VIX -5.04% | DXY -0.07% | USDINR \u20b992.43",
   "shock_mode": false,
   "open_trades": [],
   "closed_trades": [
@@ -754,10 +754,6 @@
   ],
   "decision_logs": [
     {
-      "time_ist": "2026-12-09 20:33 IST",
-      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 63.3, 15m RSI 67.3)."
-    },
-    {
       "time_ist": "2026-12-09 20:36 IST",
       "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 62.9, 15m RSI 65.9)."
     },
@@ -1072,6 +1068,10 @@
     {
       "time_ist": "2026-12-10 06:36 IST",
       "message": "MISSED_RUN_LOGGED: 401 min gap detected before MCX check."
+    },
+    {
+      "time_ist": "2026-12-10 06:47 IST",
+      "message": "MISSED_RUN_LOGGED: 411 min gap detected before MCX check."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1093,10 +1093,6 @@
   ],
   "last_updated_ts": 1796840756,
   "missed_runs": [
-    {
-      "detected_at_ist": "2026-12-09 06:56 IST",
-      "gap_minutes": 420
-    },
     {
       "detected_at_ist": "2026-12-09 07:06 IST",
       "gap_minutes": 431
@@ -1292,6 +1288,10 @@
     {
       "detected_at_ist": "2026-12-10 06:36 IST",
       "gap_minutes": 401
+    },
+    {
+      "detected_at_ist": "2026-12-10 06:47 IST",
+      "gap_minutes": 411
     }
   ]
 }
