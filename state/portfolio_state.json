@@ -3,21 +3,49 @@
   "session_date_ist": "2026-12-10",
   "market_close_ist": "2026-12-10 23:55 IST",
   "auto_squareoff_ist": "2026-12-10 23:40 IST",
-  "last_updated_ist": "2026-12-10 13:49 IST",
+  "last_updated_ist": "2026-12-10 13:52 IST",
   "starting_capital": 100000.0,
-  "equity": 99006.24,
-  "cash_inr": 99006.24,
-  "margin_used_inr": 0,
+  "equity": 98986.24,
+  "cash_inr": 48839.64,
+  "margin_used_inr": 50166.6,
   "realized_pnl_inr": -993.76,
-  "unrealized_pnl_inr": 0,
+  "unrealized_pnl_inr": -20.0,
   "total_fees_inr": 2265.0,
   "peak_equity": 103747.24,
   "max_drawdown_pct": 4.78,
   "wins": 5,
   "losses": 10,
-  "macro_regime": "NORMAL | VIX -5.04% | DXY +0.17% | USDINR \u20b992.71",
+  "macro_regime": "NORMAL | VIX -5.04% | DXY +0.19% | USDINR \u20b992.69",
   "shock_mode": false,
-  "open_trades": [],
+  "open_trades": [
+    {
+      "id": "CRUDEOILM-135204",
+      "commodity": "CRUDEOIL",
+      "contract": "CRUDEOILM",
+      "tv_symbol": "MCX:CRUDEOILM1!",
+      "side": "SHORT",
+      "lots_initial": 2,
+      "lots_open": 2,
+      "lot_multiplier": 10,
+      "margin_per_lot_inr": 25083.3,
+      "margin_locked_inr": 50166.6,
+      "fee_per_lot_inr": 90,
+      "entry_inr": 7600.0,
+      "live_inr": 7601.0,
+      "best_inr": 7600.0,
+      "initial_sl_inr": 7662.59,
+      "sl_inr": 7662.59,
+      "t1_inr": 7506.11,
+      "t2_inr": 7424.75,
+      "atr_inr": 44.71,
+      "t1_done": false,
+      "breakeven_armed": false,
+      "unrealized_pnl_inr": -20.0,
+      "partial_realized_inr": 0.0,
+      "opened_at_ist": "2026-12-10 13:52 IST",
+      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 48.7, 15m RSI 41.0 | Risk \u20b91,252"
+    }
+  ],
   "closed_trades": [
     {
       "id": "GOLDPETAL-155342",
@@ -287,18 +315,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-10 11:50 IST",
-      "equity": 100061.24
-    },
-    {
-      "time_ist": "2026-12-10 11:51 IST",
-      "equity": 100111.24
-    },
-    {
-      "time_ist": "2026-12-10 11:52 IST",
-      "equity": 100111.24
-    },
     {
       "time_ist": "2026-12-10 11:53 IST",
       "equity": 99861.24
@@ -766,21 +782,21 @@
     {
       "time_ist": "2026-12-10 13:49 IST",
       "equity": 99006.24
+    },
+    {
+      "time_ist": "2026-12-10 13:50 IST",
+      "equity": 99006.24
+    },
+    {
+      "time_ist": "2026-12-10 13:51 IST",
+      "equity": 99006.24
+    },
+    {
+      "time_ist": "2026-12-10 13:52 IST",
+      "equity": 99006.24
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-10 12:50 IST",
-      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 49.7, 15m RSI 50.0)."
-    },
-    {
-      "time_ist": "2026-12-10 12:50 IST",
-      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.8, 15m RSI 46.5)."
-    },
-    {
-      "time_ist": "2026-12-10 12:50 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.3, 15m RSI 23.0)."
-    },
     {
       "time_ist": "2026-12-10 12:50 IST",
       "message": "CAPITAL PROTECTED (\u20b999,006.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
@@ -1088,6 +1104,18 @@
     {
       "time_ist": "2026-12-10 13:49 IST",
       "message": "CAPITAL PROTECTED (\u20b999,006.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-10 13:52 IST",
+      "message": "OPENED [CRUDEOILM] SHORT x2 @ \u20b97,601.00 | Margin \u20b950,167 | SL \u20b97,662.59 | T1 \u20b97,506.11 | T2 \u20b97,424.75"
+    },
+    {
+      "time_ist": "2026-12-10 13:52 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 44.2, 15m RSI 35.8)."
+    },
+    {
+      "time_ist": "2026-12-10 13:52 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.8, 15m RSI 20.5)."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1107,7 +1135,7 @@
       "timestamp_ist": "2026-12-08 11:32 IST"
     }
   ],
-  "last_updated_ts": 1796890798,
+  "last_updated_ts": 1796890924,
   "missed_runs": [
     {
       "detected_at_ist": "2026-12-10 00:27 IST",
