@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-10 20:36 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -0.82% | DXY +0.65% | USDINR ₹92.66`
+- **Updated:** `2026-12-10 20:38 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -1.88% | DXY +0.71% | USDINR ₹92.66`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹97,546.24`** (🔴 **Net P&L:** `-₹2,453.76` / `-2.45%` | **Fees Paid:** `₹2,445.00`)
 
 ## Live Green/Red P&L Ticker
@@ -43,6 +43,9 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-10 20:38 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 2 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-10 20:38 IST]** SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered.
+- **[2026-12-10 20:38 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 16.3 < 20.0.
 - **[2026-12-10 20:34 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-10 20:34 IST]** SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered.
 - **[2026-12-10 20:34 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 16.3 < 20.0.
@@ -60,6 +63,3 @@
 - **[2026-12-10 20:25 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 16.4 < 20.0.
 - **[2026-12-10 20:25 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 14.6 < 20.0.
 - **[2026-12-10 20:22 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
-- **[2026-12-10 20:22 IST]** SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered.
-- **[2026-12-10 20:22 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 16.4 < 20.0.
-- **[2026-12-10 20:22 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 14.6 < 20.0.
