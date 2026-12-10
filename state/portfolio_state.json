@@ -15,7 +15,7 @@
   "max_drawdown_pct": 5.98,
   "wins": 5,
   "losses": 11,
-  "macro_regime": "SHOCK_VOLATILITY | VIX +21.85% | DXY +0.78% | USDINR \u20b992.66",
+  "macro_regime": "SHOCK_VOLATILITY | VIX +22.77% | DXY +0.78% | USDINR \u20b992.66",
   "shock_mode": true,
   "open_trades": [],
   "closed_trades": [
