@@ -3,49 +3,21 @@
   "session_date_ist": "2026-12-10",
   "market_close_ist": "2026-12-10 23:55 IST",
   "auto_squareoff_ist": "2026-12-10 23:40 IST",
-  "last_updated_ist": "2026-12-10 12:22 IST",
+  "last_updated_ist": "2026-12-10 12:23 IST",
   "starting_capital": 100000.0,
-  "equity": 99211.24,
-  "cash_inr": 78798.74,
-  "margin_used_inr": 21362.5,
-  "realized_pnl_inr": 161.24,
-  "unrealized_pnl_inr": -950.0,
-  "total_fees_inr": 2185.0,
+  "equity": 99006.24,
+  "cash_inr": 99006.24,
+  "margin_used_inr": 0,
+  "realized_pnl_inr": -993.76,
+  "unrealized_pnl_inr": 0,
+  "total_fees_inr": 2265.0,
   "peak_equity": 103747.24,
   "max_drawdown_pct": 4.78,
   "wins": 5,
-  "losses": 9,
-  "macro_regime": "NORMAL | VIX -5.04% | DXY -0.02% | USDINR \u20b992.67",
+  "losses": 10,
+  "macro_regime": "NORMAL | VIX -5.04% | DXY -0.04% | USDINR \u20b992.69",
   "shock_mode": false,
-  "open_trades": [
-    {
-      "id": "NATGASMINI-113108",
-      "commodity": "NATURALGAS",
-      "contract": "NATGASMINI",
-      "tv_symbol": "MCX:NATGASMINI1!",
-      "side": "LONG",
-      "lots_initial": 1,
-      "lots_open": 1,
-      "lot_multiplier": 250,
-      "margin_per_lot_inr": 21362.5,
-      "margin_locked_inr": 21362.5,
-      "fee_per_lot_inr": 80,
-      "entry_inr": 341.9,
-      "live_inr": 338.1,
-      "best_inr": 342.3,
-      "initial_sl_inr": 337.67,
-      "sl_inr": 337.67,
-      "t1_inr": 348.25,
-      "t2_inr": 353.74,
-      "atr_inr": 3.02,
-      "t1_done": false,
-      "breakeven_armed": false,
-      "unrealized_pnl_inr": -950.0,
-      "partial_realized_inr": 0.0,
-      "opened_at_ist": "2026-12-10 11:31 IST",
-      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 60.8, 15m RSI 57.5 | Risk \u20b91,058"
-    }
-  ],
+  "open_trades": [],
   "closed_trades": [
     {
       "id": "GOLDPETAL-155342",
@@ -296,13 +268,25 @@
       "net_pnl_inr": 1445.0,
       "opened_at_ist": "2026-12-09 21:06 IST",
       "closed_at_ist": "2026-12-09 23:40 IST"
+    },
+    {
+      "id": "NATGASMINI-113108",
+      "commodity": "NATURALGAS",
+      "contract": "NATGASMINI",
+      "side": "LONG",
+      "lots": 1,
+      "margin_inr": 21362.5,
+      "entry_inr": 341.9,
+      "exit_inr": 337.6,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl_inr": -1075.0,
+      "fees_inr": 80,
+      "net_pnl_inr": -1155.0,
+      "opened_at_ist": "2026-12-10 11:31 IST",
+      "closed_at_ist": "2026-12-10 12:23 IST"
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-10 10:23 IST",
-      "equity": 100161.24
-    },
     {
       "time_ist": "2026-12-10 10:24 IST",
       "equity": 100161.24
@@ -778,21 +762,13 @@
     {
       "time_ist": "2026-12-10 12:22 IST",
       "equity": 99211.24
+    },
+    {
+      "time_ist": "2026-12-10 12:23 IST",
+      "equity": 99161.24
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-10 08:44 IST",
-      "message": "MISSED_RUN_LOGGED: 528 min gap detected before MCX check."
-    },
-    {
-      "time_ist": "2026-12-10 08:54 IST",
-      "message": "MISSED_RUN_LOGGED: 538 min gap detected before MCX check."
-    },
-    {
-      "time_ist": "2026-12-10 09:00 IST",
-      "message": "MISSED_RUN_LOGGED: 544 min gap detected before MCX check."
-    },
     {
       "time_ist": "2026-12-10 09:00 IST",
       "message": "NEW MCX SESSION STARTED (2026-12-10 09:00 IST) \u2014 tracking 09:00-09:45 IST Opening Range."
@@ -1100,6 +1076,18 @@
     {
       "time_ist": "2026-12-10 12:20 IST",
       "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.9, 15m RSI 40.6)."
+    },
+    {
+      "time_ist": "2026-12-10 12:23 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.8, 15m RSI 52.5)."
+    },
+    {
+      "time_ist": "2026-12-10 12:23 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.0, 15m RSI 43.5)."
+    },
+    {
+      "time_ist": "2026-12-10 12:23 IST",
+      "message": "CLOSED [NATGASMINI] LONG x1 (STOP_LOSS) | Entry \u20b9341.90 -> Exit \u20b9337.60 | Net P&L: -\u20b91,155.00"
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1119,7 +1107,7 @@
       "timestamp_ist": "2026-12-08 11:32 IST"
     }
   ],
-  "last_updated_ts": 1796885523,
+  "last_updated_ts": 1796885623,
   "missed_runs": [
     {
       "detected_at_ist": "2026-12-10 00:27 IST",
