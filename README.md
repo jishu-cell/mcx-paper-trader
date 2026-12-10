@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-10 15:18 IST` | **Macro Regime:** `NORMAL | VIX +3.81% | DXY +0.16% | USDINR ₹92.70`
+- **Updated:** `2026-12-10 15:20 IST` | **Macro Regime:** `NORMAL | VIX +3.76% | DXY +0.16% | USDINR ₹92.70`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹98,426.24`** (🔴 **Net P&L:** `-₹1,573.76` / `-1.57%` | **Fees Paid:** `₹2,265.00`)
 
 ## Live Green/Red P&L Ticker
@@ -43,6 +43,8 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-10 15:20 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
+- **[2026-12-10 15:20 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 15:17 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
 - **[2026-12-10 15:17 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 15:13 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
@@ -61,5 +63,3 @@
 - **[2026-12-10 14:55 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
 - **[2026-12-10 14:52 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
 - **[2026-12-10 14:52 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
-- **[2026-12-10 14:49 IST]** SKIPPED [NATGASMINI]: Cooldown (3h) active for NATURALGAS.
-- **[2026-12-10 14:49 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 17.1 < 20.0.
