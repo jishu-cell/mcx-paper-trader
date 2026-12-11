@@ -15,7 +15,7 @@
   "max_drawdown_pct": 5.98,
   "wins": 5,
   "losses": 11,
-  "macro_regime": "SHOCK_VOLATILITY | VIX -10.52% | DXY -0.17% | USDINR \u20b992.32",
+  "macro_regime": "SHOCK_VOLATILITY | VIX -10.10% | DXY -0.16% | USDINR \u20b992.32",
   "shock_mode": true,
   "open_trades": [],
   "closed_trades": [
@@ -786,10 +786,6 @@
   ],
   "decision_logs": [
     {
-      "time_ist": "2026-12-11 21:39 IST",
-      "message": "CAPITAL PROTECTED (\u20b997,546.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
-    },
-    {
       "time_ist": "2026-12-11 21:42 IST",
       "message": "SKIPPED [CRUDEOILM]: Oversold (1H RSI 28.9, 15m RSI 42.7) \u2014 avoiding short-into-bounce trap."
     },
@@ -1104,6 +1100,10 @@
     {
       "time_ist": "2026-12-12 02:33 IST",
       "message": "MISSED_RUN_LOGGED: 157 min gap detected before MCX check."
+    },
+    {
+      "time_ist": "2026-12-12 02:43 IST",
+      "message": "MISSED_RUN_LOGGED: 167 min gap detected before MCX check."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1125,10 +1125,6 @@
   ],
   "last_updated_ts": 1797013557,
   "missed_runs": [
-    {
-      "detected_at_ist": "2026-12-11 02:52 IST",
-      "gap_minutes": 176
-    },
     {
       "detected_at_ist": "2026-12-11 03:03 IST",
       "gap_minutes": 187
@@ -1324,6 +1320,10 @@
     {
       "detected_at_ist": "2026-12-12 02:33 IST",
       "gap_minutes": 157
+    },
+    {
+      "detected_at_ist": "2026-12-12 02:43 IST",
+      "gap_minutes": 167
     }
   ],
   "daily_start_date": "2026-12-11",
