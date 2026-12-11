@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-11 11:31 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +26.53% | DXY -0.05% | USDINR ₹92.64`
+- **Updated:** `2026-12-11 11:33 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +26.53% | DXY -0.07% | USDINR ₹92.65`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹97,546.24`** (🔴 **Net P&L:** `-₹2,453.76` / `-2.45%` | **Fees Paid:** `₹2,445.00`)
 
 ## Live Green/Red P&L Ticker
@@ -43,6 +43,10 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-11 11:33 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-11 11:33 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 70.6, 15m RSI 51.7).
+- **[2026-12-11 11:33 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 29.9, 15m RSI 41.6).
+- **[2026-12-11 11:33 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 22.8, 15m RSI 17.0).
 - **[2026-12-11 11:30 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-11 11:30 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 72.8, 15m RSI 55.9).
 - **[2026-12-11 11:30 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 27.6, 15m RSI 37.5).
@@ -59,7 +63,3 @@
 - **[2026-12-11 11:15 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 18.4 < 20.0.
 - **[2026-12-11 11:12 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-11 11:12 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 18.4 < 20.0.
-- **[2026-12-11 11:09 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
-- **[2026-12-11 11:09 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 18.4 < 20.0.
-- **[2026-12-11 11:06 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
-- **[2026-12-11 11:06 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 18.4 < 20.0.
