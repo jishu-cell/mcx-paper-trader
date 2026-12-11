@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-11",
   "market_close_ist": "2026-12-11 23:55 IST",
   "auto_squareoff_ist": "2026-12-11 23:40 IST",
-  "last_updated_ist": "2026-12-11 22:31 IST",
+  "last_updated_ist": "2026-12-11 22:33 IST",
   "starting_capital": 100000.0,
   "equity": 97546.24,
   "cash_inr": 97546.24,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 5.98,
   "wins": 5,
   "losses": 11,
-  "macro_regime": "SHOCK_VOLATILITY | VIX -10.22% | DXY -0.20% | USDINR \u20b992.32",
+  "macro_regime": "SHOCK_VOLATILITY | VIX -9.91% | DXY -0.20% | USDINR \u20b992.32",
   "shock_mode": true,
   "open_trades": [],
   "closed_trades": [
@@ -303,14 +303,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-11 20:32 IST",
-      "equity": 97546.24
-    },
-    {
-      "time_ist": "2026-12-11 20:33 IST",
-      "equity": 97546.24
-    },
     {
       "time_ist": "2026-12-11 20:34 IST",
       "equity": 97546.24
@@ -782,13 +774,17 @@
     {
       "time_ist": "2026-12-11 22:31 IST",
       "equity": 97546.24
+    },
+    {
+      "time_ist": "2026-12-11 22:32 IST",
+      "equity": 97546.24
+    },
+    {
+      "time_ist": "2026-12-11 22:33 IST",
+      "equity": 97546.24
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-11 21:30 IST",
-      "message": "SKIPPED [CRUDEOILM]: Oversold (1H RSI 26.7, 15m RSI 39.3) \u2014 avoiding short-into-bounce trap."
-    },
     {
       "time_ist": "2026-12-11 21:30 IST",
       "message": "SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 19.7 < 20.0."
@@ -1104,6 +1100,10 @@
     {
       "time_ist": "2026-12-11 22:28 IST",
       "message": "CAPITAL PROTECTED (\u20b997,546.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-11 22:32 IST",
+      "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1123,7 +1123,7 @@
       "timestamp_ist": "2026-12-08 11:32 IST"
     }
   ],
-  "last_updated_ts": 1797008472,
+  "last_updated_ts": 1797008598,
   "missed_runs": [
     {
       "detected_at_ist": "2026-12-11 00:24 IST",
