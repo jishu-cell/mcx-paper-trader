@@ -15,7 +15,7 @@
   "max_drawdown_pct": 5.98,
   "wins": 5,
   "losses": 11,
-  "macro_regime": "SHOCK_VOLATILITY | VIX +26.53% | DXY -0.04% | USDINR \u20b992.66",
+  "macro_regime": "SHOCK_VOLATILITY | VIX +26.53% | DXY -0.05% | USDINR \u20b992.66",
   "shock_mode": true,
   "open_trades": [],
   "closed_trades": [
@@ -787,10 +787,6 @@
   "decision_logs": [
     {
       "time_ist": "2026-12-10 22:05 IST",
-      "message": "SKIPPED [NATGASMINI]: MCX daily loss circuit -1.5% triggered."
-    },
-    {
-      "time_ist": "2026-12-10 22:05 IST",
       "message": "CAPITAL PROTECTED (\u20b997,546.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     },
     {
@@ -1104,6 +1100,10 @@
     {
       "time_ist": "2026-12-11 08:41 IST",
       "message": "MISSED_RUN_LOGGED: 525 min gap detected before MCX check."
+    },
+    {
+      "time_ist": "2026-12-11 08:52 IST",
+      "message": "MISSED_RUN_LOGGED: 536 min gap detected before MCX check."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1125,10 +1125,6 @@
   ],
   "last_updated_ts": 1796927157,
   "missed_runs": [
-    {
-      "detected_at_ist": "2026-12-10 09:00 IST",
-      "gap_minutes": 544
-    },
     {
       "detected_at_ist": "2026-12-11 00:14 IST",
       "gap_minutes": 18
@@ -1324,6 +1320,10 @@
     {
       "detected_at_ist": "2026-12-11 08:41 IST",
       "gap_minutes": 525
+    },
+    {
+      "detected_at_ist": "2026-12-11 08:52 IST",
+      "gap_minutes": 536
     }
   ],
   "daily_start_date": "2026-12-10",
