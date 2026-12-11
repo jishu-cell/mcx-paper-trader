@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-11",
   "market_close_ist": "2026-12-11 23:55 IST",
   "auto_squareoff_ist": "2026-12-11 23:40 IST",
-  "last_updated_ist": "2026-12-11 22:18 IST",
+  "last_updated_ist": "2026-12-11 22:20 IST",
   "starting_capital": 100000.0,
   "equity": 97546.24,
   "cash_inr": 97546.24,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 5.98,
   "wins": 5,
   "losses": 11,
-  "macro_regime": "SHOCK_VOLATILITY | VIX -11.97% | DXY -0.19% | USDINR \u20b992.32",
+  "macro_regime": "SHOCK_VOLATILITY | VIX -11.93% | DXY -0.21% | USDINR \u20b992.32",
   "shock_mode": true,
   "open_trades": [],
   "closed_trades": [
@@ -303,14 +303,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-11 20:19 IST",
-      "equity": 97546.24
-    },
-    {
-      "time_ist": "2026-12-11 20:20 IST",
-      "equity": 97546.24
-    },
     {
       "time_ist": "2026-12-11 20:21 IST",
       "equity": 97546.24
@@ -782,25 +774,17 @@
     {
       "time_ist": "2026-12-11 22:18 IST",
       "equity": 97546.24
+    },
+    {
+      "time_ist": "2026-12-11 22:19 IST",
+      "equity": 97546.24
+    },
+    {
+      "time_ist": "2026-12-11 22:20 IST",
+      "equity": 97546.24
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-11 21:17 IST",
-      "message": "SKIPPED [CRUDEOILM]: Oversold (1H RSI 17.0, 15m RSI 32.1) \u2014 avoiding short-into-bounce trap."
-    },
-    {
-      "time_ist": "2026-12-11 21:17 IST",
-      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 43.0, 15m RSI 44.5)."
-    },
-    {
-      "time_ist": "2026-12-11 21:17 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 56.7, 15m RSI 47.0)."
-    },
-    {
-      "time_ist": "2026-12-11 21:17 IST",
-      "message": "CAPITAL PROTECTED (\u20b997,546.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
-    },
     {
       "time_ist": "2026-12-11 21:20 IST",
       "message": "SKIPPED [CRUDEOILM]: Oversold (1H RSI 17.0, 15m RSI 34.1) \u2014 avoiding short-into-bounce trap."
@@ -1104,6 +1088,22 @@
     {
       "time_ist": "2026-12-11 22:16 IST",
       "message": "CAPITAL PROTECTED (\u20b997,546.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-11 22:19 IST",
+      "message": "SKIPPED [CRUDEOILM]: Oversold (1H RSI 28.9, 15m RSI 46.7) \u2014 avoiding short-into-bounce trap."
+    },
+    {
+      "time_ist": "2026-12-11 22:19 IST",
+      "message": "SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 19.7 < 20.0."
+    },
+    {
+      "time_ist": "2026-12-11 22:19 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.5, 15m RSI 43.0)."
+    },
+    {
+      "time_ist": "2026-12-11 22:19 IST",
+      "message": "CAPITAL PROTECTED (\u20b997,546.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1123,7 +1123,7 @@
       "timestamp_ist": "2026-12-08 11:32 IST"
     }
   ],
-  "last_updated_ts": 1797007710,
+  "last_updated_ts": 1797007838,
   "missed_runs": [
     {
       "detected_at_ist": "2026-12-11 00:24 IST",
