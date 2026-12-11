@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-11 09:36 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +26.53% | DXY -0.02% | USDINR ₹92.76`
+- **Updated:** `2026-12-11 09:38 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +26.53% | DXY -0.02% | USDINR ₹92.75`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹97,546.24`** (🔴 **Net P&L:** `-₹2,453.76` / `-2.45%` | **Fees Paid:** `₹2,445.00`)
 
 ## Live Green/Red P&L Ticker
@@ -43,6 +43,8 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-11 09:37 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-11 09:37 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 18.6 < 20.0.
 - **[2026-12-11 09:34 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-11 09:34 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 18.6 < 20.0.
 - **[2026-12-11 09:31 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
@@ -61,5 +63,3 @@
 - **[2026-12-11 09:12 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 16.8 < 20.0.
 - **[2026-12-11 09:09 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-11 09:09 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 16.8 < 20.0.
-- **[2026-12-11 09:06 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
-- **[2026-12-11 09:06 IST]** SKIPPED [CRUDEOILM]: Chop filter: 1H ADX14 16.8 < 20.0.
