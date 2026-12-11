@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-11 22:12 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -11.02% | DXY -0.18% | USDINR ₹92.32`
+- **Updated:** `2026-12-11 22:14 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -11.25% | DXY -0.19% | USDINR ₹92.32`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹97,546.24`** (🔴 **Net P&L:** `-₹2,453.76` / `-2.45%` | **Fees Paid:** `₹2,445.00`)
 
 ## Live Green/Red P&L Ticker
@@ -43,6 +43,10 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-11 22:13 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-11 22:13 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.5, 15m RSI 43.0).
+- **[2026-12-11 22:13 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 19.7 < 20.0.
+- **[2026-12-11 22:13 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 28.9, 15m RSI 43.0) — avoiding short-into-bounce trap.
 - **[2026-12-11 22:10 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-11 22:10 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.5, 15m RSI 43.0).
 - **[2026-12-11 22:10 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 19.7 < 20.0.
@@ -59,7 +63,3 @@
 - **[2026-12-11 22:01 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.5, 15m RSI 42.9).
 - **[2026-12-11 22:01 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 19.7 < 20.0.
 - **[2026-12-11 22:01 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 28.9, 15m RSI 38.4) — avoiding short-into-bounce trap.
-- **[2026-12-11 21:58 IST]** CAPITAL PROTECTED (₹97,546.24 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
-- **[2026-12-11 21:58 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.5, 15m RSI 47.6).
-- **[2026-12-11 21:58 IST]** SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 19.7 < 20.0.
-- **[2026-12-11 21:58 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 28.9, 15m RSI 40.6) — avoiding short-into-bounce trap.
