@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-11 23:55 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -11.36% | DXY -0.16% | USDINR ₹92.42`
+- **Updated:** `2026-12-11 23:55 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -11.36% | DXY -0.17% | USDINR ₹92.42`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹97,546.24`** (🔴 **Net P&L:** `-₹2,453.76` / `-2.45%` | **Fees Paid:** `₹2,445.00`)
 
 ## Live Green/Red P&L Ticker
@@ -43,6 +43,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-12 09:14 IST]** MISSED_RUN_LOGGED: 558 min gap detected before MCX check.
 - **[2026-12-12 09:04 IST]** MISSED_RUN_LOGGED: 548 min gap detected before MCX check.
 - **[2026-12-12 08:53 IST]** MISSED_RUN_LOGGED: 537 min gap detected before MCX check.
 - **[2026-12-12 08:43 IST]** MISSED_RUN_LOGGED: 527 min gap detected before MCX check.
@@ -62,4 +63,3 @@
 - **[2026-12-12 06:15 IST]** MISSED_RUN_LOGGED: 379 min gap detected before MCX check.
 - **[2026-12-12 06:04 IST]** MISSED_RUN_LOGGED: 368 min gap detected before MCX check.
 - **[2026-12-12 05:53 IST]** MISSED_RUN_LOGGED: 357 min gap detected before MCX check.
-- **[2026-12-12 05:43 IST]** MISSED_RUN_LOGGED: 347 min gap detected before MCX check.
