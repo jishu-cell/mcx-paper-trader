@@ -15,7 +15,7 @@
   "max_drawdown_pct": 5.98,
   "wins": 5,
   "losses": 11,
-  "macro_regime": "SHOCK_VOLATILITY | VIX -11.36% | DXY -0.17% | USDINR \u20b992.42",
+  "macro_regime": "SHOCK_VOLATILITY | VIX -11.36% | DXY -0.02% | USDINR \u20b992.42",
   "shock_mode": true,
   "open_trades": [],
   "closed_trades": [
@@ -787,10 +787,6 @@
   "decision_logs": [
     {
       "time_ist": "2026-12-11 22:16 IST",
-      "message": "SKIPPED [CRUDEOILM]: Oversold (1H RSI 28.9, 15m RSI 48.0) \u2014 avoiding short-into-bounce trap."
-    },
-    {
-      "time_ist": "2026-12-11 22:16 IST",
       "message": "SKIPPED [GOLDPETAL]: Chop filter: 1H ADX14 19.7 < 20.0."
     },
     {
@@ -1104,6 +1100,10 @@
     {
       "time_ist": "2026-12-12 10:28 IST",
       "message": "MISSED_RUN_LOGGED: 632 min gap detected before MCX check."
+    },
+    {
+      "time_ist": "2026-12-12 10:39 IST",
+      "message": "MISSED_RUN_LOGGED: 643 min gap detected before MCX check."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1125,10 +1125,6 @@
   ],
   "last_updated_ts": 1797013557,
   "missed_runs": [
-    {
-      "detected_at_ist": "2026-12-12 01:50 IST",
-      "gap_minutes": 114
-    },
     {
       "detected_at_ist": "2026-12-12 02:01 IST",
       "gap_minutes": 125
@@ -1324,6 +1320,10 @@
     {
       "detected_at_ist": "2026-12-12 10:28 IST",
       "gap_minutes": 632
+    },
+    {
+      "detected_at_ist": "2026-12-12 10:39 IST",
+      "gap_minutes": 643
     }
   ],
   "daily_start_date": "2026-12-11",
