@@ -787,10 +787,6 @@
   "decision_logs": [
     {
       "time_ist": "2026-12-11 22:10 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.5, 15m RSI 43.0)."
-    },
-    {
-      "time_ist": "2026-12-11 22:10 IST",
       "message": "CAPITAL PROTECTED (\u20b997,546.24 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     },
     {
@@ -1104,6 +1100,10 @@
     {
       "time_ist": "2026-12-12 09:25 IST",
       "message": "MISSED_RUN_LOGGED: 569 min gap detected before MCX check."
+    },
+    {
+      "time_ist": "2026-12-12 09:35 IST",
+      "message": "MISSED_RUN_LOGGED: 579 min gap detected before MCX check."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1125,10 +1125,6 @@
   ],
   "last_updated_ts": 1797013557,
   "missed_runs": [
-    {
-      "detected_at_ist": "2026-12-12 00:47 IST",
-      "gap_minutes": 51
-    },
     {
       "detected_at_ist": "2026-12-12 00:57 IST",
       "gap_minutes": 61
@@ -1324,6 +1320,10 @@
     {
       "detected_at_ist": "2026-12-12 09:25 IST",
       "gap_minutes": 569
+    },
+    {
+      "detected_at_ist": "2026-12-12 09:35 IST",
+      "gap_minutes": 579
     }
   ],
   "daily_start_date": "2026-12-11",
