@@ -43,6 +43,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-12 12:46 IST]** MISSED_RUN_LOGGED: 770 min gap detected before MCX check.
 - **[2026-12-12 12:35 IST]** MISSED_RUN_LOGGED: 759 min gap detected before MCX check.
 - **[2026-12-12 12:25 IST]** MISSED_RUN_LOGGED: 749 min gap detected before MCX check.
 - **[2026-12-12 12:14 IST]** MISSED_RUN_LOGGED: 738 min gap detected before MCX check.
@@ -62,4 +63,3 @@
 - **[2026-12-12 09:46 IST]** MISSED_RUN_LOGGED: 590 min gap detected before MCX check.
 - **[2026-12-12 09:35 IST]** MISSED_RUN_LOGGED: 579 min gap detected before MCX check.
 - **[2026-12-12 09:25 IST]** MISSED_RUN_LOGGED: 569 min gap detected before MCX check.
-- **[2026-12-12 09:14 IST]** MISSED_RUN_LOGGED: 558 min gap detected before MCX check.
