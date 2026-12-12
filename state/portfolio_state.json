@@ -786,10 +786,6 @@
   ],
   "decision_logs": [
     {
-      "time_ist": "2026-12-12 00:26 IST",
-      "message": "MISSED_RUN_LOGGED: 30 min gap detected before MCX check."
-    },
-    {
       "time_ist": "2026-12-12 00:36 IST",
       "message": "MISSED_RUN_LOGGED: 40 min gap detected before MCX check."
     },
@@ -1104,6 +1100,10 @@
     {
       "time_ist": "2026-12-12 14:21 IST",
       "message": "MISSED_RUN_LOGGED: 865 min gap detected before MCX check."
+    },
+    {
+      "time_ist": "2026-12-12 14:32 IST",
+      "message": "MISSED_RUN_LOGGED: 876 min gap detected before MCX check."
     }
   ],
   "audit_as_booked_snapshot": {
@@ -1125,10 +1125,6 @@
   ],
   "last_updated_ts": 1797013557,
   "missed_runs": [
-    {
-      "detected_at_ist": "2026-12-12 05:43 IST",
-      "gap_minutes": 347
-    },
     {
       "detected_at_ist": "2026-12-12 05:53 IST",
       "gap_minutes": 357
@@ -1324,6 +1320,10 @@
     {
       "detected_at_ist": "2026-12-12 14:21 IST",
       "gap_minutes": 865
+    },
+    {
+      "detected_at_ist": "2026-12-12 14:32 IST",
+      "gap_minutes": 876
     }
   ],
   "daily_start_date": "2026-12-11",
