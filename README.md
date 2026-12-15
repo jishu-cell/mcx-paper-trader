@@ -8,20 +8,20 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-15 21:19 IST` | **Macro Regime:** `NORMAL | VIX +2.19% | DXY +0.01% | USDINR ₹91.98`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹97,526.24`** (🔴 **Net P&L:** `-₹2,473.76` / `-2.47%` | **Fees Paid:** `₹2,445.00`)
+- **Updated:** `2026-12-15 21:21 IST` | **Macro Regime:** `NORMAL | VIX +2.44% | DXY +0.00% | USDINR ₹91.98`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹97,566.24`** (🔴 **Net P&L:** `-₹2,433.76` / `-2.43%` | **Fees Paid:** `₹2,445.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹97,526.24 | Net P&L: -₹2,473.76 (-2.47%) | Cash: ₹34,541.32 | Margin: ₹63,004.92
-- OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,014.00 -> Live ₹7,015.00 | P&L: -₹20.00
+- EQUITY  | ₹97,566.24 | Net P&L: -₹2,433.76 (-2.43%) | Cash: ₹34,541.32 | Margin: ₹63,004.92
++ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,014.00 -> Live ₹7,013.00 | P&L: +₹20.00
 + OPEN [GOLDPETAL] SHORT x11 | Entry ₹12,661.00 -> Live ₹12,661.00 | P&L: ₹0.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹46,292.40 | ₹7,014.00 | **₹7,015.00** | ₹7,078.32 | ₹6,917.52 / ₹6,833.90 | 🔴 **-₹20.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹46,292.40 | ₹7,014.00 | **₹7,013.00** | ₹7,078.32 | ₹6,917.52 / ₹6,833.90 | 🟢 **+₹20.00** |
 | **GOLDPETAL** (`GOLD`) | SHORT (x11) | ₹16,712.52 | ₹12,661.00 | **₹12,661.00** | ₹12,739.73 | ₹12,542.91 / ₹12,440.56 | 🟢 **₹0.00** |
 
 ## Recent Closed Trades (17)
@@ -46,6 +46,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-15 21:20 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,428 (cap ₹1,121) or margin ₹22,706 exceeds safe budget.
 - **[2026-12-15 21:17 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,440 (cap ₹1,122) or margin ₹22,694 exceeds safe budget.
 - **[2026-12-15 21:17 IST]** OPENED [GOLDPETAL] SHORT x11 @ ₹12,661.00 | Margin ₹16,713 | SL ₹12,739.73 | T1 ₹12,542.91 | T2 ₹12,440.56
 - **[2026-12-15 21:17 IST]** OPENED [CRUDEOILM] SHORT x2 @ ₹7,014.00 | Margin ₹46,292 | SL ₹7,078.32 | T1 ₹6,917.52 | T2 ₹6,833.90
@@ -65,4 +66,3 @@
 - **[2026-12-12 17:37 IST]** MISSED_RUN_LOGGED: 1061 min gap detected before MCX check.
 - **[2026-12-12 17:27 IST]** MISSED_RUN_LOGGED: 1051 min gap detected before MCX check.
 - **[2026-12-12 17:16 IST]** MISSED_RUN_LOGGED: 1040 min gap detected before MCX check.
-- **[2026-12-12 17:05 IST]** MISSED_RUN_LOGGED: 1029 min gap detected before MCX check.
