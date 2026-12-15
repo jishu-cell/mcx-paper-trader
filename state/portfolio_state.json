@@ -3,19 +3,19 @@
   "session_date_ist": "2026-12-15",
   "market_close_ist": "2026-12-15 23:55 IST",
   "auto_squareoff_ist": "2026-12-15 23:40 IST",
-  "last_updated_ist": "2026-12-15 21:36 IST",
+  "last_updated_ist": "2026-12-15 22:46 IST",
   "starting_capital": 100000.0,
-  "equity": 97386.24,
+  "equity": 98306.24,
   "cash_inr": 34541.32,
   "margin_used_inr": 63004.92,
   "realized_pnl_inr": -2453.76,
-  "unrealized_pnl_inr": -160.0,
+  "unrealized_pnl_inr": 760.0,
   "total_fees_inr": 2445.0,
   "peak_equity": 103747.24,
   "max_drawdown_pct": 6.25,
   "wins": 5,
   "losses": 11,
-  "macro_regime": "NORMAL | VIX +1.83% | DXY -0.02% | USDINR \u20b991.98",
+  "macro_regime": "NORMAL | VIX +0.69% | DXY -0.12% | USDINR \u20b991.98",
   "shock_mode": false,
   "open_trades": [
     {
@@ -31,8 +31,8 @@
       "margin_locked_inr": 46292.4,
       "fee_per_lot_inr": 90,
       "entry_inr": 7014.0,
-      "live_inr": 7022.0,
-      "best_inr": 7012.0,
+      "live_inr": 6976.0,
+      "best_inr": 6976.0,
       "initial_sl_inr": 7078.32,
       "sl_inr": 7078.32,
       "t1_inr": 6917.52,
@@ -40,7 +40,7 @@
       "atr_inr": 45.94,
       "t1_done": false,
       "breakeven_armed": false,
-      "unrealized_pnl_inr": -160.0,
+      "unrealized_pnl_inr": 760.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-15 21:17 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 33.2, 15m RSI 32.4 | Risk \u20b91,286"
@@ -358,10 +358,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-11 22:16 IST",
-      "equity": 97546.24
-    },
     {
       "time_ist": "2026-12-11 22:17 IST",
       "equity": 97546.24
@@ -837,13 +833,13 @@
     {
       "time_ist": "2026-12-15 21:36 IST",
       "equity": 97386.24
+    },
+    {
+      "time_ist": "2026-12-15 22:46 IST",
+      "equity": 98306.24
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-12 07:29 IST",
-      "message": "MISSED_RUN_LOGGED: 453 min gap detected before MCX check."
-    },
     {
       "time_ist": "2026-12-12 07:39 IST",
       "message": "MISSED_RUN_LOGGED: 463 min gap detected before MCX check."
@@ -1159,6 +1155,10 @@
     {
       "time_ist": "2026-12-15 21:35 IST",
       "message": "SKIPPED [NATGASMINI] LONG: 1-lot risk \u20b91,425 (cap \u20b91,120) or margin \u20b922,494 exceeds safe budget."
+    },
+    {
+      "time_ist": "2026-12-15 22:46 IST",
+      "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
     }
   ],
   "audit_as_booked_snapshot": {
