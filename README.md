@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-15 22:55 IST` | **Macro Regime:** `NORMAL | VIX +1.22% | DXY -0.14% | USDINR ₹91.98`
+- **Updated:** `2026-12-15 22:57 IST` | **Macro Regime:** `NORMAL | VIX +1.34% | DXY -0.15% | USDINR ₹91.98`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹98,106.24`** (🔴 **Net P&L:** `-₹1,893.76` / `-1.89%` | **Fees Paid:** `₹2,445.00`)
 
 ## Live Green/Red P&L Ticker
@@ -46,7 +46,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-15 22:52 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
+- **[2026-12-15 22:55 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-15 21:35 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,425 (cap ₹1,120) or margin ₹22,494 exceeds safe budget.
 - **[2026-12-15 21:32 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,418 (cap ₹1,119) or margin ₹22,525 exceeds safe budget.
 - **[2026-12-15 21:29 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,415 (cap ₹1,121) or margin ₹22,544 exceeds safe budget.
