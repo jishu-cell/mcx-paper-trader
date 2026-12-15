@@ -8,18 +8,21 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-11 23:55 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -11.36% | DXY -0.02% | USDINR ₹92.42`
+- **Updated:** `2026-12-15 21:17 IST` | **Macro Regime:** `NORMAL | VIX +2.19% | DXY +0.01% | USDINR ₹91.98`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹97,546.24`** (🔴 **Net P&L:** `-₹2,453.76` / `-2.45%` | **Fees Paid:** `₹2,445.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹97,546.24 | Net P&L: -₹2,453.76 (-2.45%) | Cash: ₹97,546.24 | Margin: ₹0.00
+- EQUITY  | ₹97,546.24 | Net P&L: -₹2,453.76 (-2.45%) | Cash: ₹34,541.32 | Margin: ₹63,004.92
++ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,014.00 -> Live ₹7,014.00 | P&L: ₹0.00
++ OPEN [GOLDPETAL] SHORT x11 | Entry ₹12,661.00 -> Live ₹12,661.00 | P&L: ₹0.00
 ```
 
-## Active Open Positions (0)
+## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| *None* | - | - | - | - | - | - | Capital protected in cash |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹46,292.40 | ₹7,014.00 | **₹7,014.00** | ₹7,078.32 | ₹6,917.52 / ₹6,833.90 | 🟢 **₹0.00** |
+| **GOLDPETAL** (`GOLD`) | SHORT (x11) | ₹16,712.52 | ₹12,661.00 | **₹12,661.00** | ₹12,739.73 | ₹12,542.91 / ₹12,440.56 | 🟢 **₹0.00** |
 
 ## Recent Closed Trades (17)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -43,6 +46,10 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-15 21:17 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,440 (cap ₹1,122) or margin ₹22,694 exceeds safe budget.
+- **[2026-12-15 21:17 IST]** OPENED [GOLDPETAL] SHORT x11 @ ₹12,661.00 | Margin ₹16,713 | SL ₹12,739.73 | T1 ₹12,542.91 | T2 ₹12,440.56
+- **[2026-12-15 21:17 IST]** OPENED [CRUDEOILM] SHORT x2 @ ₹7,014.00 | Margin ₹46,292 | SL ₹7,078.32 | T1 ₹6,917.52 | T2 ₹6,833.90
+- **[2026-12-15 21:17 IST]** NEW MCX SESSION STARTED (2026-12-15 09:00 IST) — tracking 09:00-09:45 IST Opening Range.
 - **[2026-12-12 19:44 IST]** MISSED_RUN_LOGGED: 1188 min gap detected before MCX check.
 - **[2026-12-12 19:34 IST]** MISSED_RUN_LOGGED: 1178 min gap detected before MCX check.
 - **[2026-12-12 19:23 IST]** MISSED_RUN_LOGGED: 1167 min gap detected before MCX check.
@@ -59,7 +66,3 @@
 - **[2026-12-12 17:27 IST]** MISSED_RUN_LOGGED: 1051 min gap detected before MCX check.
 - **[2026-12-12 17:16 IST]** MISSED_RUN_LOGGED: 1040 min gap detected before MCX check.
 - **[2026-12-12 17:05 IST]** MISSED_RUN_LOGGED: 1029 min gap detected before MCX check.
-- **[2026-12-12 16:55 IST]** MISSED_RUN_LOGGED: 1019 min gap detected before MCX check.
-- **[2026-12-12 16:44 IST]** MISSED_RUN_LOGGED: 1008 min gap detected before MCX check.
-- **[2026-12-12 16:34 IST]** MISSED_RUN_LOGGED: 998 min gap detected before MCX check.
-- **[2026-12-12 16:23 IST]** MISSED_RUN_LOGGED: 987 min gap detected before MCX check.

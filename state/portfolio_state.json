@@ -1,23 +1,78 @@
 {
   "started_at_ist": "2026-12-04 15:53 IST",
-  "session_date_ist": "2026-12-11",
-  "market_close_ist": "2026-12-11 23:55 IST",
-  "auto_squareoff_ist": "2026-12-11 23:40 IST",
-  "last_updated_ist": "2026-12-11 23:55 IST",
+  "session_date_ist": "2026-12-15",
+  "market_close_ist": "2026-12-15 23:55 IST",
+  "auto_squareoff_ist": "2026-12-15 23:40 IST",
+  "last_updated_ist": "2026-12-15 21:17 IST",
   "starting_capital": 100000.0,
   "equity": 97546.24,
-  "cash_inr": 97546.24,
-  "margin_used_inr": 0,
+  "cash_inr": 34541.32,
+  "margin_used_inr": 63004.92,
   "realized_pnl_inr": -2453.76,
-  "unrealized_pnl_inr": 0,
+  "unrealized_pnl_inr": 0.0,
   "total_fees_inr": 2445.0,
   "peak_equity": 103747.24,
   "max_drawdown_pct": 5.98,
   "wins": 5,
   "losses": 11,
-  "macro_regime": "SHOCK_VOLATILITY | VIX -11.36% | DXY -0.02% | USDINR \u20b992.42",
-  "shock_mode": true,
-  "open_trades": [],
+  "macro_regime": "NORMAL | VIX +2.19% | DXY +0.01% | USDINR \u20b991.98",
+  "shock_mode": false,
+  "open_trades": [
+    {
+      "id": "CRUDEOILM-211704",
+      "commodity": "CRUDEOIL",
+      "contract": "CRUDEOILM",
+      "tv_symbol": "MCX:CRUDEOILM1!",
+      "side": "SHORT",
+      "lots_initial": 2,
+      "lots_open": 2,
+      "lot_multiplier": 10,
+      "margin_per_lot_inr": 23146.2,
+      "margin_locked_inr": 46292.4,
+      "fee_per_lot_inr": 90,
+      "entry_inr": 7014.0,
+      "live_inr": 7014.0,
+      "best_inr": 7014.0,
+      "initial_sl_inr": 7078.32,
+      "sl_inr": 7078.32,
+      "t1_inr": 6917.52,
+      "t2_inr": 6833.9,
+      "atr_inr": 45.94,
+      "t1_done": false,
+      "breakeven_armed": false,
+      "unrealized_pnl_inr": 0.0,
+      "partial_realized_inr": 0.0,
+      "opened_at_ist": "2026-12-15 21:17 IST",
+      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 33.2, 15m RSI 32.4 | Risk \u20b91,286"
+    },
+    {
+      "id": "GOLDPETAL-211704",
+      "commodity": "GOLD",
+      "contract": "GOLDPETAL",
+      "tv_symbol": "MCX:GOLDPETAL1!",
+      "side": "SHORT",
+      "lots_initial": 11,
+      "lots_open": 11,
+      "lot_multiplier": 1,
+      "margin_per_lot_inr": 1519.32,
+      "margin_locked_inr": 16712.52,
+      "fee_per_lot_inr": 25,
+      "entry_inr": 12661.0,
+      "live_inr": 12661.0,
+      "best_inr": 12661.0,
+      "initial_sl_inr": 12739.73,
+      "sl_inr": 12739.73,
+      "t1_inr": 12542.91,
+      "t2_inr": 12440.56,
+      "atr_inr": 56.23,
+      "t1_done": false,
+      "breakeven_armed": false,
+      "unrealized_pnl_inr": 0.0,
+      "partial_realized_inr": 0.0,
+      "opened_at_ist": "2026-12-15 21:17 IST",
+      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 47.8, 15m RSI 43.4 | Risk \u20b9866"
+    }
+  ],
   "closed_trades": [
     {
       "id": "GOLDPETAL-155342",
@@ -303,10 +358,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-11 21:56 IST",
-      "equity": 97546.24
-    },
     {
       "time_ist": "2026-12-11 21:57 IST",
       "equity": 97546.24
@@ -782,25 +833,13 @@
     {
       "time_ist": "2026-12-11 23:55 IST",
       "equity": 97546.24
+    },
+    {
+      "time_ist": "2026-12-15 21:17 IST",
+      "equity": 97546.24
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-12 05:43 IST",
-      "message": "MISSED_RUN_LOGGED: 347 min gap detected before MCX check."
-    },
-    {
-      "time_ist": "2026-12-12 05:53 IST",
-      "message": "MISSED_RUN_LOGGED: 357 min gap detected before MCX check."
-    },
-    {
-      "time_ist": "2026-12-12 06:04 IST",
-      "message": "MISSED_RUN_LOGGED: 368 min gap detected before MCX check."
-    },
-    {
-      "time_ist": "2026-12-12 06:15 IST",
-      "message": "MISSED_RUN_LOGGED: 379 min gap detected before MCX check."
-    },
     {
       "time_ist": "2026-12-12 06:25 IST",
       "message": "MISSED_RUN_LOGGED: 389 min gap detected before MCX check."
@@ -1104,6 +1143,22 @@
     {
       "time_ist": "2026-12-12 19:44 IST",
       "message": "MISSED_RUN_LOGGED: 1188 min gap detected before MCX check."
+    },
+    {
+      "time_ist": "2026-12-15 21:17 IST",
+      "message": "NEW MCX SESSION STARTED (2026-12-15 09:00 IST) \u2014 tracking 09:00-09:45 IST Opening Range."
+    },
+    {
+      "time_ist": "2026-12-15 21:17 IST",
+      "message": "OPENED [CRUDEOILM] SHORT x2 @ \u20b97,014.00 | Margin \u20b946,292 | SL \u20b97,078.32 | T1 \u20b96,917.52 | T2 \u20b96,833.90"
+    },
+    {
+      "time_ist": "2026-12-15 21:17 IST",
+      "message": "OPENED [GOLDPETAL] SHORT x11 @ \u20b912,661.00 | Margin \u20b916,713 | SL \u20b912,739.73 | T1 \u20b912,542.91 | T2 \u20b912,440.56"
+    },
+    {
+      "time_ist": "2026-12-15 21:17 IST",
+      "message": "SKIPPED [NATGASMINI] LONG: 1-lot risk \u20b91,440 (cap \u20b91,122) or margin \u20b922,694 exceeds safe budget."
     }
   ],
   "audit_as_booked_snapshot": {
