@@ -8,20 +8,20 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-18 23:29 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -10.75% | DXY +0.23% | USDINR ₹92.30`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹96,550.29`** (🔴 **Net P&L:** `-₹3,449.71` / `-3.45%` | **Fees Paid:** `₹2,840.00`)
+- **Updated:** `2026-12-18 23:31 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -10.50% | DXY +0.24% | USDINR ₹92.30`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹96,496.29`** (🔴 **Net P&L:** `-₹3,503.71` / `-3.50%` | **Fees Paid:** `₹2,840.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹96,550.29 | Net P&L: -₹3,449.71 (-3.45%) | Cash: ₹65,980.87 | Margin: ₹29,878.42
-+ OPEN [GOLDPETAL] SHORT x6 | Entry ₹12,661.00 -> Live ₹12,575.00 | P&L: +₹516.00
+- EQUITY  | ₹96,496.29 | Net P&L: -₹3,503.71 (-3.50%) | Cash: ₹65,980.87 | Margin: ₹29,878.42
++ OPEN [GOLDPETAL] SHORT x6 | Entry ₹12,661.00 -> Live ₹12,584.00 | P&L: +₹462.00
 + OPEN [NATGASMINI] SHORT x1 | Entry ₹332.20 -> Live ₹331.50 | P&L: +₹175.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **GOLDPETAL** (`GOLD`) | SHORT (x6) | ₹9,115.92 | ₹12,661.00 | **₹12,575.00** | ₹12,595.10 | ₹12,542.91 / ₹12,440.56 | 🟢 **+₹516.00** |
+| **GOLDPETAL** (`GOLD`) | SHORT (x6) | ₹9,115.92 | ₹12,661.00 | **₹12,584.00** | ₹12,595.10 | ₹12,542.91 / ₹12,440.56 | 🟢 **+₹462.00** |
 | **NATGASMINI** (`NATURALGAS`) | SHORT (x1) | ₹20,762.50 | ₹332.20 | **₹331.50** | ₹336.72 | ₹325.42 / ₹319.54 | 🟢 **+₹175.00** |
 
 ## Recent Closed Trades (20)
@@ -49,7 +49,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-18 23:26 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
+- **[2026-12-18 23:29 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-18 21:12 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 69.8, 15m RSI 73.9).
 - **[2026-12-18 21:09 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 68.6, 15m RSI 72.2).
 - **[2026-12-18 21:06 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 69.2, 15m RSI 73.1).
