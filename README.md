@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-18 09:55 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -14.26% | DXY -0.08% | USDINR ₹92.28`
+- **Updated:** `2026-12-18 09:58 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -14.26% | DXY -0.08% | USDINR ₹92.29`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹96,838.84`** (🔴 **Net P&L:** `-₹3,161.16` / `-3.16%` | **Fees Paid:** `₹2,625.00`)
 
 ## Live Green/Red P&L Ticker
@@ -45,6 +45,8 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-18 09:56 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 25.2, 15m RSI 35.2).
+- **[2026-12-18 09:56 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 65.5, 15m RSI 52.5).
 - **[2026-12-18 09:52 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 24.4, 15m RSI 33.2).
 - **[2026-12-18 09:52 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 66.2, 15m RSI 53.6).
 - **[2026-12-18 09:49 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 24.5, 15m RSI 33.6).
@@ -63,5 +65,3 @@
 - **[2026-12-15 21:32 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,418 (cap ₹1,119) or margin ₹22,525 exceeds safe budget.
 - **[2026-12-15 21:29 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,415 (cap ₹1,121) or margin ₹22,544 exceeds safe budget.
 - **[2026-12-15 21:26 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,422 (cap ₹1,121) or margin ₹22,606 exceeds safe budget.
-- **[2026-12-15 21:23 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,425 (cap ₹1,120) or margin ₹22,669 exceeds safe budget.
-- **[2026-12-15 21:20 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,428 (cap ₹1,121) or margin ₹22,706 exceeds safe budget.
