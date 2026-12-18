@@ -3,19 +3,19 @@
   "session_date_ist": "2026-12-18",
   "market_close_ist": "2026-12-18 23:55 IST",
   "auto_squareoff_ist": "2026-12-18 23:40 IST",
-  "last_updated_ist": "2026-12-18 17:13 IST",
+  "last_updated_ist": "2026-12-18 17:15 IST",
   "starting_capital": 100000.0,
-  "equity": 97285.29,
+  "equity": 97327.29,
   "cash_inr": 62844.37,
   "margin_used_inr": 33700.92,
   "realized_pnl_inr": -3454.71,
-  "unrealized_pnl_inr": 740.0,
+  "unrealized_pnl_inr": 782.0,
   "total_fees_inr": 2750.0,
   "peak_equity": 103747.24,
   "max_drawdown_pct": 7.8,
   "wins": 5,
   "losses": 12,
-  "macro_regime": "NORMAL | VIX +2.36% | DXY +0.06% | USDINR \u20b992.31",
+  "macro_regime": "NORMAL | VIX +2.31% | DXY +0.05% | USDINR \u20b992.31",
   "shock_mode": false,
   "open_trades": [
     {
@@ -31,7 +31,7 @@
       "margin_locked_inr": 9115.92,
       "fee_per_lot_inr": 25,
       "entry_inr": 12661.0,
-      "live_inr": 12551.0,
+      "live_inr": 12544.0,
       "best_inr": 12536.0,
       "initial_sl_inr": 12739.73,
       "sl_inr": 12609.1,
@@ -40,7 +40,7 @@
       "atr_inr": 56.23,
       "t1_done": true,
       "breakeven_armed": true,
-      "unrealized_pnl_inr": 660.0,
+      "unrealized_pnl_inr": 702.0,
       "partial_realized_inr": 465.45,
       "opened_at_ist": "2026-12-15 21:17 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 47.8, 15m RSI 43.4 | Risk \u20b9866"
@@ -390,14 +390,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-18 14:03 IST",
-      "equity": 96628.84
-    },
-    {
-      "time_ist": "2026-12-18 14:04 IST",
-      "equity": 96671.84
-    },
     {
       "time_ist": "2026-12-18 14:05 IST",
       "equity": 96602.84
@@ -869,13 +861,17 @@
     {
       "time_ist": "2026-12-18 17:13 IST",
       "equity": 97285.29
+    },
+    {
+      "time_ist": "2026-12-18 17:14 IST",
+      "equity": 97323.29
+    },
+    {
+      "time_ist": "2026-12-18 17:15 IST",
+      "equity": 97327.29
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-18 12:52 IST",
-      "message": "SKIPPED [NATGASMINI]: Oversold (1H RSI 20.4, 15m RSI 22.1) \u2014 avoiding short-into-bounce trap."
-    },
     {
       "time_ist": "2026-12-18 12:55 IST",
       "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 66.0, 15m RSI 53.8)."
@@ -1191,6 +1187,10 @@
     {
       "time_ist": "2026-12-18 17:11 IST",
       "message": "SKIPPED [NATGASMINI]: Oversold (1H RSI 27.1, 15m RSI 45.8) \u2014 avoiding short-into-bounce trap."
+    },
+    {
+      "time_ist": "2026-12-18 17:14 IST",
+      "message": "SKIPPED [NATGASMINI]: Oversold (1H RSI 26.8, 15m RSI 45.9) \u2014 avoiding short-into-bounce trap."
     }
   ],
   "audit_as_booked_snapshot": {
