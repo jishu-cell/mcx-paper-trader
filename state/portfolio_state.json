@@ -3,13 +3,13 @@
   "session_date_ist": "2026-12-18",
   "market_close_ist": "2026-12-18 23:55 IST",
   "auto_squareoff_ist": "2026-12-18 23:40 IST",
-  "last_updated_ist": "2026-12-18 16:54 IST",
+  "last_updated_ist": "2026-12-18 16:56 IST",
   "starting_capital": 100000.0,
-  "equity": 97241.29,
+  "equity": 97221.29,
   "cash_inr": 62844.37,
   "margin_used_inr": 33700.92,
   "realized_pnl_inr": -3454.71,
-  "unrealized_pnl_inr": 696.0,
+  "unrealized_pnl_inr": 676.0,
   "total_fees_inr": 2750.0,
   "peak_equity": 103747.24,
   "max_drawdown_pct": 7.8,
@@ -58,7 +58,7 @@
       "margin_locked_inr": 24585.0,
       "fee_per_lot_inr": 90,
       "entry_inr": 7450.0,
-      "live_inr": 7441.0,
+      "live_inr": 7443.0,
       "best_inr": 7419.0,
       "initial_sl_inr": 7509.6,
       "sl_inr": 7509.6,
@@ -67,7 +67,7 @@
       "atr_inr": 33.11,
       "t1_done": false,
       "breakeven_armed": false,
-      "unrealized_pnl_inr": 90.0,
+      "unrealized_pnl_inr": 70.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-18 13:59 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 55.2, 15m RSI 39.7 | Risk \u20b9596"
@@ -390,14 +390,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-18 13:44 IST",
-      "equity": 96750.84
-    },
-    {
-      "time_ist": "2026-12-18 13:45 IST",
-      "equity": 96761.84
-    },
     {
       "time_ist": "2026-12-18 13:46 IST",
       "equity": 96739.84
@@ -869,13 +861,17 @@
     {
       "time_ist": "2026-12-18 16:54 IST",
       "equity": 97241.29
+    },
+    {
+      "time_ist": "2026-12-18 16:55 IST",
+      "equity": 97295.29
+    },
+    {
+      "time_ist": "2026-12-18 16:56 IST",
+      "equity": 97253.29
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-18 12:42 IST",
-      "message": "SKIPPED [NATGASMINI]: Oversold (1H RSI 21.0, 15m RSI 23.8) \u2014 avoiding short-into-bounce trap."
-    },
     {
       "time_ist": "2026-12-18 12:45 IST",
       "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 66.5, 15m RSI 54.1)."
@@ -1191,6 +1187,10 @@
     {
       "time_ist": "2026-12-18 16:52 IST",
       "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 34.6, 15m RSI 56.6)."
+    },
+    {
+      "time_ist": "2026-12-18 16:55 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 34.1, 15m RSI 56.4)."
     }
   ],
   "audit_as_booked_snapshot": {
