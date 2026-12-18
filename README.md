@@ -8,21 +8,21 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-18 17:06 IST` | **Macro Regime:** `NORMAL | VIX +2.21% | DXY +0.08% | USDINR ₹92.31`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹97,211.29`** (🔴 **Net P&L:** `-₹2,788.71` / `-2.79%` | **Fees Paid:** `₹2,750.00`)
+- **Updated:** `2026-12-18 17:08 IST` | **Macro Regime:** `NORMAL | VIX +2.31% | DXY +0.05% | USDINR ₹92.31`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹97,329.29`** (🔴 **Net P&L:** `-₹2,670.71` / `-2.67%` | **Fees Paid:** `₹2,750.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹97,211.29 | Net P&L: -₹2,788.71 (-2.79%) | Cash: ₹62,844.37 | Margin: ₹33,700.92
-+ OPEN [GOLDPETAL] SHORT x6 | Entry ₹12,661.00 -> Live ₹12,555.00 | P&L: +₹636.00
-+ OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,450.00 -> Live ₹7,447.00 | P&L: +₹30.00
+- EQUITY  | ₹97,329.29 | Net P&L: -₹2,670.71 (-2.67%) | Cash: ₹62,844.37 | Margin: ₹33,700.92
++ OPEN [GOLDPETAL] SHORT x6 | Entry ₹12,661.00 -> Live ₹12,547.00 | P&L: +₹684.00
++ OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,450.00 -> Live ₹7,440.00 | P&L: +₹100.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **GOLDPETAL** (`GOLD`) | SHORT (x6) | ₹9,115.92 | ₹12,661.00 | **₹12,555.00** | ₹12,609.10 | ₹12,542.91 / ₹12,440.56 | 🟢 **+₹636.00** |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹24,585.00 | ₹7,450.00 | **₹7,447.00** | ₹7,509.60 | ₹7,360.60 / ₹7,283.12 | 🟢 **+₹30.00** |
+| **GOLDPETAL** (`GOLD`) | SHORT (x6) | ₹9,115.92 | ₹12,661.00 | **₹12,547.00** | ₹12,609.10 | ₹12,542.91 / ₹12,440.56 | 🟢 **+₹684.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹24,585.00 | ₹7,450.00 | **₹7,440.00** | ₹7,509.60 | ₹7,360.60 / ₹7,283.12 | 🟢 **+₹100.00** |
 
 ## Recent Closed Trades (19)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -48,6 +48,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-18 17:08 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 25.9, 15m RSI 44.1) — avoiding short-into-bounce trap.
 - **[2026-12-18 17:05 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 25.3, 15m RSI 43.7) — avoiding short-into-bounce trap.
 - **[2026-12-18 17:02 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 27.2, 15m RSI 46.3) — avoiding short-into-bounce trap.
 - **[2026-12-18 16:59 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 32.5, 15m RSI 53.5).
@@ -67,4 +68,3 @@
 - **[2026-12-18 15:53 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 24.5, 15m RSI 38.5) — avoiding short-into-bounce trap.
 - **[2026-12-18 15:50 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 24.4, 15m RSI 37.2) — avoiding short-into-bounce trap.
 - **[2026-12-18 15:47 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 24.9, 15m RSI 38.9) — avoiding short-into-bounce trap.
-- **[2026-12-18 15:47 IST]** TRAIL ARMED [GOLDPETAL] reached T1 ₹12,542.91 -> SL moved to Breakeven ₹12,661.00
