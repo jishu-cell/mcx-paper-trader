@@ -8,19 +8,19 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-18 09:30 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -14.26% | DXY -0.08% | USDINR ₹92.27`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹96,695.84`** (🔴 **Net P&L:** `-₹3,304.16` / `-3.30%` | **Fees Paid:** `₹2,625.00`)
+- **Updated:** `2026-12-18 09:32 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -14.26% | DXY -0.08% | USDINR ₹92.28`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹96,915.84`** (🔴 **Net P&L:** `-₹3,084.16` / `-3.08%` | **Fees Paid:** `₹2,625.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹96,695.84 | Net P&L: -₹3,304.16 (-3.30%) | Cash: ₹79,367.32 | Margin: ₹16,712.52
-+ OPEN [GOLDPETAL] SHORT x11 | Entry ₹12,661.00 -> Live ₹12,605.00 | P&L: +₹616.00
+- EQUITY  | ₹96,915.84 | Net P&L: -₹3,084.16 (-3.08%) | Cash: ₹79,367.32 | Margin: ₹16,712.52
++ OPEN [GOLDPETAL] SHORT x11 | Entry ₹12,661.00 -> Live ₹12,585.00 | P&L: +₹836.00
 ```
 
 ## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **GOLDPETAL** (`GOLD`) | SHORT (x11) | ₹16,712.52 | ₹12,661.00 | **₹12,605.00** | ₹12,739.73 | ₹12,542.91 / ₹12,440.56 | 🟢 **+₹616.00** |
+| **GOLDPETAL** (`GOLD`) | SHORT (x11) | ₹16,712.52 | ₹12,661.00 | **₹12,585.00** | ₹12,658.10 | ₹12,542.91 / ₹12,440.56 | 🟢 **+₹836.00** |
 
 ## Recent Closed Trades (18)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -45,6 +45,7 @@
 | **GOLDPETAL** | SHORT x7 | ₹12,638.00 → ₹12,752.98 | STOP_LOSS | ₹175.00 | 🔴 **-₹986.86** | 2026-12-04 19:01 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-18 09:31 IST]** RISK-FREE [GOLDPETAL] +0.85R reached -> SL shifted to Breakeven ₹12,661.00
 - **[2026-12-18 09:00 IST]** NEW MCX SESSION STARTED (2026-12-18 09:00 IST) — tracking 09:00-09:45 IST Opening Range.
 - **[2026-12-18 08:12 IST]** CLOSED [CRUDEOILM] SHORT x2 (STOP_LOSS) | Entry ₹7,014.00 -> Exit ₹7,078.32 | Net P&L: -₹1,466.40
 - **[2026-12-15 23:08 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
@@ -64,4 +65,3 @@
 - **[2026-12-12 19:12 IST]** MISSED_RUN_LOGGED: 1157 min gap detected before MCX check.
 - **[2026-12-12 19:02 IST]** MISSED_RUN_LOGGED: 1146 min gap detected before MCX check.
 - **[2026-12-12 18:51 IST]** MISSED_RUN_LOGGED: 1135 min gap detected before MCX check.
-- **[2026-12-12 18:41 IST]** MISSED_RUN_LOGGED: 1125 min gap detected before MCX check.
