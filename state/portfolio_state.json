@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-18",
   "market_close_ist": "2026-12-18 23:55 IST",
   "auto_squareoff_ist": "2026-12-18 23:40 IST",
-  "last_updated_ist": "2026-12-18 23:52 IST",
+  "last_updated_ist": "2026-12-18 23:54 IST",
   "starting_capital": 100000.0,
   "equity": 96448.29,
   "cash_inr": 96448.29,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 7.8,
   "wins": 7,
   "losses": 13,
-  "macro_regime": "SHOCK_VOLATILITY | VIX -10.84% | DXY +0.21% | USDINR \u20b992.30",
+  "macro_regime": "SHOCK_VOLATILITY | VIX -10.94% | DXY +0.21% | USDINR \u20b992.30",
   "shock_mode": true,
   "open_trades": [],
   "closed_trades": [
@@ -383,14 +383,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-18 15:17 IST",
-      "equity": 97535.84
-    },
-    {
-      "time_ist": "2026-12-18 15:18 IST",
-      "equity": 97491.84
-    },
     {
       "time_ist": "2026-12-18 15:19 IST",
       "equity": 97553.84
@@ -862,6 +854,14 @@
     {
       "time_ist": "2026-12-18 23:52 IST",
       "equity": 96448.29
+    },
+    {
+      "time_ist": "2026-12-18 23:53 IST",
+      "equity": 96448.29
+    },
+    {
+      "time_ist": "2026-12-18 23:54 IST",
+      "equity": 96448.29
     }
   ],
   "decision_logs": [
@@ -1182,7 +1182,7 @@
       "message": "CLOSED [NATGASMINI] SHORT x1 (EOD_2340_SQUARE_OFF) | Entry \u20b9332.20 -> Exit \u20b9330.70 | Net P&L: +\u20b9295.00"
     },
     {
-      "time_ist": "2026-12-18 23:51 IST",
+      "time_ist": "2026-12-18 23:54 IST",
       "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
     }
   ],
