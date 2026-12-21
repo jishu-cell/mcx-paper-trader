@@ -8,22 +8,22 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-21 16:03 IST` | **Macro Regime:** `NORMAL | VIX +2.07% | DXY -0.11% | USDINR ₹92.36`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹96,518.29`** (🔴 **Net P&L:** `-₹3,481.71` / `-3.48%` | **Fees Paid:** `₹3,070.00`)
+- **Updated:** `2026-12-21 16:05 IST` | **Macro Regime:** `NORMAL | VIX +2.07% | DXY -0.11% | USDINR ₹92.36`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹96,508.29`** (🔴 **Net P&L:** `-₹3,491.71` / `-3.49%` | **Fees Paid:** `₹3,070.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹96,518.29 | Net P&L: -₹3,481.71 (-3.48%) | Cash: ₹36,289.44 | Margin: ₹60,158.85
-+ OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,510.00 -> Live ₹7,494.00 | P&L: +₹160.00
-+ OPEN [GOLDPETAL] SHORT x10 | Entry ₹12,558.00 -> Live ₹12,542.00 | P&L: +₹160.00
+- EQUITY  | ₹96,508.29 | Net P&L: -₹3,491.71 (-3.49%) | Cash: ₹36,289.44 | Margin: ₹60,158.85
++ OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,510.00 -> Live ₹7,491.00 | P&L: +₹190.00
++ OPEN [GOLDPETAL] SHORT x10 | Entry ₹12,558.00 -> Live ₹12,546.00 | P&L: +₹120.00
 - OPEN [NATGASMINI] SHORT x1 | Entry ₹324.90 -> Live ₹325.90 | P&L: -₹250.00
 ```
 
 ## Active Open Positions (3)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹24,783.00 | ₹7,510.00 | **₹7,494.00** | ₹7,579.65 | ₹7,405.52 / ₹7,314.98 | 🟢 **+₹160.00** |
-| **GOLDPETAL** (`GOLD`) | SHORT (x10) | ₹15,069.60 | ₹12,558.00 | **₹12,542.00** | ₹12,640.48 | ₹12,434.28 / ₹12,327.06 | 🟢 **+₹160.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹24,783.00 | ₹7,510.00 | **₹7,491.00** | ₹7,579.65 | ₹7,405.52 / ₹7,314.98 | 🟢 **+₹190.00** |
+| **GOLDPETAL** (`GOLD`) | SHORT (x10) | ₹15,069.60 | ₹12,558.00 | **₹12,546.00** | ₹12,640.48 | ₹12,434.28 / ₹12,327.06 | 🟢 **+₹120.00** |
 | **NATGASMINI** (`NATURALGAS`) | SHORT (x1) | ₹20,306.25 | ₹324.90 | **₹325.90** | ₹328.96 | ₹318.81 / ₹313.53 | 🔴 **-₹250.00** |
 
 ## Recent Closed Trades (22)
