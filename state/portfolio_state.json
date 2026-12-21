@@ -3,76 +3,21 @@
   "session_date_ist": "2026-12-21",
   "market_close_ist": "2026-12-21 23:55 IST",
   "auto_squareoff_ist": "2026-12-21 23:40 IST",
-  "last_updated_ist": "2026-12-21 23:39 IST",
+  "last_updated_ist": "2026-12-21 23:42 IST",
   "starting_capital": 100000.0,
-  "equity": 96731.79,
-  "cash_inr": 61070.94,
-  "margin_used_inr": 35275.85,
-  "realized_pnl_inr": -3653.21,
-  "unrealized_pnl_inr": 385.0,
-  "total_fees_inr": 3320.0,
+  "equity": 96401.79,
+  "cash_inr": 96401.79,
+  "margin_used_inr": 0,
+  "realized_pnl_inr": -3598.21,
+  "unrealized_pnl_inr": 0,
+  "total_fees_inr": 3650.0,
   "peak_equity": 103747.24,
   "max_drawdown_pct": 7.98,
-  "wins": 8,
-  "losses": 15,
-  "macro_regime": "NORMAL | VIX -0.12% | DXY -0.10% | USDINR \u20b992.36",
+  "wins": 9,
+  "losses": 16,
+  "macro_regime": "NORMAL | VIX -0.23% | DXY -0.12% | USDINR \u20b992.36",
   "shock_mode": false,
-  "open_trades": [
-    {
-      "id": "GOLDPETAL-122948",
-      "commodity": "GOLD",
-      "contract": "GOLDPETAL",
-      "tv_symbol": "MCX:GOLDPETAL1!",
-      "side": "SHORT",
-      "lots_initial": 10,
-      "lots_open": 10,
-      "lot_multiplier": 1,
-      "margin_per_lot_inr": 1506.96,
-      "margin_locked_inr": 15069.6,
-      "fee_per_lot_inr": 25,
-      "entry_inr": 12558.0,
-      "live_inr": 12492.0,
-      "best_inr": 12490.0,
-      "initial_sl_inr": 12640.48,
-      "sl_inr": 12549.57,
-      "t1_inr": 12434.28,
-      "t2_inr": 12327.06,
-      "atr_inr": 45.82,
-      "t1_done": false,
-      "breakeven_armed": true,
-      "unrealized_pnl_inr": 660.0,
-      "partial_realized_inr": 0.0,
-      "opened_at_ist": "2026-12-21 12:29 IST",
-      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 45.2, 15m RSI 39.4 | Risk \u20b9825"
-    },
-    {
-      "id": "NATGASMINI-221529",
-      "commodity": "NATURALGAS",
-      "contract": "NATGASMINI",
-      "tv_symbol": "MCX:NATGASMINI1!",
-      "side": "SHORT",
-      "lots_initial": 1,
-      "lots_open": 1,
-      "lot_multiplier": 250,
-      "margin_per_lot_inr": 20206.25,
-      "margin_locked_inr": 20206.25,
-      "fee_per_lot_inr": 80,
-      "entry_inr": 323.3,
-      "live_inr": 324.4,
-      "best_inr": 323.3,
-      "initial_sl_inr": 328.24,
-      "sl_inr": 328.24,
-      "t1_inr": 315.89,
-      "t2_inr": 309.47,
-      "atr_inr": 3.53,
-      "t1_done": false,
-      "breakeven_armed": false,
-      "unrealized_pnl_inr": -275.0,
-      "partial_realized_inr": 0.0,
-      "opened_at_ist": "2026-12-21 22:15 IST",
-      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 34.8, 15m RSI 36.8 | Risk \u20b91,235"
-    }
-  ],
+  "open_trades": [],
   "closed_trades": [
     {
       "id": "GOLDPETAL-155342",
@@ -483,21 +428,41 @@
       "net_pnl_inr": 765.0,
       "opened_at_ist": "2026-12-21 19:17 IST",
       "closed_at_ist": "2026-12-21 22:15 IST"
+    },
+    {
+      "id": "GOLDPETAL-122948",
+      "commodity": "GOLD",
+      "contract": "GOLDPETAL",
+      "side": "SHORT",
+      "lots": 10,
+      "margin_inr": 15069.6,
+      "entry_inr": 12558.0,
+      "exit_inr": 12492.0,
+      "exit_reason": "EOD_2340_SQUARE_OFF",
+      "gross_pnl_inr": 660.0,
+      "fees_inr": 250,
+      "net_pnl_inr": 410.0,
+      "opened_at_ist": "2026-12-21 12:29 IST",
+      "closed_at_ist": "2026-12-21 23:40 IST"
+    },
+    {
+      "id": "NATGASMINI-221529",
+      "commodity": "NATURALGAS",
+      "contract": "NATGASMINI",
+      "side": "SHORT",
+      "lots": 1,
+      "margin_inr": 20206.25,
+      "entry_inr": 323.3,
+      "exit_inr": 324.4,
+      "exit_reason": "EOD_2340_SQUARE_OFF",
+      "gross_pnl_inr": -275.0,
+      "fees_inr": 80,
+      "net_pnl_inr": -355.0,
+      "opened_at_ist": "2026-12-21 22:15 IST",
+      "closed_at_ist": "2026-12-21 23:40 IST"
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-21 19:28 IST",
-      "equity": 95496.79
-    },
-    {
-      "time_ist": "2026-12-21 19:29 IST",
-      "equity": 95631.79
-    },
-    {
-      "time_ist": "2026-12-21 19:30 IST",
-      "equity": 95981.79
-    },
     {
       "time_ist": "2026-12-21 19:31 IST",
       "equity": 95741.79
@@ -965,21 +930,21 @@
     {
       "time_ist": "2026-12-21 23:39 IST",
       "equity": 96716.79
+    },
+    {
+      "time_ist": "2026-12-21 23:40 IST",
+      "equity": 96401.79
+    },
+    {
+      "time_ist": "2026-12-21 23:41 IST",
+      "equity": 96401.79
+    },
+    {
+      "time_ist": "2026-12-21 23:42 IST",
+      "equity": 96401.79
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-21 12:21 IST",
-      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.5, 15m RSI 42.7)."
-    },
-    {
-      "time_ist": "2026-12-21 12:21 IST",
-      "message": "SKIPPED [NATGASMINI]: Oversold (1H RSI 24.9, 15m RSI 23.4) \u2014 avoiding short-into-bounce trap."
-    },
-    {
-      "time_ist": "2026-12-21 12:25 IST",
-      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.5, 15m RSI 43.0)."
-    },
     {
       "time_ist": "2026-12-21 12:25 IST",
       "message": "SKIPPED [NATGASMINI]: Oversold (1H RSI 22.7, 15m RSI 19.4) \u2014 avoiding short-into-bounce trap."
@@ -1286,6 +1251,18 @@
     },
     {
       "time_ist": "2026-12-21 23:37 IST",
+      "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
+    },
+    {
+      "time_ist": "2026-12-21 23:40 IST",
+      "message": "CLOSED [GOLDPETAL] SHORT x10 (EOD_2340_SQUARE_OFF) | Entry \u20b912,558.00 -> Exit \u20b912,492.00 | Net P&L: +\u20b9410.00"
+    },
+    {
+      "time_ist": "2026-12-21 23:40 IST",
+      "message": "CLOSED [NATGASMINI] SHORT x1 (EOD_2340_SQUARE_OFF) | Entry \u20b9323.30 -> Exit \u20b9324.40 | Net P&L: -\u20b9355.00"
+    },
+    {
+      "time_ist": "2026-12-21 23:40 IST",
       "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
     }
   ],
