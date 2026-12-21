@@ -8,21 +8,21 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-21 14:11 IST` | **Macro Regime:** `NORMAL | VIX +2.24% | DXY +0.06% | USDINR ₹92.37`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹97,078.29`** (🔴 **Net P&L:** `-₹2,921.71` / `-2.92%` | **Fees Paid:** `₹3,070.00`)
+- **Updated:** `2026-12-21 14:13 IST` | **Macro Regime:** `NORMAL | VIX +2.30% | DXY +0.08% | USDINR ₹92.40`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹97,168.29`** (🔴 **Net P&L:** `-₹2,831.71` / `-2.83%` | **Fees Paid:** `₹3,070.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹97,078.29 | Net P&L: -₹2,921.71 (-2.92%) | Cash: ₹56,595.69 | Margin: ₹39,852.60
-+ OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,510.00 -> Live ₹7,476.00 | P&L: +₹340.00
-+ OPEN [GOLDPETAL] SHORT x10 | Entry ₹12,558.00 -> Live ₹12,529.00 | P&L: +₹290.00
+- EQUITY  | ₹97,168.29 | Net P&L: -₹2,831.71 (-2.83%) | Cash: ₹56,595.69 | Margin: ₹39,852.60
++ OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,510.00 -> Live ₹7,469.00 | P&L: +₹410.00
++ OPEN [GOLDPETAL] SHORT x10 | Entry ₹12,558.00 -> Live ₹12,527.00 | P&L: +₹310.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹24,783.00 | ₹7,510.00 | **₹7,476.00** | ₹7,579.65 | ₹7,405.52 / ₹7,314.98 | 🟢 **+₹340.00** |
-| **GOLDPETAL** (`GOLD`) | SHORT (x10) | ₹15,069.60 | ₹12,558.00 | **₹12,529.00** | ₹12,640.48 | ₹12,434.28 / ₹12,327.06 | 🟢 **+₹290.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹24,783.00 | ₹7,510.00 | **₹7,469.00** | ₹7,579.65 | ₹7,405.52 / ₹7,314.98 | 🟢 **+₹410.00** |
+| **GOLDPETAL** (`GOLD`) | SHORT (x10) | ₹15,069.60 | ₹12,558.00 | **₹12,527.00** | ₹12,640.48 | ₹12,434.28 / ₹12,327.06 | 🟢 **+₹310.00** |
 
 ## Recent Closed Trades (22)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -49,6 +49,7 @@
 | **CRUDEOILM** | SHORT x1 | ₹7,751.00 → ₹7,649.73 | T1_PARTIAL_1.5R | ₹90.00 | 🟢 **+₹912.70** | 2026-12-07 22:07 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-21 14:11 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 42.1, 15m RSI 55.2).
 - **[2026-12-21 14:08 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.3, 15m RSI 53.8).
 - **[2026-12-21 14:05 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.6, 15m RSI 54.0).
 - **[2026-12-21 14:02 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.9, 15m RSI 54.9).
@@ -68,4 +69,3 @@
 - **[2026-12-21 13:12 IST]** SKIPPED [NATGASMINI] SHORT: 1-lot risk ₹1,295 (cap ₹1,114) or margin ₹20,206 exceeds safe budget.
 - **[2026-12-21 13:08 IST]** SKIPPED [NATGASMINI] SHORT: 1-lot risk ₹1,298 (cap ₹1,112) or margin ₹20,181 exceeds safe budget.
 - **[2026-12-21 13:03 IST]** SKIPPED [NATGASMINI] SHORT: 1-lot risk ₹1,290 (cap ₹1,113) or margin ₹20,200 exceeds safe budget.
-- **[2026-12-21 12:58 IST]** SKIPPED [NATGASMINI] SHORT: 1-lot risk ₹1,268 (cap ₹1,113) or margin ₹20,162 exceeds safe budget.
