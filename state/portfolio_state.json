@@ -3,19 +3,19 @@
   "session_date_ist": "2026-12-21",
   "market_close_ist": "2026-12-21 23:55 IST",
   "auto_squareoff_ist": "2026-12-21 23:40 IST",
-  "last_updated_ist": "2026-12-21 18:47 IST",
+  "last_updated_ist": "2026-12-21 18:49 IST",
   "starting_capital": 100000.0,
-  "equity": 96323.29,
-  "cash_inr": 36289.44,
-  "margin_used_inr": 60158.85,
-  "realized_pnl_inr": -3551.71,
-  "unrealized_pnl_inr": -125.0,
-  "total_fees_inr": 3070.0,
+  "equity": 96298.29,
+  "cash_inr": 56515.69,
+  "margin_used_inr": 39852.6,
+  "realized_pnl_inr": -3631.71,
+  "unrealized_pnl_inr": -70.0,
+  "total_fees_inr": 3150.0,
   "peak_equity": 103747.24,
   "max_drawdown_pct": 7.98,
   "wins": 7,
-  "losses": 13,
-  "macro_regime": "NORMAL | VIX -0.17% | DXY -0.14% | USDINR \u20b992.36",
+  "losses": 14,
+  "macro_regime": "NORMAL | VIX -0.46% | DXY -0.15% | USDINR \u20b992.36",
   "shock_mode": false,
   "open_trades": [
     {
@@ -31,7 +31,7 @@
       "margin_locked_inr": 24783.0,
       "fee_per_lot_inr": 90,
       "entry_inr": 7510.0,
-      "live_inr": 7543.0,
+      "live_inr": 7539.0,
       "best_inr": 7449.0,
       "initial_sl_inr": 7579.65,
       "sl_inr": 7579.65,
@@ -40,7 +40,7 @@
       "atr_inr": 38.69,
       "t1_done": false,
       "breakeven_armed": false,
-      "unrealized_pnl_inr": -330.0,
+      "unrealized_pnl_inr": -290.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-21 11:59 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 51.8, 15m RSI 42.9 | Risk \u20b9696"
@@ -58,7 +58,7 @@
       "margin_locked_inr": 15069.6,
       "fee_per_lot_inr": 25,
       "entry_inr": 12558.0,
-      "live_inr": 12540.0,
+      "live_inr": 12536.0,
       "best_inr": 12518.0,
       "initial_sl_inr": 12640.48,
       "sl_inr": 12558.0,
@@ -67,37 +67,10 @@
       "atr_inr": 45.82,
       "t1_done": false,
       "breakeven_armed": true,
-      "unrealized_pnl_inr": 180.0,
+      "unrealized_pnl_inr": 220.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-21 12:29 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 45.2, 15m RSI 39.4 | Risk \u20b9825"
-    },
-    {
-      "id": "NATGASMINI-142411",
-      "commodity": "NATURALGAS",
-      "contract": "NATGASMINI",
-      "tv_symbol": "MCX:NATGASMINI1!",
-      "side": "SHORT",
-      "lots_initial": 1,
-      "lots_open": 1,
-      "lot_multiplier": 250,
-      "margin_per_lot_inr": 20306.25,
-      "margin_locked_inr": 20306.25,
-      "fee_per_lot_inr": 80,
-      "entry_inr": 324.9,
-      "live_inr": 324.8,
-      "best_inr": 321.7,
-      "initial_sl_inr": 328.96,
-      "sl_inr": 324.9,
-      "t1_inr": 318.81,
-      "t2_inr": 313.53,
-      "atr_inr": 2.9,
-      "t1_done": false,
-      "breakeven_armed": true,
-      "unrealized_pnl_inr": 25.0,
-      "partial_realized_inr": 0.0,
-      "opened_at_ist": "2026-12-21 14:24 IST",
-      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 39.7, 15m RSI 50.6 | Risk \u20b91,015"
     }
   ],
   "closed_trades": [
@@ -462,17 +435,25 @@
       "net_pnl_inr": 295.0,
       "opened_at_ist": "2026-12-18 21:03 IST",
       "closed_at_ist": "2026-12-18 23:40 IST"
+    },
+    {
+      "id": "NATGASMINI-142411",
+      "commodity": "NATURALGAS",
+      "contract": "NATGASMINI",
+      "side": "SHORT",
+      "lots": 1,
+      "margin_inr": 20306.25,
+      "entry_inr": 324.9,
+      "exit_inr": 324.9,
+      "exit_reason": "BREAKEVEN_TRAIL_STOP",
+      "gross_pnl_inr": 0.0,
+      "fees_inr": 80,
+      "net_pnl_inr": -80.0,
+      "opened_at_ist": "2026-12-21 14:24 IST",
+      "closed_at_ist": "2026-12-21 18:49 IST"
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-21 16:48 IST",
-      "equity": 96078.29
-    },
-    {
-      "time_ist": "2026-12-21 16:49 IST",
-      "equity": 95798.29
-    },
     {
       "time_ist": "2026-12-21 16:50 IST",
       "equity": 95783.29
@@ -944,13 +925,17 @@
     {
       "time_ist": "2026-12-21 18:47 IST",
       "equity": 96353.29
+    },
+    {
+      "time_ist": "2026-12-21 18:48 IST",
+      "equity": 96333.29
+    },
+    {
+      "time_ist": "2026-12-21 18:49 IST",
+      "equity": 96343.29
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-21 11:26 IST",
-      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 53.6, 15m RSI 46.6)."
-    },
     {
       "time_ist": "2026-12-21 11:26 IST",
       "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.4, 15m RSI 42.3)."
@@ -1264,8 +1249,12 @@
       "message": "PRE-EVENT SHIELD [NATGASMINI] profit >= +0.20R ahead of US macro spike -> SL locked at Breakeven \u20b9324.90"
     },
     {
-      "time_ist": "2026-12-21 18:45 IST",
+      "time_ist": "2026-12-21 18:48 IST",
       "message": "WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) \u2014 waiting for spike to settle."
+    },
+    {
+      "time_ist": "2026-12-21 18:49 IST",
+      "message": "CLOSED [NATGASMINI] SHORT x1 (BREAKEVEN_TRAIL_STOP) | Entry \u20b9324.90 -> Exit \u20b9324.90 | Net P&L: -\u20b980.00"
     }
   ],
   "audit_as_booked_snapshot": {
