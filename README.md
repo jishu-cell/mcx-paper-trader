@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-21 09:21 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -14.67% | DXY +0.00% | USDINR ₹92.28`
+- **Updated:** `2026-12-21 09:22 IST` | **Macro Regime:** `NORMAL | VIX +0.00% | DXY +0.00% | USDINR ₹92.90`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹96,448.29`** (🔴 **Net P&L:** `-₹3,551.71` / `-3.55%` | **Fees Paid:** `₹3,070.00`)
 
 ## Live Green/Red P&L Ticker
@@ -46,6 +46,7 @@
 | **CRUDEOILM** | SHORT x1 | ₹7,751.00 → ₹7,649.73 | T1_PARTIAL_1.5R | ₹90.00 | 🟢 **+₹912.70** | 2026-12-07 22:07 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-21 09:22 IST]** CAPITAL PROTECTED (₹96,448.29 100% Cash): Evaluated 0 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-21 09:19 IST]** CAPITAL PROTECTED (₹96,448.29 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-21 09:01 IST]** NEW MCX SESSION STARTED (2026-12-21 09:00 IST) — tracking 09:00-09:45 IST Opening Range.
 - **[2026-12-18 23:54 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
@@ -65,4 +66,3 @@
 - **[2026-12-18 17:02 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 27.2, 15m RSI 46.3) — avoiding short-into-bounce trap.
 - **[2026-12-18 16:59 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 32.5, 15m RSI 53.5).
 - **[2026-12-18 16:55 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 34.1, 15m RSI 56.4).
-- **[2026-12-18 16:52 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 34.6, 15m RSI 56.6).
