@@ -8,23 +8,23 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-21 17:23 IST` | **Macro Regime:** `NORMAL | VIX +1.84% | DXY -0.13% | USDINR ₹92.36`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹96,308.29`** (🔴 **Net P&L:** `-₹3,691.71` / `-3.69%` | **Fees Paid:** `₹3,070.00`)
+- **Updated:** `2026-12-21 17:25 IST` | **Macro Regime:** `NORMAL | VIX +1.50% | DXY -0.12% | USDINR ₹92.36`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹96,443.29`** (🔴 **Net P&L:** `-₹3,556.71` / `-3.56%` | **Fees Paid:** `₹3,070.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹96,308.29 | Net P&L: -₹3,691.71 (-3.69%) | Cash: ₹36,289.44 | Margin: ₹60,158.85
-- OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,510.00 -> Live ₹7,516.00 | P&L: -₹60.00
+- EQUITY  | ₹96,443.29 | Net P&L: -₹3,556.71 (-3.56%) | Cash: ₹36,289.44 | Margin: ₹60,158.85
++ OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,510.00 -> Live ₹7,510.00 | P&L: ₹0.00
 + OPEN [GOLDPETAL] SHORT x10 | Entry ₹12,558.00 -> Live ₹12,536.00 | P&L: +₹220.00
-- OPEN [NATGASMINI] SHORT x1 | Entry ₹324.90 -> Live ₹326.10 | P&L: -₹300.00
+- OPEN [NATGASMINI] SHORT x1 | Entry ₹324.90 -> Live ₹325.80 | P&L: -₹225.00
 ```
 
 ## Active Open Positions (3)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹24,783.00 | ₹7,510.00 | **₹7,516.00** | ₹7,579.65 | ₹7,405.52 / ₹7,314.98 | 🔴 **-₹60.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹24,783.00 | ₹7,510.00 | **₹7,510.00** | ₹7,579.65 | ₹7,405.52 / ₹7,314.98 | 🟢 **₹0.00** |
 | **GOLDPETAL** (`GOLD`) | SHORT (x10) | ₹15,069.60 | ₹12,558.00 | **₹12,536.00** | ₹12,640.48 | ₹12,434.28 / ₹12,327.06 | 🟢 **+₹220.00** |
-| **NATGASMINI** (`NATURALGAS`) | SHORT (x1) | ₹20,306.25 | ₹324.90 | **₹326.10** | ₹328.96 | ₹318.81 / ₹313.53 | 🔴 **-₹300.00** |
+| **NATGASMINI** (`NATURALGAS`) | SHORT (x1) | ₹20,306.25 | ₹324.90 | **₹325.80** | ₹328.96 | ₹318.81 / ₹313.53 | 🔴 **-₹225.00** |
 
 ## Recent Closed Trades (22)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
