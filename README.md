@@ -8,23 +8,23 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-21 17:20 IST` | **Macro Regime:** `NORMAL | VIX +1.84% | DXY -0.13% | USDINR ₹92.36`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹96,108.29`** (🔴 **Net P&L:** `-₹3,891.71` / `-3.89%` | **Fees Paid:** `₹3,070.00`)
+- **Updated:** `2026-12-21 17:23 IST` | **Macro Regime:** `NORMAL | VIX +1.84% | DXY -0.13% | USDINR ₹92.36`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹96,308.29`** (🔴 **Net P&L:** `-₹3,691.71` / `-3.69%` | **Fees Paid:** `₹3,070.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹96,108.29 | Net P&L: -₹3,891.71 (-3.89%) | Cash: ₹36,289.44 | Margin: ₹60,158.85
-- OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,510.00 -> Live ₹7,512.00 | P&L: -₹20.00
-+ OPEN [GOLDPETAL] SHORT x10 | Entry ₹12,558.00 -> Live ₹12,535.00 | P&L: +₹230.00
-- OPEN [NATGASMINI] SHORT x1 | Entry ₹324.90 -> Live ₹327.10 | P&L: -₹550.00
+- EQUITY  | ₹96,308.29 | Net P&L: -₹3,691.71 (-3.69%) | Cash: ₹36,289.44 | Margin: ₹60,158.85
+- OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,510.00 -> Live ₹7,516.00 | P&L: -₹60.00
++ OPEN [GOLDPETAL] SHORT x10 | Entry ₹12,558.00 -> Live ₹12,536.00 | P&L: +₹220.00
+- OPEN [NATGASMINI] SHORT x1 | Entry ₹324.90 -> Live ₹326.10 | P&L: -₹300.00
 ```
 
 ## Active Open Positions (3)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹24,783.00 | ₹7,510.00 | **₹7,512.00** | ₹7,579.65 | ₹7,405.52 / ₹7,314.98 | 🔴 **-₹20.00** |
-| **GOLDPETAL** (`GOLD`) | SHORT (x10) | ₹15,069.60 | ₹12,558.00 | **₹12,535.00** | ₹12,640.48 | ₹12,434.28 / ₹12,327.06 | 🟢 **+₹230.00** |
-| **NATGASMINI** (`NATURALGAS`) | SHORT (x1) | ₹20,306.25 | ₹324.90 | **₹327.10** | ₹328.96 | ₹318.81 / ₹313.53 | 🔴 **-₹550.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹24,783.00 | ₹7,510.00 | **₹7,516.00** | ₹7,579.65 | ₹7,405.52 / ₹7,314.98 | 🔴 **-₹60.00** |
+| **GOLDPETAL** (`GOLD`) | SHORT (x10) | ₹15,069.60 | ₹12,558.00 | **₹12,536.00** | ₹12,640.48 | ₹12,434.28 / ₹12,327.06 | 🟢 **+₹220.00** |
+| **NATGASMINI** (`NATURALGAS`) | SHORT (x1) | ₹20,306.25 | ₹324.90 | **₹326.10** | ₹328.96 | ₹318.81 / ₹313.53 | 🔴 **-₹300.00** |
 
 ## Recent Closed Trades (22)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
