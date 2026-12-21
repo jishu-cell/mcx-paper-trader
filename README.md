@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-21 19:09 IST` | **Macro Regime:** `NORMAL | VIX -0.23% | DXY -0.12% | USDINR ₹92.36`
+- **Updated:** `2026-12-21 19:11 IST` | **Macro Regime:** `NORMAL | VIX -0.12% | DXY -0.11% | USDINR ₹92.36`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹95,841.79`** (🔴 **Net P&L:** `-₹4,158.21` / `-4.16%` | **Fees Paid:** `₹3,240.00`)
 
 ## Live Green/Red P&L Ticker
@@ -47,6 +47,7 @@
 | **CRUDEOILM** | SHORT x1 | ₹7,751.00 → ₹7,638.00 | EOD_2340_SQUARE_OFF | ₹90.00 | 🟢 **+₹1,030.00** | 2026-12-07 23:40 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-21 19:11 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
 - **[2026-12-21 19:09 IST]** CLOSED [CRUDEOILM] SHORT x1 (STOP_LOSS) | Entry ₹7,510.00 -> Exit ₹7,579.65 | Net P&L: -₹786.50
 - **[2026-12-21 19:08 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
 - **[2026-12-21 18:49 IST]** CLOSED [NATGASMINI] SHORT x1 (BREAKEVEN_TRAIL_STOP) | Entry ₹324.90 -> Exit ₹324.90 | Net P&L: -₹80.00
@@ -66,4 +67,3 @@
 - **[2026-12-21 13:50 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 39.9, 15m RSI 51.5).
 - **[2026-12-21 13:47 IST]** SKIPPED [NATGASMINI] SHORT: 1-lot risk ₹1,268 (cap ₹1,115) or margin ₹20,338 exceeds safe budget.
 - **[2026-12-21 13:44 IST]** SKIPPED [NATGASMINI] SHORT: 1-lot risk ₹1,222 (cap ₹1,115) or margin ₹20,275 exceeds safe budget.
-- **[2026-12-21 13:41 IST]** SKIPPED [NATGASMINI] SHORT: 1-lot risk ₹1,225 (cap ₹1,115) or margin ₹20,281 exceeds safe budget.
