@@ -8,20 +8,20 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-21 19:26 IST` | **Macro Regime:** `NORMAL | VIX -0.40% | DXY -0.09% | USDINR ₹92.36`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹95,641.79`** (🔴 **Net P&L:** `-₹4,358.21` / `-4.36%` | **Fees Paid:** `₹3,240.00`)
+- **Updated:** `2026-12-21 19:28 IST` | **Macro Regime:** `NORMAL | VIX -0.35% | DXY -0.10% | USDINR ₹92.36`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹95,631.79`** (🔴 **Net P&L:** `-₹4,368.21` / `-4.37%` | **Fees Paid:** `₹3,240.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹95,641.79 | Net P&L: -₹4,358.21 (-4.36%) | Cash: ₹60,112.19 | Margin: ₹35,469.60
-+ OPEN [GOLDPETAL] SHORT x10 | Entry ₹12,558.00 -> Live ₹12,512.00 | P&L: +₹460.00
+- EQUITY  | ₹95,631.79 | Net P&L: -₹4,368.21 (-4.37%) | Cash: ₹60,112.19 | Margin: ₹35,469.60
++ OPEN [GOLDPETAL] SHORT x10 | Entry ₹12,558.00 -> Live ₹12,513.00 | P&L: +₹450.00
 - OPEN [NATGASMINI] SHORT x1 | Entry ₹326.40 -> Live ₹328.00 | P&L: -₹400.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **GOLDPETAL** (`GOLD`) | SHORT (x10) | ₹15,069.60 | ₹12,558.00 | **₹12,512.00** | ₹12,558.00 | ₹12,434.28 / ₹12,327.06 | 🟢 **+₹460.00** |
+| **GOLDPETAL** (`GOLD`) | SHORT (x10) | ₹15,069.60 | ₹12,558.00 | **₹12,513.00** | ₹12,558.00 | ₹12,434.28 / ₹12,327.06 | 🟢 **+₹450.00** |
 | **NATGASMINI** (`NATURALGAS`) | SHORT (x1) | ₹20,400.00 | ₹326.40 | **₹328.00** | ₹330.72 | ₹319.92 / ₹314.30 | 🔴 **-₹400.00** |
 
 ## Recent Closed Trades (24)
@@ -49,6 +49,7 @@
 | **CRUDEOILM** | SHORT x1 | ₹7,751.00 → ₹7,638.00 | EOD_2340_SQUARE_OFF | ₹90.00 | 🟢 **+₹1,030.00** | 2026-12-07 23:40 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-21 19:27 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 64.3, 15m RSI 68.9).
 - **[2026-12-21 19:24 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 63.6, 15m RSI 68.1).
 - **[2026-12-21 19:21 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 63.3, 15m RSI 67.6).
 - **[2026-12-21 19:17 IST]** OPENED [NATGASMINI] SHORT x1 @ ₹326.40 | Margin ₹20,400 | SL ₹330.72 | T1 ₹319.92 | T2 ₹314.30
@@ -68,4 +69,3 @@
 - **[2026-12-21 14:08 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.3, 15m RSI 53.8).
 - **[2026-12-21 14:05 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.6, 15m RSI 54.0).
 - **[2026-12-21 14:02 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.9, 15m RSI 54.9).
-- **[2026-12-21 13:56 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.5, 15m RSI 54.2).
