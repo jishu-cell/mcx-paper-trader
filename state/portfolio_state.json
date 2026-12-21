@@ -3,13 +3,13 @@
   "session_date_ist": "2026-12-21",
   "market_close_ist": "2026-12-21 23:55 IST",
   "auto_squareoff_ist": "2026-12-21 23:40 IST",
-  "last_updated_ist": "2026-12-21 18:32 IST",
+  "last_updated_ist": "2026-12-21 18:35 IST",
   "starting_capital": 100000.0,
-  "equity": 96943.29,
+  "equity": 96683.29,
   "cash_inr": 36289.44,
   "margin_used_inr": 60158.85,
   "realized_pnl_inr": -3551.71,
-  "unrealized_pnl_inr": 495.0,
+  "unrealized_pnl_inr": 235.0,
   "total_fees_inr": 3070.0,
   "peak_equity": 103747.24,
   "max_drawdown_pct": 7.98,
@@ -31,7 +31,7 @@
       "margin_locked_inr": 24783.0,
       "fee_per_lot_inr": 90,
       "entry_inr": 7510.0,
-      "live_inr": 7548.0,
+      "live_inr": 7551.0,
       "best_inr": 7449.0,
       "initial_sl_inr": 7579.65,
       "sl_inr": 7579.65,
@@ -40,7 +40,7 @@
       "atr_inr": 38.69,
       "t1_done": false,
       "breakeven_armed": false,
-      "unrealized_pnl_inr": -380.0,
+      "unrealized_pnl_inr": -410.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-21 11:59 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 51.8, 15m RSI 42.9 | Risk \u20b9696"
@@ -58,16 +58,16 @@
       "margin_locked_inr": 15069.6,
       "fee_per_lot_inr": 25,
       "entry_inr": 12558.0,
-      "live_inr": 12533.0,
+      "live_inr": 12536.0,
       "best_inr": 12518.0,
       "initial_sl_inr": 12640.48,
-      "sl_inr": 12640.48,
+      "sl_inr": 12558.0,
       "t1_inr": 12434.28,
       "t2_inr": 12327.06,
       "atr_inr": 45.82,
       "t1_done": false,
-      "breakeven_armed": false,
-      "unrealized_pnl_inr": 250.0,
+      "breakeven_armed": true,
+      "unrealized_pnl_inr": 220.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-21 12:29 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 45.2, 15m RSI 39.4 | Risk \u20b9825"
@@ -85,16 +85,16 @@
       "margin_locked_inr": 20306.25,
       "fee_per_lot_inr": 80,
       "entry_inr": 324.9,
-      "live_inr": 322.4,
+      "live_inr": 323.2,
       "best_inr": 321.7,
       "initial_sl_inr": 328.96,
-      "sl_inr": 328.96,
+      "sl_inr": 324.9,
       "t1_inr": 318.81,
       "t2_inr": 313.53,
       "atr_inr": 2.9,
       "t1_done": false,
-      "breakeven_armed": false,
-      "unrealized_pnl_inr": 625.0,
+      "breakeven_armed": true,
+      "unrealized_pnl_inr": 425.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-21 14:24 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 39.7, 15m RSI 50.6 | Risk \u20b91,015"
@@ -465,18 +465,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-21 16:33 IST",
-      "equity": 96128.29
-    },
-    {
-      "time_ist": "2026-12-21 16:34 IST",
-      "equity": 95933.29
-    },
-    {
-      "time_ist": "2026-12-21 16:35 IST",
-      "equity": 96068.29
-    },
     {
       "time_ist": "2026-12-21 16:36 IST",
       "equity": 96053.29
@@ -944,17 +932,21 @@
     {
       "time_ist": "2026-12-21 18:32 IST",
       "equity": 96828.29
+    },
+    {
+      "time_ist": "2026-12-21 18:33 IST",
+      "equity": 96963.29
+    },
+    {
+      "time_ist": "2026-12-21 18:34 IST",
+      "equity": 96898.29
+    },
+    {
+      "time_ist": "2026-12-21 18:35 IST",
+      "equity": 96683.29
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-21 11:23 IST",
-      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.4, 15m RSI 42.2)."
-    },
-    {
-      "time_ist": "2026-12-21 11:23 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 28.8, 15m RSI 32.6)."
-    },
     {
       "time_ist": "2026-12-21 11:23 IST",
       "message": "CAPITAL PROTECTED (\u20b996,448.29 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
@@ -1266,6 +1258,14 @@
     {
       "time_ist": "2026-12-21 14:24 IST",
       "message": "OPENED [NATGASMINI] SHORT x1 @ \u20b9324.90 | Margin \u20b920,306 | SL \u20b9328.96 | T1 \u20b9318.81 | T2 \u20b9313.53"
+    },
+    {
+      "time_ist": "2026-12-21 18:35 IST",
+      "message": "PRE-EVENT SHIELD [GOLDPETAL] profit >= +0.20R ahead of US macro spike -> SL locked at Breakeven \u20b912,558.00"
+    },
+    {
+      "time_ist": "2026-12-21 18:35 IST",
+      "message": "PRE-EVENT SHIELD [NATGASMINI] profit >= +0.20R ahead of US macro spike -> SL locked at Breakeven \u20b9324.90"
     }
   ],
   "audit_as_booked_snapshot": {
