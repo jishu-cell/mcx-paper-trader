@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-22 13:25 IST` | **Macro Regime:** `NORMAL | VIX -2.24% | DXY +0.14% | USDINR ₹92.61`
+- **Updated:** `2026-12-22 13:27 IST` | **Macro Regime:** `NORMAL | VIX -2.24% | DXY +0.15% | USDINR ₹92.59`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹96,401.79`** (🔴 **Net P&L:** `-₹3,598.21` / `-3.60%` | **Fees Paid:** `₹3,650.00`)
 
 ## Live Green/Red P&L Ticker
@@ -46,6 +46,10 @@
 | **NATGASMINI** | LONG x1 | ₹333.60 → ₹336.00 | BREAKEVEN_TRAIL_STOP | ₹80.00 | 🟢 **+₹520.00** | 2026-12-08 23:34 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-22 13:26 IST]** CAPITAL PROTECTED (₹96,401.79 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-22 13:26 IST]** SKIPPED [NATGASMINI]: Overbought (1H RSI 68.9, 15m RSI 74.4) — skipping chase.
+- **[2026-12-22 13:26 IST]** SKIPPED [GOLDPETAL]: Oversold (1H RSI 29.2, 15m RSI 37.4) — avoiding short-into-bounce trap.
+- **[2026-12-22 13:26 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 60.0, 15m RSI 60.3).
 - **[2026-12-22 13:23 IST]** CAPITAL PROTECTED (₹96,401.79 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-22 13:23 IST]** SKIPPED [NATGASMINI]: Overbought (1H RSI 67.3, 15m RSI 72.5) — skipping chase.
 - **[2026-12-22 13:23 IST]** SKIPPED [GOLDPETAL]: Oversold (1H RSI 28.1, 15m RSI 35.9) — avoiding short-into-bounce trap.
@@ -62,7 +66,3 @@
 - **[2026-12-21 22:08 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.3, 15m RSI 49.4).
 - **[2026-12-21 22:05 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.5, 15m RSI 44.8).
 - **[2026-12-21 22:02 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.5, 15m RSI 43.4).
-- **[2026-12-21 21:59 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.9, 15m RSI 42.7).
-- **[2026-12-21 21:52 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 56.9, 15m RSI 51.2).
-- **[2026-12-21 21:49 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 57.4, 15m RSI 52.2).
-- **[2026-12-21 21:49 IST]** TRAIL ARMED [NATGASMINI] reached T1 ₹319.92 -> SL moved to Breakeven ₹326.40
