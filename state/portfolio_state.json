@@ -3,19 +3,19 @@
   "session_date_ist": "2026-12-22",
   "market_close_ist": "2026-12-22 23:55 IST",
   "auto_squareoff_ist": "2026-12-22 23:40 IST",
-  "last_updated_ist": "2026-12-22 15:17 IST",
+  "last_updated_ist": "2026-12-22 15:19 IST",
   "starting_capital": 100000.0,
-  "equity": 96659.79,
+  "equity": 96669.79,
   "cash_inr": 36866.13,
   "margin_used_inr": 59535.66,
   "realized_pnl_inr": -3598.21,
-  "unrealized_pnl_inr": 258.0,
+  "unrealized_pnl_inr": 268.0,
   "total_fees_inr": 3650.0,
   "peak_equity": 103747.24,
   "max_drawdown_pct": 7.98,
   "wins": 9,
   "losses": 16,
-  "macro_regime": "NORMAL | VIX +2.88% | DXY -0.06% | USDINR \u20b992.75",
+  "macro_regime": "NORMAL | VIX +3.12% | DXY -0.06% | USDINR \u20b992.78",
   "shock_mode": false,
   "open_trades": [
     {
@@ -58,7 +58,7 @@
       "margin_locked_inr": 25281.3,
       "fee_per_lot_inr": 90,
       "entry_inr": 7661.0,
-      "live_inr": 7673.0,
+      "live_inr": 7674.0,
       "best_inr": 7687.0,
       "initial_sl_inr": 7608.17,
       "sl_inr": 7608.17,
@@ -67,7 +67,7 @@
       "atr_inr": 37.74,
       "t1_done": false,
       "breakeven_armed": false,
-      "unrealized_pnl_inr": 120.0,
+      "unrealized_pnl_inr": 130.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-22 14:12 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 65.7, 15m RSI 71.1 | Risk \u20b9528"
@@ -518,14 +518,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-21 23:51 IST",
-      "equity": 96401.79
-    },
-    {
-      "time_ist": "2026-12-21 23:52 IST",
-      "equity": 96401.79
-    },
     {
       "time_ist": "2026-12-21 23:53 IST",
       "equity": 96401.79
@@ -997,13 +989,17 @@
     {
       "time_ist": "2026-12-22 15:17 IST",
       "equity": 96659.79
+    },
+    {
+      "time_ist": "2026-12-22 15:18 IST",
+      "equity": 96801.79
+    },
+    {
+      "time_ist": "2026-12-22 15:19 IST",
+      "equity": 96669.79
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-21 23:40 IST",
-      "message": "CLOSED [GOLDPETAL] SHORT x10 (EOD_2340_SQUARE_OFF) | Entry \u20b912,558.00 -> Exit \u20b912,492.00 | Net P&L: +\u20b9410.00"
-    },
     {
       "time_ist": "2026-12-21 23:40 IST",
       "message": "CLOSED [NATGASMINI] SHORT x1 (EOD_2340_SQUARE_OFF) | Entry \u20b9323.30 -> Exit \u20b9324.40 | Net P&L: -\u20b9355.00"
@@ -1319,6 +1315,10 @@
     {
       "time_ist": "2026-12-22 15:14 IST",
       "message": "SKIPPED [NATGASMINI] LONG: 1-lot risk \u20b91,122 (cap \u20b91,112) or margin \u20b920,981 exceeds safe budget."
+    },
+    {
+      "time_ist": "2026-12-22 15:17 IST",
+      "message": "SKIPPED [NATGASMINI] LONG: 1-lot risk \u20b91,125 (cap \u20b91,113) or margin \u20b920,950 exceeds safe budget."
     }
   ],
   "audit_as_booked_snapshot": {
