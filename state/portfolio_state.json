@@ -3,19 +3,19 @@
   "session_date_ist": "2026-12-22",
   "market_close_ist": "2026-12-22 23:55 IST",
   "auto_squareoff_ist": "2026-12-22 23:40 IST",
-  "last_updated_ist": "2026-12-22 19:12 IST",
+  "last_updated_ist": "2026-12-22 19:14 IST",
   "starting_capital": 100000.0,
-  "equity": 97505.99,
-  "cash_inr": 42524.13,
-  "margin_used_inr": 55266.86,
-  "realized_pnl_inr": -2209.01,
-  "unrealized_pnl_inr": -285.0,
-  "total_fees_inr": 3740.0,
+  "equity": 96989.49,
+  "cash_inr": 62229.13,
+  "margin_used_inr": 34254.36,
+  "realized_pnl_inr": -3516.51,
+  "unrealized_pnl_inr": 506.0,
+  "total_fees_inr": 3820.0,
   "peak_equity": 103747.24,
   "max_drawdown_pct": 7.98,
   "wins": 10,
-  "losses": 16,
-  "macro_regime": "NORMAL | VIX +6.29% | DXY -0.05% | USDINR \u20b992.78",
+  "losses": 17,
+  "macro_regime": "NORMAL | VIX +6.12% | DXY -0.05% | USDINR \u20b992.78",
   "shock_mode": false,
   "open_trades": [
     {
@@ -31,7 +31,7 @@
       "margin_locked_inr": 34254.36,
       "fee_per_lot_inr": 25,
       "entry_inr": 12411.0,
-      "live_inr": 12381.0,
+      "live_inr": 12389.0,
       "best_inr": 12363.0,
       "initial_sl_inr": 12471.71,
       "sl_inr": 12411.0,
@@ -40,37 +40,10 @@
       "atr_inr": 43.36,
       "t1_done": false,
       "breakeven_armed": true,
-      "unrealized_pnl_inr": 690.0,
+      "unrealized_pnl_inr": 506.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-22 13:57 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 33.2, 15m RSI 40.2 | Risk \u20b91,396"
-    },
-    {
-      "id": "NATGASMINI-184256",
-      "commodity": "NATURALGAS",
-      "contract": "NATGASMINI",
-      "tv_symbol": "MCX:NATGASMINI1!",
-      "side": "LONG",
-      "lots_initial": 1,
-      "lots_open": 1,
-      "lot_multiplier": 250,
-      "margin_per_lot_inr": 21012.5,
-      "margin_locked_inr": 21012.5,
-      "fee_per_lot_inr": 80,
-      "entry_inr": 336.2,
-      "live_inr": 332.3,
-      "best_inr": 336.8,
-      "initial_sl_inr": 331.29,
-      "sl_inr": 331.29,
-      "t1_inr": 343.56,
-      "t2_inr": 349.95,
-      "atr_inr": 3.51,
-      "t1_done": false,
-      "breakeven_armed": false,
-      "unrealized_pnl_inr": -975.0,
-      "partial_realized_inr": 0.0,
-      "opened_at_ist": "2026-12-22 18:42 IST",
-      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 61.7, 15m RSI 55.6 | Risk \u20b91,228"
     }
   ],
   "closed_trades": [
@@ -531,17 +504,25 @@
       "net_pnl_inr": 1389.2,
       "opened_at_ist": "2026-12-22 14:12 IST",
       "closed_at_ist": "2026-12-22 18:30 IST"
+    },
+    {
+      "id": "NATGASMINI-184256",
+      "commodity": "NATURALGAS",
+      "contract": "NATGASMINI",
+      "side": "LONG",
+      "lots": 1,
+      "margin_inr": 21012.5,
+      "entry_inr": 336.2,
+      "exit_inr": 331.29,
+      "exit_reason": "STOP_LOSS",
+      "gross_pnl_inr": -1227.5,
+      "fees_inr": 80,
+      "net_pnl_inr": -1307.5,
+      "opened_at_ist": "2026-12-22 18:42 IST",
+      "closed_at_ist": "2026-12-22 19:13 IST"
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-22 15:59 IST",
-      "equity": 97199.79
-    },
-    {
-      "time_ist": "2026-12-22 16:00 IST",
-      "equity": 97086.79
-    },
     {
       "time_ist": "2026-12-22 16:01 IST",
       "equity": 97133.79
@@ -1013,17 +994,17 @@
     {
       "time_ist": "2026-12-22 19:12 IST",
       "equity": 97574.99
+    },
+    {
+      "time_ist": "2026-12-22 19:13 IST",
+      "equity": 97482.99
+    },
+    {
+      "time_ist": "2026-12-22 19:14 IST",
+      "equity": 97104.49
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-22 14:12 IST",
-      "message": "OPENED [CRUDEOILM] LONG x1 @ \u20b97,661.00 | Margin \u20b925,281 | SL \u20b97,608.17 | T1 \u20b97,740.24 | T2 \u20b97,808.92"
-    },
-    {
-      "time_ist": "2026-12-22 14:12 IST",
-      "message": "SKIPPED [NATGASMINI]: Extended above 15m EMA20 (+0.96%) \u2014 waiting pullback."
-    },
     {
       "time_ist": "2026-12-22 14:19 IST",
       "message": "SKIPPED [NATGASMINI]: Extended above 15m EMA20 (+0.92%) \u2014 waiting pullback."
@@ -1334,6 +1315,14 @@
     },
     {
       "time_ist": "2026-12-22 19:11 IST",
+      "message": "WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) \u2014 waiting for spike to settle."
+    },
+    {
+      "time_ist": "2026-12-22 19:13 IST",
+      "message": "CLOSED [NATGASMINI] LONG x1 (STOP_LOSS) | Entry \u20b9336.20 -> Exit \u20b9331.29 | Net P&L: -\u20b91,307.50"
+    },
+    {
+      "time_ist": "2026-12-22 19:14 IST",
       "message": "WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) \u2014 waiting for spike to settle."
     }
   ],
