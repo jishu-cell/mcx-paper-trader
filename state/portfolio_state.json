@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-22",
   "market_close_ist": "2026-12-22 23:55 IST",
   "auto_squareoff_ist": "2026-12-22 23:40 IST",
-  "last_updated_ist": "2026-12-22 13:27 IST",
+  "last_updated_ist": "2026-12-22 13:30 IST",
   "starting_capital": 100000.0,
   "equity": 96401.79,
   "cash_inr": 96401.79,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 7.98,
   "wins": 9,
   "losses": 16,
-  "macro_regime": "NORMAL | VIX -2.24% | DXY +0.15% | USDINR \u20b992.59",
+  "macro_regime": "NORMAL | VIX -2.24% | DXY +0.15% | USDINR \u20b992.58",
   "shock_mode": false,
   "open_trades": [],
   "closed_trades": [
@@ -463,18 +463,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-21 20:26 IST",
-      "equity": 96791.79
-    },
-    {
-      "time_ist": "2026-12-21 20:27 IST",
-      "equity": 96771.79
-    },
-    {
-      "time_ist": "2026-12-21 20:28 IST",
-      "equity": 96721.79
-    },
     {
       "time_ist": "2026-12-21 20:29 IST",
       "equity": 96566.79
@@ -942,25 +930,21 @@
     {
       "time_ist": "2026-12-22 13:27 IST",
       "equity": 96401.79
+    },
+    {
+      "time_ist": "2026-12-22 13:28 IST",
+      "equity": 96401.79
+    },
+    {
+      "time_ist": "2026-12-22 13:29 IST",
+      "equity": 96401.79
+    },
+    {
+      "time_ist": "2026-12-22 13:30 IST",
+      "equity": 96401.79
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-21 13:03 IST",
-      "message": "SKIPPED [NATGASMINI] SHORT: 1-lot risk \u20b91,290 (cap \u20b91,113) or margin \u20b920,200 exceeds safe budget."
-    },
-    {
-      "time_ist": "2026-12-21 13:08 IST",
-      "message": "SKIPPED [NATGASMINI] SHORT: 1-lot risk \u20b91,298 (cap \u20b91,112) or margin \u20b920,181 exceeds safe budget."
-    },
-    {
-      "time_ist": "2026-12-21 13:12 IST",
-      "message": "SKIPPED [NATGASMINI] SHORT: 1-lot risk \u20b91,295 (cap \u20b91,114) or margin \u20b920,206 exceeds safe budget."
-    },
-    {
-      "time_ist": "2026-12-21 13:15 IST",
-      "message": "SKIPPED [NATGASMINI] SHORT: 1-lot risk \u20b91,298 (cap \u20b91,113) or margin \u20b920,162 exceeds safe budget."
-    },
     {
       "time_ist": "2026-12-21 13:19 IST",
       "message": "SKIPPED [NATGASMINI] SHORT: 1-lot risk \u20b91,308 (cap \u20b91,115) or margin \u20b920,188 exceeds safe budget."
@@ -1263,6 +1247,22 @@
     },
     {
       "time_ist": "2026-12-22 13:26 IST",
+      "message": "CAPITAL PROTECTED (\u20b996,401.79 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-22 13:29 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 58.1, 15m RSI 56.3)."
+    },
+    {
+      "time_ist": "2026-12-22 13:29 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 30.4, 15m RSI 39.2)."
+    },
+    {
+      "time_ist": "2026-12-22 13:29 IST",
+      "message": "SKIPPED [NATGASMINI]: Extended above 15m EMA20 (+1.12%) \u2014 waiting pullback."
+    },
+    {
+      "time_ist": "2026-12-22 13:29 IST",
       "message": "CAPITAL PROTECTED (\u20b996,401.79 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     }
   ],
