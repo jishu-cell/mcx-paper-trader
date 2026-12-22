@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-22",
   "market_close_ist": "2026-12-22 23:55 IST",
   "auto_squareoff_ist": "2026-12-22 23:40 IST",
-  "last_updated_ist": "2026-12-22 15:23 IST",
+  "last_updated_ist": "2026-12-22 15:25 IST",
   "starting_capital": 100000.0,
   "equity": 96947.79,
   "cash_inr": 36866.13,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 7.98,
   "wins": 9,
   "losses": 16,
-  "macro_regime": "NORMAL | VIX +3.47% | DXY -0.05% | USDINR \u20b992.77",
+  "macro_regime": "NORMAL | VIX +3.59% | DXY -0.07% | USDINR \u20b992.79",
   "shock_mode": false,
   "open_trades": [
     {
@@ -519,14 +519,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-22 13:24 IST",
-      "equity": 96401.79
-    },
-    {
-      "time_ist": "2026-12-22 13:25 IST",
-      "equity": 96401.79
-    },
-    {
       "time_ist": "2026-12-22 13:26 IST",
       "equity": 96401.79
     },
@@ -997,13 +989,17 @@
     {
       "time_ist": "2026-12-22 15:23 IST",
       "equity": 97016.79
+    },
+    {
+      "time_ist": "2026-12-22 15:24 IST",
+      "equity": 96917.79
+    },
+    {
+      "time_ist": "2026-12-22 15:25 IST",
+      "equity": 96894.79
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-21 23:55 IST",
-      "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
-    },
     {
       "time_ist": "2026-12-22 13:23 IST",
       "message": "NEW MCX SESSION STARTED (2026-12-22 09:00 IST) \u2014 tracking 09:00-09:45 IST Opening Range."
@@ -1319,6 +1315,10 @@
     {
       "time_ist": "2026-12-22 15:20 IST",
       "message": "SKIPPED [NATGASMINI] LONG: 1-lot risk \u20b91,125 (cap \u20b91,113) or margin \u20b920,944 exceeds safe budget."
+    },
+    {
+      "time_ist": "2026-12-22 15:23 IST",
+      "message": "SKIPPED [NATGASMINI] LONG: 1-lot risk \u20b91,125 (cap \u20b91,115) or margin \u20b920,962 exceeds safe budget."
     }
   ],
   "audit_as_booked_snapshot": {

@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-22 15:23 IST` | **Macro Regime:** `NORMAL | VIX +3.47% | DXY -0.05% | USDINR ₹92.77`
+- **Updated:** `2026-12-22 15:25 IST` | **Macro Regime:** `NORMAL | VIX +3.59% | DXY -0.07% | USDINR ₹92.79`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹96,947.79`** (🔴 **Net P&L:** `-₹3,052.21` / `-3.05%` | **Fees Paid:** `₹3,650.00`)
 
 ## Live Green/Red P&L Ticker
@@ -49,6 +49,7 @@
 | **NATGASMINI** | LONG x1 | ₹333.60 → ₹336.00 | BREAKEVEN_TRAIL_STOP | ₹80.00 | 🟢 **+₹520.00** | 2026-12-08 23:34 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-22 15:23 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,125 (cap ₹1,115) or margin ₹20,962 exceeds safe budget.
 - **[2026-12-22 15:20 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,125 (cap ₹1,113) or margin ₹20,944 exceeds safe budget.
 - **[2026-12-22 15:17 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,125 (cap ₹1,113) or margin ₹20,950 exceeds safe budget.
 - **[2026-12-22 15:14 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,122 (cap ₹1,112) or margin ₹20,981 exceeds safe budget.
@@ -68,4 +69,3 @@
 - **[2026-12-22 14:31 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,160 (cap ₹1,104) or margin ₹20,962 exceeds safe budget.
 - **[2026-12-22 14:28 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,155 (cap ₹1,106) or margin ₹20,912 exceeds safe budget.
 - **[2026-12-22 14:25 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,160 (cap ₹1,108) or margin ₹20,894 exceeds safe budget.
-- **[2026-12-22 14:22 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,158 (cap ₹1,110) or margin ₹20,906 exceeds safe budget.
