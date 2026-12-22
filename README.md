@@ -8,19 +8,21 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-22 20:20 IST` | **Macro Regime:** `NORMAL | VIX +4.41% | DXY -0.08% | USDINR ₹92.78`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹93,806.40`** (🔴 **Net P&L:** `-₹6,193.60` / `-6.19%` | **Fees Paid:** `₹4,970.00`)
+- **Updated:** `2026-12-22 21:17 IST` | **Macro Regime:** `NORMAL | VIX +1.94% | DXY -0.09% | USDINR ₹92.78`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹93,848.40`** (🔴 **Net P&L:** `-₹6,151.60` / `-6.15%` | **Fees Paid:** `₹4,970.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹93,806.40 | Net P&L: -₹6,193.60 (-6.19%) | Cash: ₹62,479.44 | Margin: ₹31,431.96
-- OPEN [GOLDPETAL] SHORT x21 | Entry ₹12,473.00 -> Live ₹12,478.00 | P&L: -₹105.00
+- EQUITY  | ₹93,848.40 | Net P&L: -₹6,151.60 (-6.15%) | Cash: ₹41,573.19 | Margin: ₹52,338.21
+- OPEN [GOLDPETAL] SHORT x21 | Entry ₹12,473.00 -> Live ₹12,476.00 | P&L: -₹63.00
++ OPEN [NATGASMINI] LONG x1 | Entry ₹334.50 -> Live ₹334.50 | P&L: ₹0.00
 ```
 
-## Active Open Positions (1)
+## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **GOLDPETAL** (`GOLD`) | SHORT (x21) | ₹31,431.96 | ₹12,473.00 | **₹12,478.00** | ₹12,538.80 | ₹12,374.30 / ₹12,288.76 | 🔴 **-₹105.00** |
+| **GOLDPETAL** (`GOLD`) | SHORT (x21) | ₹31,431.96 | ₹12,473.00 | **₹12,476.00** | ₹12,538.80 | ₹12,374.30 / ₹12,288.76 | 🔴 **-₹63.00** |
+| **NATGASMINI** (`NATURALGAS`) | LONG (x1) | ₹20,906.25 | ₹334.50 | **₹334.50** | ₹328.91 | ₹342.88 / ₹350.15 | 🟢 **₹0.00** |
 
 ## Recent Closed Trades (31)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -47,6 +49,8 @@
 | **CRUDEOILM** | SHORT x1 | ₹7,611.00 → ₹7,677.00 | STOP_LOSS | ₹90.00 | 🔴 **-₹750.00** | 2026-12-09 19:15 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-22 21:17 IST]** OPENED [NATGASMINI] LONG x1 @ ₹334.50 | Margin ₹20,906 | SL ₹328.91 | T1 ₹342.88 | T2 ₹350.15
+- **[2026-12-22 21:17 IST]** SKIPPED [CRUDEOILM]: Overbought (1H RSI 73.7, 15m RSI 65.9) — skipping chase.
 - **[2026-12-22 20:18 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.7, 15m RSI 48.3).
 - **[2026-12-22 20:18 IST]** SKIPPED [CRUDEOILM]: Overbought (1H RSI 68.2, 15m RSI 58.7) — skipping chase.
 - **[2026-12-22 20:15 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 56.7, 15m RSI 49.5).
@@ -65,5 +69,3 @@
 - **[2026-12-22 20:00 IST]** SKIPPED [CRUDEOILM]: Overbought (1H RSI 78.2, 15m RSI 70.5) — skipping chase.
 - **[2026-12-22 19:57 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 53.1, 15m RSI 45.5).
 - **[2026-12-22 19:57 IST]** SKIPPED [CRUDEOILM]: Overbought (1H RSI 76.2, 15m RSI 68.4) — skipping chase.
-- **[2026-12-22 19:54 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 52.6, 15m RSI 44.9).
-- **[2026-12-22 19:54 IST]** SKIPPED [CRUDEOILM]: Overbought (1H RSI 77.9, 15m RSI 70.6) — skipping chase.
