@@ -8,21 +8,21 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-22 15:12 IST` | **Macro Regime:** `NORMAL | VIX +3.06% | DXY -0.07% | USDINR ₹92.75`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹96,642.79`** (🔴 **Net P&L:** `-₹3,357.21` / `-3.36%` | **Fees Paid:** `₹3,650.00`)
+- **Updated:** `2026-12-22 15:14 IST` | **Macro Regime:** `NORMAL | VIX +2.88% | DXY -0.06% | USDINR ₹92.75`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹96,652.79`** (🔴 **Net P&L:** `-₹3,347.21` / `-3.35%` | **Fees Paid:** `₹3,650.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹96,642.79 | Net P&L: -₹3,357.21 (-3.36%) | Cash: ₹36,866.13 | Margin: ₹59,535.66
+- EQUITY  | ₹96,652.79 | Net P&L: -₹3,347.21 (-3.35%) | Cash: ₹36,866.13 | Margin: ₹59,535.66
 + OPEN [GOLDPETAL] SHORT x23 | Entry ₹12,411.00 -> Live ₹12,404.00 | P&L: +₹161.00
-+ OPEN [CRUDEOILM] LONG x1 | Entry ₹7,661.00 -> Live ₹7,669.00 | P&L: +₹80.00
++ OPEN [CRUDEOILM] LONG x1 | Entry ₹7,661.00 -> Live ₹7,670.00 | P&L: +₹90.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | **GOLDPETAL** (`GOLD`) | SHORT (x23) | ₹34,254.36 | ₹12,411.00 | **₹12,404.00** | ₹12,471.71 | ₹12,319.93 / ₹12,241.01 | 🟢 **+₹161.00** |
-| **CRUDEOILM** (`CRUDEOIL`) | LONG (x1) | ₹25,281.30 | ₹7,661.00 | **₹7,669.00** | ₹7,608.17 | ₹7,740.24 / ₹7,808.92 | 🟢 **+₹80.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | LONG (x1) | ₹25,281.30 | ₹7,661.00 | **₹7,670.00** | ₹7,608.17 | ₹7,740.24 / ₹7,808.92 | 🟢 **+₹90.00** |
 
 ## Recent Closed Trades (27)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -49,6 +49,7 @@
 | **NATGASMINI** | LONG x1 | ₹333.60 → ₹336.00 | BREAKEVEN_TRAIL_STOP | ₹80.00 | 🟢 **+₹520.00** | 2026-12-08 23:34 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-22 15:14 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,122 (cap ₹1,112) or margin ₹20,981 exceeds safe budget.
 - **[2026-12-22 15:11 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,122 (cap ₹1,114) or margin ₹20,969 exceeds safe budget.
 - **[2026-12-22 15:08 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,128 (cap ₹1,114) or margin ₹20,988 exceeds safe budget.
 - **[2026-12-22 15:05 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,125 (cap ₹1,115) or margin ₹21,019 exceeds safe budget.
@@ -68,4 +69,3 @@
 - **[2026-12-22 14:22 IST]** SKIPPED [NATGASMINI] LONG: 1-lot risk ₹1,158 (cap ₹1,110) or margin ₹20,906 exceeds safe budget.
 - **[2026-12-22 14:19 IST]** SKIPPED [NATGASMINI]: Extended above 15m EMA20 (+0.92%) — waiting pullback.
 - **[2026-12-22 14:12 IST]** SKIPPED [NATGASMINI]: Extended above 15m EMA20 (+0.96%) — waiting pullback.
-- **[2026-12-22 14:12 IST]** OPENED [CRUDEOILM] LONG x1 @ ₹7,661.00 | Margin ₹25,281 | SL ₹7,608.17 | T1 ₹7,740.24 | T2 ₹7,808.92
