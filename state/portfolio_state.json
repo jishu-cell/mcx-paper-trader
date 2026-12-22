@@ -3,19 +3,19 @@
   "session_date_ist": "2026-12-22",
   "market_close_ist": "2026-12-22 23:55 IST",
   "auto_squareoff_ist": "2026-12-22 23:40 IST",
-  "last_updated_ist": "2026-12-22 14:11 IST",
+  "last_updated_ist": "2026-12-22 14:13 IST",
   "starting_capital": 100000.0,
-  "equity": 96608.79,
-  "cash_inr": 62147.43,
-  "margin_used_inr": 34254.36,
+  "equity": 96539.79,
+  "cash_inr": 36866.13,
+  "margin_used_inr": 59535.66,
   "realized_pnl_inr": -3598.21,
-  "unrealized_pnl_inr": 207.0,
+  "unrealized_pnl_inr": 138.0,
   "total_fees_inr": 3650.0,
   "peak_equity": 103747.24,
   "max_drawdown_pct": 7.98,
   "wins": 9,
   "losses": 16,
-  "macro_regime": "NORMAL | VIX +3.35% | DXY -0.06% | USDINR \u20b992.69",
+  "macro_regime": "NORMAL | VIX +3.35% | DXY -0.05% | USDINR \u20b992.68",
   "shock_mode": false,
   "open_trades": [
     {
@@ -31,7 +31,7 @@
       "margin_locked_inr": 34254.36,
       "fee_per_lot_inr": 25,
       "entry_inr": 12411.0,
-      "live_inr": 12402.0,
+      "live_inr": 12405.0,
       "best_inr": 12397.0,
       "initial_sl_inr": 12471.71,
       "sl_inr": 12471.71,
@@ -40,10 +40,37 @@
       "atr_inr": 43.36,
       "t1_done": false,
       "breakeven_armed": false,
-      "unrealized_pnl_inr": 207.0,
+      "unrealized_pnl_inr": 138.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-22 13:57 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 33.2, 15m RSI 40.2 | Risk \u20b91,396"
+    },
+    {
+      "id": "CRUDEOILM-141257",
+      "commodity": "CRUDEOIL",
+      "contract": "CRUDEOILM",
+      "tv_symbol": "MCX:CRUDEOILM1!",
+      "side": "LONG",
+      "lots_initial": 1,
+      "lots_open": 1,
+      "lot_multiplier": 10,
+      "margin_per_lot_inr": 25281.3,
+      "margin_locked_inr": 25281.3,
+      "fee_per_lot_inr": 90,
+      "entry_inr": 7661.0,
+      "live_inr": 7661.0,
+      "best_inr": 7661.0,
+      "initial_sl_inr": 7608.17,
+      "sl_inr": 7608.17,
+      "t1_inr": 7740.24,
+      "t2_inr": 7808.92,
+      "atr_inr": 37.74,
+      "t1_done": false,
+      "breakeven_armed": false,
+      "unrealized_pnl_inr": 0.0,
+      "partial_realized_inr": 0.0,
+      "opened_at_ist": "2026-12-22 14:12 IST",
+      "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 65.7, 15m RSI 71.1 | Risk \u20b9528"
     }
   ],
   "closed_trades": [
@@ -491,14 +518,6 @@
     }
   ],
   "equity_history": [
-    {
-      "time_ist": "2026-12-21 21:49 IST",
-      "equity": 97716.79
-    },
-    {
-      "time_ist": "2026-12-21 21:50 IST",
-      "equity": 97711.79
-    },
     {
       "time_ist": "2026-12-21 21:51 IST",
       "equity": 97801.79
@@ -970,17 +989,17 @@
     {
       "time_ist": "2026-12-22 14:11 IST",
       "equity": 96608.79
+    },
+    {
+      "time_ist": "2026-12-22 14:12 IST",
+      "equity": 96585.79
+    },
+    {
+      "time_ist": "2026-12-22 14:13 IST",
+      "equity": 96539.79
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-21 20:41 IST",
-      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 63.8, 15m RSI 65.0)."
-    },
-    {
-      "time_ist": "2026-12-21 20:44 IST",
-      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 64.2, 15m RSI 66.1)."
-    },
     {
       "time_ist": "2026-12-21 20:48 IST",
       "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 63.4, 15m RSI 64.8)."
@@ -1292,6 +1311,14 @@
     {
       "time_ist": "2026-12-22 14:09 IST",
       "message": "SKIPPED [NATGASMINI]: Overbought (1H RSI 68.4, 15m RSI 74.7) \u2014 skipping chase."
+    },
+    {
+      "time_ist": "2026-12-22 14:12 IST",
+      "message": "OPENED [CRUDEOILM] LONG x1 @ \u20b97,661.00 | Margin \u20b925,281 | SL \u20b97,608.17 | T1 \u20b97,740.24 | T2 \u20b97,808.92"
+    },
+    {
+      "time_ist": "2026-12-22 14:12 IST",
+      "message": "SKIPPED [NATGASMINI]: Extended above 15m EMA20 (+0.96%) \u2014 waiting pullback."
     }
   ],
   "audit_as_booked_snapshot": {
