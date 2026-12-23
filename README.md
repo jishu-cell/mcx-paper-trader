@@ -8,19 +8,19 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-23 23:34 IST` | **Macro Regime:** `NORMAL | VIX -5.06% | DXY +0.15% | USDINR ₹92.83`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹92,800.52`** (🔴 **Net P&L:** `-₹7,199.48` / `-7.20%` | **Fees Paid:** `₹5,725.00`)
+- **Updated:** `2026-12-23 23:36 IST` | **Macro Regime:** `NORMAL | VIX -4.94% | DXY +0.17% | USDINR ₹92.83`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹92,780.52`** (🔴 **Net P&L:** `-₹7,219.48` / `-7.22%` | **Fees Paid:** `₹5,725.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹92,800.52 | Net P&L: -₹7,199.48 (-7.20%) | Cash: ₹41,701.92 | Margin: ₹50,298.60
-+ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,621.00 -> Live ₹7,581.00 | P&L: +₹800.00
+- EQUITY  | ₹92,780.52 | Net P&L: -₹7,219.48 (-7.22%) | Cash: ₹41,701.92 | Margin: ₹50,298.60
++ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,621.00 -> Live ₹7,582.00 | P&L: +₹780.00
 ```
 
 ## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹50,298.60 | ₹7,621.00 | **₹7,581.00** | ₹7,614.07 | ₹7,528.81 / ₹7,448.91 | 🟢 **+₹800.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹50,298.60 | ₹7,621.00 | **₹7,582.00** | ₹7,614.07 | ₹7,528.81 / ₹7,448.91 | 🟢 **+₹780.00** |
 
 ## Recent Closed Trades (34)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -47,7 +47,7 @@
 | **NATGASMINI** | LONG x1 | ₹335.60 → ₹341.70 | EOD_2340_SQUARE_OFF | ₹80.00 | 🟢 **+₹1,445.00** | 2026-12-09 23:40 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-23 23:32 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
+- **[2026-12-23 23:35 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-23 23:13 IST]** CLOSED [GOLDPETAL] SHORT x6 (STOP_LOSS) | Entry ₹12,371.00 -> Exit ₹12,431.88 | Net P&L: -₹515.28
 - **[2026-12-23 22:07 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 22.8, 15m RSI 40.7) — avoiding short-into-bounce trap.
 - **[2026-12-23 22:04 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 22.6, 15m RSI 39.6) — avoiding short-into-bounce trap.
