@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-23",
   "market_close_ist": "2026-12-23 23:55 IST",
   "auto_squareoff_ist": "2026-12-23 23:40 IST",
-  "last_updated_ist": "2026-12-23 23:40 IST",
+  "last_updated_ist": "2026-12-23 23:42 IST",
   "starting_capital": 100000.0,
   "equity": 92760.52,
   "cash_inr": 92760.52,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 11.11,
   "wins": 12,
   "losses": 21,
-  "macro_regime": "NORMAL | VIX -4.82% | DXY +0.16% | USDINR \u20b992.83",
+  "macro_regime": "NORMAL | VIX -4.71% | DXY +0.16% | USDINR \u20b992.83",
   "shock_mode": false,
   "open_trades": [],
   "closed_trades": [
@@ -592,14 +592,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-23 16:23 IST",
-      "equity": 92515.8
-    },
-    {
-      "time_ist": "2026-12-23 16:24 IST",
-      "equity": 92515.8
-    },
-    {
       "time_ist": "2026-12-23 16:25 IST",
       "equity": 92515.8
     },
@@ -1070,13 +1062,17 @@
     {
       "time_ist": "2026-12-23 23:40 IST",
       "equity": 92760.52
+    },
+    {
+      "time_ist": "2026-12-23 23:41 IST",
+      "equity": 92760.52
+    },
+    {
+      "time_ist": "2026-12-23 23:42 IST",
+      "equity": 92760.52
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-23 16:28 IST",
-      "message": "SKIPPED [NATGASMINI]: Oversold (1H RSI 18.2, 15m RSI 12.8) \u2014 avoiding short-into-bounce trap."
-    },
     {
       "time_ist": "2026-12-23 16:28 IST",
       "message": "CAPITAL PROTECTED (\u20b992,515.80 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
@@ -1392,6 +1388,10 @@
     {
       "time_ist": "2026-12-23 23:40 IST",
       "message": "CLOSED [CRUDEOILM] SHORT x2 (EOD_2340_SQUARE_OFF) | Entry \u20b97,621.00 -> Exit \u20b97,574.00 | Net P&L: +\u20b9760.00"
+    },
+    {
+      "time_ist": "2026-12-23 23:41 IST",
+      "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
     }
   ],
   "audit_as_booked_snapshot": {
