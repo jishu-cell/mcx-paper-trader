@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-23 11:24 IST` | **Macro Regime:** `NORMAL | VIX +2.06% | DXY +0.12% | USDINR ₹92.83`
+- **Updated:** `2026-12-23 11:26 IST` | **Macro Regime:** `NORMAL | VIX +2.06% | DXY +0.14% | USDINR ₹92.85`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹93,672.90`** (🔴 **Net P&L:** `-₹6,327.10` / `-6.33%` | **Fees Paid:** `₹5,050.00`)
 
 ## Live Green/Red P&L Ticker
@@ -47,6 +47,8 @@
 | **NATGASMINI** | LONG x1 | ₹336.10 → ₹337.30 | BREAKEVEN_TRAIL_STOP | ₹80.00 | 🟢 **+₹220.00** | 2026-12-09 20:56 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-23 11:24 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.5, 15m RSI 53.2).
+- **[2026-12-23 11:24 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 56.5, 15m RSI 36.1).
 - **[2026-12-23 11:21 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.9, 15m RSI 53.6).
 - **[2026-12-23 11:21 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 54.8, 15m RSI 32.0).
 - **[2026-12-23 11:18 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.0, 15m RSI 52.4).
@@ -65,5 +67,3 @@
 - **[2026-12-23 10:59 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.8, 15m RSI 33.4).
 - **[2026-12-23 10:56 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.9, 15m RSI 54.5).
 - **[2026-12-23 10:56 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.4, 15m RSI 32.8).
-- **[2026-12-23 10:53 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.0, 15m RSI 57.0).
-- **[2026-12-23 10:53 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 55.5, 15m RSI 33.5).
