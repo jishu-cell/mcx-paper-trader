@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-23",
   "market_close_ist": "2026-12-23 23:55 IST",
   "auto_squareoff_ist": "2026-12-23 23:40 IST",
-  "last_updated_ist": "2026-12-23 09:23 IST",
+  "last_updated_ist": "2026-12-23 09:25 IST",
   "starting_capital": 100000.0,
   "equity": 93315.9,
   "cash_inr": 61001.94,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 10.64,
   "wins": 10,
   "losses": 20,
-  "macro_regime": "NORMAL | VIX +2.06% | DXY +0.04% | USDINR \u20b992.97",
+  "macro_regime": "NORMAL | VIX +2.06% | DXY +0.04% | USDINR \u20b992.94",
   "shock_mode": false,
   "open_trades": [
     {
@@ -572,14 +572,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-22 19:36 IST",
-      "equity": 96736.49
-    },
-    {
-      "time_ist": "2026-12-22 19:37 IST",
-      "equity": 96805.49
-    },
-    {
       "time_ist": "2026-12-22 19:38 IST",
       "equity": 96828.49
     },
@@ -1050,6 +1042,14 @@
     {
       "time_ist": "2026-12-23 09:23 IST",
       "equity": 93315.9
+    },
+    {
+      "time_ist": "2026-12-23 09:24 IST",
+      "equity": 93315.9
+    },
+    {
+      "time_ist": "2026-12-23 09:25 IST",
+      "equity": 93210.9
     }
   ],
   "decision_logs": [
