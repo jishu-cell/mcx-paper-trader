@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-23 23:51 IST` | **Macro Regime:** `NORMAL | VIX -4.76% | DXY +0.17% | USDINR ₹92.83`
+- **Updated:** `2026-12-24 09:49 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX -9.63% | DXY -0.13% | USDINR ₹92.82`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹92,760.52`** (🔴 **Net P&L:** `-₹7,239.48` / `-7.24%` | **Fees Paid:** `₹5,905.00`)
 
 ## Live Green/Red P&L Ticker
@@ -46,6 +46,11 @@
 | **NATGASMINI** | LONG x1 | ₹341.90 → ₹337.60 | STOP_LOSS | ₹80.00 | 🔴 **-₹1,155.00** | 2026-12-10 12:23 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-24 09:49 IST]** CAPITAL PROTECTED (₹92,760.52 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-24 09:49 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 28.0, 15m RSI 41.1).
+- **[2026-12-24 09:49 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 61.4, 15m RSI 62.0).
+- **[2026-12-24 09:49 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 36.6, 15m RSI 39.7).
+- **[2026-12-24 09:49 IST]** NEW MCX SESSION STARTED (2026-12-24 09:00 IST) — tracking 09:00-09:45 IST Opening Range.
 - **[2026-12-23 23:50 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-23 23:40 IST]** CLOSED [CRUDEOILM] SHORT x2 (EOD_2340_SQUARE_OFF) | Entry ₹7,621.00 -> Exit ₹7,574.00 | Net P&L: +₹760.00
 - **[2026-12-23 23:38 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
@@ -61,8 +66,3 @@
 - **[2026-12-23 18:41 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 17.9, 15m RSI 19.5) — avoiding short-into-bounce trap.
 - **[2026-12-23 18:41 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 49.0, 15m RSI 48.2).
 - **[2026-12-23 18:38 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 17.9, 15m RSI 19.2) — avoiding short-into-bounce trap.
-- **[2026-12-23 18:38 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.2, 15m RSI 46.1).
-- **[2026-12-23 18:36 IST]** PRE-EVENT SHIELD [CRUDEOILM] profit >= +0.20R ahead of US macro spike -> SL locked at Breakeven ₹7,621.00
-- **[2026-12-23 18:34 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 19.4, 15m RSI 22.5) — avoiding short-into-bounce trap.
-- **[2026-12-23 18:34 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 47.2, 15m RSI 43.5).
-- **[2026-12-23 18:31 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 22.6, 15m RSI 27.9) — avoiding short-into-bounce trap.
