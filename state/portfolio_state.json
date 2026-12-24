@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-24",
   "market_close_ist": "2026-12-24 23:55 IST",
   "auto_squareoff_ist": "2026-12-24 23:40 IST",
-  "last_updated_ist": "2026-12-24 11:18 IST",
+  "last_updated_ist": "2026-12-24 11:20 IST",
   "starting_capital": 100000.0,
   "equity": 92800.52,
   "cash_inr": 67947.82,
@@ -620,14 +620,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-23 23:23 IST",
-      "equity": 93140.52
-    },
-    {
-      "time_ist": "2026-12-23 23:24 IST",
-      "equity": 93220.52
-    },
-    {
       "time_ist": "2026-12-23 23:25 IST",
       "equity": 93260.52
     },
@@ -1098,17 +1090,17 @@
     {
       "time_ist": "2026-12-24 11:18 IST",
       "equity": 92770.52
+    },
+    {
+      "time_ist": "2026-12-24 11:19 IST",
+      "equity": 92780.52
+    },
+    {
+      "time_ist": "2026-12-24 11:20 IST",
+      "equity": 92800.52
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-23 23:13 IST",
-      "message": "CLOSED [GOLDPETAL] SHORT x6 (STOP_LOSS) | Entry \u20b912,371.00 -> Exit \u20b912,431.88 | Net P&L: -\u20b9515.28"
-    },
-    {
-      "time_ist": "2026-12-23 23:38 IST",
-      "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
-    },
     {
       "time_ist": "2026-12-23 23:40 IST",
       "message": "CLOSED [CRUDEOILM] SHORT x2 (EOD_2340_SQUARE_OFF) | Entry \u20b97,621.00 -> Exit \u20b97,574.00 | Net P&L: +\u20b9760.00"
@@ -1419,6 +1411,14 @@
     },
     {
       "time_ist": "2026-12-24 11:16 IST",
+      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 27.7, 15m RSI 41.2)."
+    },
+    {
+      "time_ist": "2026-12-24 11:19 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 65.2, 15m RSI 68.5)."
+    },
+    {
+      "time_ist": "2026-12-24 11:19 IST",
       "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 27.7, 15m RSI 41.2)."
     }
   ],
