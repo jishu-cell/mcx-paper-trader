@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-24 21:58 IST` | **Macro Regime:** `NORMAL | VIX -4.40% | DXY -0.25% | USDINR ₹92.83`
+- **Updated:** `2026-12-24 22:00 IST` | **Macro Regime:** `NORMAL | VIX -4.59% | DXY -0.26% | USDINR ₹92.83`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹92,670.52`** (🔴 **Net P&L:** `-₹7,329.48` / `-7.33%` | **Fees Paid:** `₹5,995.00`)
 
 ## Live Green/Red P&L Ticker
@@ -46,6 +46,10 @@
 | **CRUDEOILM** | SHORT x2 | ₹7,600.00 → ₹7,664.00 | STOP_LOSS | ₹180.00 | 🔴 **-₹1,460.00** | 2026-12-10 15:31 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-24 21:58 IST]** CAPITAL PROTECTED (₹92,670.52 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-24 21:58 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 22.7, 15m RSI 34.0) — avoiding short-into-bounce trap.
+- **[2026-12-24 21:58 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 59.9, 15m RSI 52.9).
+- **[2026-12-24 21:58 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 39.4, 15m RSI 51.9).
 - **[2026-12-24 21:55 IST]** CAPITAL PROTECTED (₹92,670.52 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-24 21:55 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 21.8, 15m RSI 32.2) — avoiding short-into-bounce trap.
 - **[2026-12-24 21:55 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 59.9, 15m RSI 53.5).
@@ -62,7 +66,3 @@
 - **[2026-12-24 20:37 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 19.5, 15m RSI 14.8) — avoiding short-into-bounce trap.
 - **[2026-12-24 20:37 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 61.9, 15m RSI 59.0).
 - **[2026-12-24 20:34 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 19.6, 15m RSI 15.1) — avoiding short-into-bounce trap.
-- **[2026-12-24 20:34 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 59.7, 15m RSI 56.5).
-- **[2026-12-24 18:51 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
-- **[2026-12-24 18:41 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 27.7, 15m RSI 41.2).
-- **[2026-12-24 18:41 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 65.2, 15m RSI 68.5).
