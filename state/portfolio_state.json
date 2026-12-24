@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-24",
   "market_close_ist": "2026-12-24 23:55 IST",
   "auto_squareoff_ist": "2026-12-24 23:40 IST",
-  "last_updated_ist": "2026-12-24 18:44 IST",
+  "last_updated_ist": "2026-12-24 18:46 IST",
   "starting_capital": 100000.0,
   "equity": 92860.52,
   "cash_inr": 67947.82,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 11.14,
   "wins": 12,
   "losses": 21,
-  "macro_regime": "NORMAL | VIX -0.45% | DXY -0.14% | USDINR \u20b992.92",
+  "macro_regime": "NORMAL | VIX -0.51% | DXY -0.15% | USDINR \u20b992.92",
   "shock_mode": false,
   "open_trades": [
     {
@@ -620,14 +620,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-24 16:45 IST",
-      "equity": 92260.52
-    },
-    {
-      "time_ist": "2026-12-24 16:46 IST",
-      "equity": 92240.52
-    },
-    {
       "time_ist": "2026-12-24 16:47 IST",
       "equity": 92260.52
     },
@@ -1098,13 +1090,17 @@
     {
       "time_ist": "2026-12-24 18:44 IST",
       "equity": 92860.52
+    },
+    {
+      "time_ist": "2026-12-24 18:45 IST",
+      "equity": 92850.52
+    },
+    {
+      "time_ist": "2026-12-24 18:46 IST",
+      "equity": 92850.52
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-24 16:41 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 27.7, 15m RSI 41.2)."
-    },
     {
       "time_ist": "2026-12-24 16:44 IST",
       "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 65.2, 15m RSI 68.5)."
@@ -1420,6 +1416,10 @@
     {
       "time_ist": "2026-12-24 18:41 IST",
       "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 27.7, 15m RSI 41.2)."
+    },
+    {
+      "time_ist": "2026-12-24 18:45 IST",
+      "message": "WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) \u2014 waiting for spike to settle."
     }
   ],
   "audit_as_booked_snapshot": {
