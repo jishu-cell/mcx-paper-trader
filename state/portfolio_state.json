@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-24",
   "market_close_ist": "2026-12-24 23:55 IST",
   "auto_squareoff_ist": "2026-12-24 23:40 IST",
-  "last_updated_ist": "2026-12-25 18:31 IST",
+  "last_updated_ist": "2026-12-25 18:42 IST",
   "starting_capital": 100000.0,
   "equity": 93210.52,
   "cash_inr": 42979.12,
@@ -34,12 +34,12 @@
       "live_inr": 7502.0,
       "best_inr": 7502.0,
       "initial_sl_inr": 7580.25,
-      "sl_inr": 7580.25,
+      "sl_inr": 7529.0,
       "t1_inr": 7452.12,
       "t2_inr": 7385.5,
       "atr_inr": 36.61,
       "t1_done": false,
-      "breakeven_armed": false,
+      "breakeven_armed": true,
       "unrealized_pnl_inr": 540.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-24 22:11 IST",
@@ -636,10 +636,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-24 18:32 IST",
-      "equity": 92840.52
-    },
-    {
       "time_ist": "2026-12-24 18:33 IST",
       "equity": 92840.52
     },
@@ -1114,13 +1110,13 @@
     {
       "time_ist": "2026-12-25 18:31 IST",
       "equity": 93210.52
+    },
+    {
+      "time_ist": "2026-12-25 18:42 IST",
+      "equity": 93210.52
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-24 17:58 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 27.7, 15m RSI 41.2)."
-    },
     {
       "time_ist": "2026-12-24 18:01 IST",
       "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 65.2, 15m RSI 68.5)."
@@ -1436,6 +1432,10 @@
     {
       "time_ist": "2026-12-24 22:45 IST",
       "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
+    },
+    {
+      "time_ist": "2026-12-25 18:42 IST",
+      "message": "PRE-EVENT SHIELD [CRUDEOILM] profit >= +0.20R ahead of US macro spike -> SL locked at Breakeven \u20b97,529.00"
     }
   ],
   "audit_as_booked_snapshot": {

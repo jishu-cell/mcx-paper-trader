@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-25 18:31 IST` | **Macro Regime:** `NORMAL | VIX -5.48% | DXY -0.29% | USDINR ₹92.93`
+- **Updated:** `2026-12-25 18:42 IST` | **Macro Regime:** `NORMAL | VIX -5.48% | DXY -0.29% | USDINR ₹92.93`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹93,210.52`** (🔴 **Net P&L:** `-₹6,789.48` / `-6.79%` | **Fees Paid:** `₹5,995.00`)
 
 ## Live Green/Red P&L Ticker
@@ -20,7 +20,7 @@
 ## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹49,691.40 | ₹7,529.00 | **₹7,502.00** | ₹7,580.25 | ₹7,452.12 / ₹7,385.50 | 🟢 **+₹540.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹49,691.40 | ₹7,529.00 | **₹7,502.00** | ₹7,529.00 | ₹7,452.12 / ₹7,385.50 | 🟢 **+₹540.00** |
 
 ## Recent Closed Trades (36)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -47,6 +47,7 @@
 | **CRUDEOILM** | SHORT x2 | ₹7,600.00 → ₹7,664.00 | STOP_LOSS | ₹180.00 | 🔴 **-₹1,460.00** | 2026-12-10 15:31 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-25 18:42 IST]** PRE-EVENT SHIELD [CRUDEOILM] profit >= +0.20R ahead of US macro spike -> SL locked at Breakeven ₹7,529.00
 - **[2026-12-24 22:45 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-24 22:29 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 23.9, 15m RSI 37.0) — avoiding short-into-bounce trap.
 - **[2026-12-24 22:29 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 57.8, 15m RSI 49.8).
@@ -66,4 +67,3 @@
 - **[2026-12-24 22:08 IST]** CAPITAL PROTECTED (₹92,670.52 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-24 22:08 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 22.0, 15m RSI 32.5) — avoiding short-into-bounce trap.
 - **[2026-12-24 22:08 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 59.8, 15m RSI 52.9).
-- **[2026-12-24 22:08 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 37.4, 15m RSI 48.6).
