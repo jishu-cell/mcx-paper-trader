@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-24",
   "market_close_ist": "2026-12-24 23:55 IST",
   "auto_squareoff_ist": "2026-12-24 23:40 IST",
-  "last_updated_ist": "2026-12-26 17:15 IST",
+  "last_updated_ist": "2026-12-26 18:29 IST",
   "starting_capital": 100000.0,
   "equity": 93030.52,
   "cash_inr": 93030.52,
@@ -624,14 +624,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-24 22:22 IST",
-      "equity": 92850.52
-    },
-    {
-      "time_ist": "2026-12-24 22:23 IST",
-      "equity": 92850.52
-    },
-    {
       "time_ist": "2026-12-24 22:24 IST",
       "equity": 92810.52
     },
@@ -1101,6 +1093,14 @@
     },
     {
       "time_ist": "2026-12-26 17:15 IST",
+      "equity": 93030.52
+    },
+    {
+      "time_ist": "2026-12-26 17:26 IST",
+      "equity": 93030.52
+    },
+    {
+      "time_ist": "2026-12-26 18:29 IST",
       "equity": 93030.52
     }
   ],
