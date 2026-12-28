@@ -1,9 +1,9 @@
 {
   "started_at_ist": "2026-12-04 15:53 IST",
-  "session_date_ist": "2026-12-24",
-  "market_close_ist": "2026-12-24 23:55 IST",
-  "auto_squareoff_ist": "2026-12-24 23:40 IST",
-  "last_updated_ist": "2026-12-28 08:56 IST",
+  "session_date_ist": "2026-12-28",
+  "market_close_ist": "2026-12-28 23:55 IST",
+  "auto_squareoff_ist": "2026-12-28 23:40 IST",
+  "last_updated_ist": "2026-12-28 09:00 IST",
   "starting_capital": 100000.0,
   "equity": 93030.52,
   "cash_inr": 93030.52,
@@ -624,10 +624,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-25 22:26 IST",
-      "equity": 93210.52
-    },
-    {
       "time_ist": "2026-12-25 22:36 IST",
       "equity": 93210.52
     },
@@ -1102,17 +1098,13 @@
     {
       "time_ist": "2026-12-28 08:56 IST",
       "equity": 93030.52
+    },
+    {
+      "time_ist": "2026-12-28 09:00 IST",
+      "equity": 93030.52
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-24 18:01 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 27.7, 15m RSI 41.2)."
-    },
-    {
-      "time_ist": "2026-12-24 18:04 IST",
-      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 65.2, 15m RSI 68.5)."
-    },
     {
       "time_ist": "2026-12-24 18:04 IST",
       "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 27.7, 15m RSI 41.2)."
@@ -1424,6 +1416,14 @@
     {
       "time_ist": "2026-12-25 23:40 IST",
       "message": "CLOSED [CRUDEOILM] SHORT x2 (EOD_2340_SQUARE_OFF) | Entry \u20b97,529.00 -> Exit \u20b97,502.00 | Net P&L: +\u20b9360.00"
+    },
+    {
+      "time_ist": "2026-12-28 09:00 IST",
+      "message": "NEW MCX SESSION STARTED (2026-12-28 09:00 IST) \u2014 tracking 09:00-09:45 IST Opening Range."
+    },
+    {
+      "time_ist": "2026-12-28 09:00 IST",
+      "message": "CAPITAL PROTECTED (\u20b993,030.52 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     }
   ],
   "audit_as_booked_snapshot": {
