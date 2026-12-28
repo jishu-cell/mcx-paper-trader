@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-28 09:50 IST` | **Macro Regime:** `NORMAL | VIX -5.48% | DXY +0.29% | USDINR ₹93.17`
+- **Updated:** `2026-12-28 09:52 IST` | **Macro Regime:** `NORMAL | VIX -5.48% | DXY +0.27% | USDINR ₹93.18`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹93,030.52`** (🔴 **Net P&L:** `-₹6,969.48` / `-6.97%` | **Fees Paid:** `₹6,175.00`)
 
 ## Live Green/Red P&L Ticker
@@ -46,6 +46,10 @@
 | **CRUDEOILM** | SHORT x2 | ₹7,014.00 → ₹7,078.32 | STOP_LOSS | ₹180.00 | 🔴 **-₹1,466.40** | 2026-12-18 08:12 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-28 09:52 IST]** CAPITAL PROTECTED (₹93,030.52 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-28 09:52 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 20.3, 15m RSI 20.0).
+- **[2026-12-28 09:52 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 38.9, 15m RSI 31.9).
+- **[2026-12-28 09:52 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.6, 15m RSI 57.9).
 - **[2026-12-28 09:49 IST]** CAPITAL PROTECTED (₹93,030.52 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-28 09:49 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 20.1, 15m RSI 19.3).
 - **[2026-12-28 09:49 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 37.4, 15m RSI 29.1).
@@ -62,7 +66,3 @@
 - **[2026-12-28 09:40 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 20.4, 15m RSI 20.3).
 - **[2026-12-28 09:40 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 36.9, 15m RSI 27.9).
 - **[2026-12-28 09:40 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.7, 15m RSI 55.7).
-- **[2026-12-28 09:37 IST]** CAPITAL PROTECTED (₹93,030.52 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
-- **[2026-12-28 09:00 IST]** NEW MCX SESSION STARTED (2026-12-28 09:00 IST) — tracking 09:00-09:45 IST Opening Range.
-- **[2026-12-25 23:40 IST]** CLOSED [CRUDEOILM] SHORT x2 (EOD_2340_SQUARE_OFF) | Entry ₹7,529.00 -> Exit ₹7,502.00 | Net P&L: +₹360.00
-- **[2026-12-25 18:42 IST]** PRE-EVENT SHIELD [CRUDEOILM] profit >= +0.20R ahead of US macro spike -> SL locked at Breakeven ₹7,529.00
