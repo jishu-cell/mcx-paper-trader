@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-28",
   "market_close_ist": "2026-12-28 23:55 IST",
   "auto_squareoff_ist": "2026-12-28 23:40 IST",
-  "last_updated_ist": "2026-12-28 23:08 IST",
+  "last_updated_ist": "2026-12-28 23:10 IST",
   "starting_capital": 100000.0,
   "equity": 94133.52,
   "cash_inr": 54602.44,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 11.14,
   "wins": 13,
   "losses": 22,
-  "macro_regime": "SHOCK_VOLATILITY | VIX +7.56% | DXY +0.38% | USDINR \u20b993.48",
+  "macro_regime": "SHOCK_VOLATILITY | VIX +7.42% | DXY +0.38% | USDINR \u20b993.48",
   "shock_mode": true,
   "open_trades": [
     {
@@ -679,14 +679,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-28 20:15 IST",
-      "equity": 93100.52
-    },
-    {
-      "time_ist": "2026-12-28 20:16 IST",
-      "equity": 93080.52
-    },
-    {
       "time_ist": "2026-12-28 20:17 IST",
       "equity": 93140.52
     },
@@ -1157,6 +1149,14 @@
     {
       "time_ist": "2026-12-28 23:08 IST",
       "equity": 94164.52
+    },
+    {
+      "time_ist": "2026-12-28 23:09 IST",
+      "equity": 94145.52
+    },
+    {
+      "time_ist": "2026-12-28 23:10 IST",
+      "equity": 94085.52
     }
   ],
   "decision_logs": [
@@ -1477,7 +1477,7 @@
       "message": "SKIPPED [NATGASMINI]: Oversold (1H RSI 15.6, 15m RSI 18.8) \u2014 avoiding short-into-bounce trap."
     },
     {
-      "time_ist": "2026-12-28 23:06 IST",
+      "time_ist": "2026-12-28 23:09 IST",
       "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
     }
   ],
