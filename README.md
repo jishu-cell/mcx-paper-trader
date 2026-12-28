@@ -8,20 +8,20 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-28 22:33 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +8.77% | DXY +0.34% | USDINR ₹93.48`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹93,806.52`** (🔴 **Net P&L:** `-₹6,193.48` / `-6.19%` | **Fees Paid:** `₹6,175.00`)
+- **Updated:** `2026-12-28 22:36 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +8.10% | DXY +0.34% | USDINR ₹93.48`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹93,876.52`** (🔴 **Net P&L:** `-₹6,123.48` / `-6.12%` | **Fees Paid:** `₹6,175.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹93,806.52 | Net P&L: -₹6,193.48 (-6.19%) | Cash: ₹54,602.44 | Margin: ₹38,428.08
-+ OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,534.00 -> Live ₹7,460.00 | P&L: +₹740.00
+- EQUITY  | ₹93,876.52 | Net P&L: -₹6,123.48 (-6.12%) | Cash: ₹54,602.44 | Margin: ₹38,428.08
++ OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,534.00 -> Live ₹7,453.00 | P&L: +₹810.00
 + OPEN [GOLDPETAL] SHORT x9 | Entry ₹12,561.00 -> Live ₹12,557.00 | P&L: +₹36.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹24,862.20 | ₹7,534.00 | **₹7,460.00** | ₹7,492.22 | ₹7,406.88 / ₹7,296.70 | 🟢 **+₹740.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹24,862.20 | ₹7,534.00 | **₹7,453.00** | ₹7,492.22 | ₹7,406.88 / ₹7,296.70 | 🟢 **+₹810.00** |
 | **GOLDPETAL** (`GOLD`) | SHORT (x9) | ₹13,565.88 | ₹12,561.00 | **₹12,557.00** | ₹12,646.08 | ₹12,433.38 / ₹12,322.78 | 🟢 **+₹36.00** |
 
 ## Recent Closed Trades (37)
@@ -49,7 +49,7 @@
 | **CRUDEOILM** | SHORT x2 | ₹7,014.00 → ₹7,078.32 | STOP_LOSS | ₹180.00 | 🔴 **-₹1,466.40** | 2026-12-18 08:12 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-28 22:32 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
+- **[2026-12-28 22:35 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-28 22:28 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 15.6, 15m RSI 18.8) — avoiding short-into-bounce trap.
 - **[2026-12-28 22:25 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 16.1, 15m RSI 22.4) — avoiding short-into-bounce trap.
 - **[2026-12-28 22:22 IST]** SKIPPED [NATGASMINI]: Oversold (1H RSI 15.5, 15m RSI 18.7) — avoiding short-into-bounce trap.
