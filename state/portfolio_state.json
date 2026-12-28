@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-28",
   "market_close_ist": "2026-12-28 23:55 IST",
   "auto_squareoff_ist": "2026-12-28 23:40 IST",
-  "last_updated_ist": "2026-12-28 15:30 IST",
+  "last_updated_ist": "2026-12-28 15:32 IST",
   "starting_capital": 100000.0,
   "equity": 93030.52,
   "cash_inr": 93030.52,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 11.14,
   "wins": 13,
   "losses": 22,
-  "macro_regime": "SHOCK_VOLATILITY | VIX +16.13% | DXY +0.28% | USDINR \u20b993.49",
+  "macro_regime": "SHOCK_VOLATILITY | VIX +16.06% | DXY +0.29% | USDINR \u20b993.50",
   "shock_mode": true,
   "open_trades": [],
   "closed_trades": [
@@ -624,14 +624,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-28 10:52 IST",
-      "equity": 93030.52
-    },
-    {
-      "time_ist": "2026-12-28 10:53 IST",
-      "equity": 93030.52
-    },
-    {
       "time_ist": "2026-12-28 10:54 IST",
       "equity": 93030.52
     },
@@ -1102,25 +1094,17 @@
     {
       "time_ist": "2026-12-28 15:30 IST",
       "equity": 93030.52
+    },
+    {
+      "time_ist": "2026-12-28 15:31 IST",
+      "equity": 93030.52
+    },
+    {
+      "time_ist": "2026-12-28 15:32 IST",
+      "equity": 93030.52
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-28 13:46 IST",
-      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 47.8, 15m RSI 51.1)."
-    },
-    {
-      "time_ist": "2026-12-28 13:46 IST",
-      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 43.6, 15m RSI 42.1)."
-    },
-    {
-      "time_ist": "2026-12-28 13:46 IST",
-      "message": "SKIPPED [NATGASMINI]: Oversold (1H RSI 17.5, 15m RSI 17.6) \u2014 avoiding short-into-bounce trap."
-    },
-    {
-      "time_ist": "2026-12-28 13:46 IST",
-      "message": "CAPITAL PROTECTED (\u20b993,030.52 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
-    },
     {
       "time_ist": "2026-12-28 13:49 IST",
       "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 47.0, 15m RSI 49.3)."
@@ -1423,6 +1407,22 @@
     },
     {
       "time_ist": "2026-12-28 15:28 IST",
+      "message": "CAPITAL PROTECTED (\u20b993,030.52 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-28 15:31 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 49.7, 15m RSI 52.2)."
+    },
+    {
+      "time_ist": "2026-12-28 15:31 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 46.2, 15m RSI 49.4)."
+    },
+    {
+      "time_ist": "2026-12-28 15:31 IST",
+      "message": "SKIPPED [NATGASMINI]: Oversold (1H RSI 21.7, 15m RSI 33.7) \u2014 avoiding short-into-bounce trap."
+    },
+    {
+      "time_ist": "2026-12-28 15:31 IST",
       "message": "CAPITAL PROTECTED (\u20b993,030.52 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     }
   ],
