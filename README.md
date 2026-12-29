@@ -8,19 +8,21 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-29 19:16 IST` | **Macro Regime:** `NORMAL | VIX +2.33% | DXY +0.06% | USDINR ₹93.57`
+- **Updated:** `2026-12-29 19:18 IST` | **Macro Regime:** `NORMAL | VIX +2.40% | DXY +0.06% | USDINR ₹93.57`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹93,677.60`** (🔴 **Net P&L:** `-₹6,322.40` / `-6.32%` | **Fees Paid:** `₹6,640.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹93,677.60 | Net P&L: -₹6,322.40 (-6.32%) | Cash: ₹42,315.00 | Margin: ₹49,902.60
+- EQUITY  | ₹93,677.60 | Net P&L: -₹6,322.40 (-6.32%) | Cash: ₹31,741.92 | Margin: ₹60,475.68
 + OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,561.00 -> Live ₹7,488.00 | P&L: +₹1,460.00
++ OPEN [GOLDPETAL] SHORT x7 | Entry ₹12,587.00 -> Live ₹12,587.00 | P&L: ₹0.00
 ```
 
-## Active Open Positions (1)
+## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹49,902.60 | ₹7,561.00 | **₹7,488.00** | ₹7,527.21 | ₹7,471.82 / ₹7,394.54 | 🟢 **+₹1,460.00** |
+| **GOLDPETAL** (`GOLD`) | SHORT (x7) | ₹10,573.08 | ₹12,587.00 | **₹12,587.00** | ₹12,646.79 | ₹12,497.32 / ₹12,419.59 | 🟢 **₹0.00** |
 
 ## Recent Closed Trades (40)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -47,6 +49,8 @@
 | **GOLDPETAL** | SHORT x6 | ₹12,661.00 → ₹12,587.00 | EOD_2340_SQUARE_OFF | ₹150.00 | 🟢 **+₹294.00** | 2026-12-18 23:40 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-29 19:18 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 31.6, 15m RSI 42.4).
+- **[2026-12-29 19:18 IST]** OPENED [GOLDPETAL] SHORT x7 @ ₹12,587.00 | Margin ₹10,573 | SL ₹12,646.79 | T1 ₹12,497.32 | T2 ₹12,419.59
 - **[2026-12-29 19:15 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
 - **[2026-12-29 19:01 IST]** CLOSED [GOLDPETAL] SHORT x6 (BREAKEVEN_TRAIL_STOP) | Entry ₹12,588.00 -> Exit ₹12,588.00 | Net P&L: -₹150.00
 - **[2026-12-29 18:59 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
@@ -65,5 +69,3 @@
 - **[2026-12-29 18:07 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 35.4, 15m RSI 51.5).
 - **[2026-12-29 18:04 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 35.8, 15m RSI 54.4).
 - **[2026-12-29 18:01 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 36.4, 15m RSI 55.9).
-- **[2026-12-29 17:58 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 35.4, 15m RSI 52.8).
-- **[2026-12-29 17:55 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 37.5, 15m RSI 58.9).
