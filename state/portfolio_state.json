@@ -3,13 +3,13 @@
   "session_date_ist": "2026-12-29",
   "market_close_ist": "2026-12-29 23:55 IST",
   "auto_squareoff_ist": "2026-12-29 23:40 IST",
-  "last_updated_ist": "2026-12-29 18:23 IST",
+  "last_updated_ist": "2026-12-29 18:25 IST",
   "starting_capital": 100000.0,
-  "equity": 93931.6,
+  "equity": 93963.6,
   "cash_inr": 33401.64,
   "margin_used_inr": 58965.96,
   "realized_pnl_inr": -7632.4,
-  "unrealized_pnl_inr": 1564.0,
+  "unrealized_pnl_inr": 1596.0,
   "total_fees_inr": 6490.0,
   "peak_equity": 103747.24,
   "max_drawdown_pct": 11.14,
@@ -31,7 +31,7 @@
       "margin_locked_inr": 49902.6,
       "fee_per_lot_inr": 90,
       "entry_inr": 7561.0,
-      "live_inr": 7490.0,
+      "live_inr": 7489.0,
       "best_inr": 7479.0,
       "initial_sl_inr": 7620.45,
       "sl_inr": 7534.21,
@@ -40,7 +40,7 @@
       "atr_inr": 42.47,
       "t1_done": false,
       "breakeven_armed": true,
-      "unrealized_pnl_inr": 1420.0,
+      "unrealized_pnl_inr": 1440.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-29 16:16 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 47.5, 15m RSI 45.1 | Risk \u20b91,189"
@@ -58,7 +58,7 @@
       "margin_locked_inr": 9063.36,
       "fee_per_lot_inr": 25,
       "entry_inr": 12588.0,
-      "live_inr": 12564.0,
+      "live_inr": 12562.0,
       "best_inr": 12561.0,
       "initial_sl_inr": 12649.76,
       "sl_inr": 12649.76,
@@ -67,7 +67,7 @@
       "atr_inr": 44.11,
       "t1_done": false,
       "breakeven_armed": false,
-      "unrealized_pnl_inr": 144.0,
+      "unrealized_pnl_inr": 156.0,
       "partial_realized_inr": 0.0,
       "opened_at_ist": "2026-12-29 16:16 IST",
       "rationale": "ORB+1H/1D EMA20 aligned | 1H RSI 40.1, 15m RSI 30.5 | Risk \u20b9371"
@@ -711,14 +711,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-29 12:30 IST",
-      "equity": 92367.6
-    },
-    {
-      "time_ist": "2026-12-29 12:31 IST",
-      "equity": 92367.6
-    },
-    {
       "time_ist": "2026-12-29 12:32 IST",
       "equity": 92367.6
     },
@@ -1189,6 +1181,14 @@
     {
       "time_ist": "2026-12-29 18:23 IST",
       "equity": 93913.6
+    },
+    {
+      "time_ist": "2026-12-29 18:24 IST",
+      "equity": 93951.6
+    },
+    {
+      "time_ist": "2026-12-29 18:25 IST",
+      "equity": 93963.6
     }
   ],
   "decision_logs": [
