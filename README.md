@@ -8,19 +8,19 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-29 19:03 IST` | **Macro Regime:** `NORMAL | VIX +2.59% | DXY +0.07% | USDINR ₹93.57`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹93,737.60`** (🔴 **Net P&L:** `-₹6,262.40` / `-6.26%` | **Fees Paid:** `₹6,640.00`)
+- **Updated:** `2026-12-29 19:05 IST` | **Macro Regime:** `NORMAL | VIX +2.59% | DXY +0.07% | USDINR ₹93.57`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹93,797.60`** (🔴 **Net P&L:** `-₹6,202.40` / `-6.20%` | **Fees Paid:** `₹6,640.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹93,737.60 | Net P&L: -₹6,262.40 (-6.26%) | Cash: ₹42,315.00 | Margin: ₹49,902.60
-+ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,561.00 -> Live ₹7,485.00 | P&L: +₹1,520.00
+- EQUITY  | ₹93,797.60 | Net P&L: -₹6,202.40 (-6.20%) | Cash: ₹42,315.00 | Margin: ₹49,902.60
++ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,561.00 -> Live ₹7,482.00 | P&L: +₹1,580.00
 ```
 
 ## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹49,902.60 | ₹7,561.00 | **₹7,485.00** | ₹7,527.21 | ₹7,471.82 / ₹7,394.54 | 🟢 **+₹1,520.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹49,902.60 | ₹7,561.00 | **₹7,482.00** | ₹7,527.21 | ₹7,471.82 / ₹7,394.54 | 🟢 **+₹1,580.00** |
 
 ## Recent Closed Trades (40)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
