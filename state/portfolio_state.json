@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-29",
   "market_close_ist": "2026-12-29 23:55 IST",
   "auto_squareoff_ist": "2026-12-29 23:40 IST",
-  "last_updated_ist": "2026-12-29 12:12 IST",
+  "last_updated_ist": "2026-12-29 12:14 IST",
   "starting_capital": 100000.0,
   "equity": 92367.6,
   "cash_inr": 92367.6,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 11.14,
   "wins": 14,
   "losses": 23,
-  "macro_regime": "NORMAL | VIX +4.12% | DXY +0.05% | USDINR \u20b993.62",
+  "macro_regime": "NORMAL | VIX +0.00% | DXY +0.00% | USDINR \u20b992.90",
   "shock_mode": false,
   "open_trades": [],
   "closed_trades": [
@@ -656,14 +656,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-28 22:22 IST",
-      "equity": 93840.52
-    },
-    {
-      "time_ist": "2026-12-28 22:23 IST",
-      "equity": 93801.52
-    },
-    {
       "time_ist": "2026-12-28 22:24 IST",
       "equity": 93821.52
     },
@@ -1134,13 +1126,17 @@
     {
       "time_ist": "2026-12-29 12:12 IST",
       "equity": 92367.6
+    },
+    {
+      "time_ist": "2026-12-29 12:13 IST",
+      "equity": 92367.6
+    },
+    {
+      "time_ist": "2026-12-29 12:14 IST",
+      "equity": 92367.6
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-28 21:03 IST",
-      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.8, 15m RSI 46.2)."
-    },
     {
       "time_ist": "2026-12-28 21:03 IST",
       "message": "SKIPPED [NATGASMINI]: Oversold (1H RSI 16.4, 15m RSI 17.3) \u2014 avoiding short-into-bounce trap."
@@ -1456,6 +1452,10 @@
     {
       "time_ist": "2026-12-29 12:10 IST",
       "message": "CAPITAL PROTECTED (\u20b992,367.60 100% Cash): Evaluated 3 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
+    },
+    {
+      "time_ist": "2026-12-29 12:13 IST",
+      "message": "CAPITAL PROTECTED (\u20b992,367.60 100% Cash): Evaluated 0 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     }
   ],
   "audit_as_booked_snapshot": {
