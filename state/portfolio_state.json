@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-29",
   "market_close_ist": "2026-12-29 23:55 IST",
   "auto_squareoff_ist": "2026-12-29 23:40 IST",
-  "last_updated_ist": "2026-12-29 23:45 IST",
+  "last_updated_ist": "2026-12-29 23:47 IST",
   "starting_capital": 100000.0,
   "equity": 94739.44,
   "cash_inr": 94739.44,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 11.14,
   "wins": 16,
   "losses": 24,
-  "macro_regime": "NORMAL | VIX +1.81% | DXY +0.32% | USDINR \u20b993.57",
+  "macro_regime": "NORMAL | VIX +2.59% | DXY +0.35% | USDINR \u20b993.57",
   "shock_mode": false,
   "open_trades": [],
   "closed_trades": [
@@ -736,14 +736,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-29 19:43 IST",
-      "equity": 93523.6
-    },
-    {
-      "time_ist": "2026-12-29 19:44 IST",
-      "equity": 93572.6
-    },
-    {
       "time_ist": "2026-12-29 19:45 IST",
       "equity": 93592.6
     },
@@ -1214,6 +1206,14 @@
     {
       "time_ist": "2026-12-29 23:45 IST",
       "equity": 94739.44
+    },
+    {
+      "time_ist": "2026-12-29 23:46 IST",
+      "equity": 94739.44
+    },
+    {
+      "time_ist": "2026-12-29 23:47 IST",
+      "equity": 94739.44
     }
   ],
   "decision_logs": [
@@ -1534,7 +1534,7 @@
       "message": "CLOSED [GOLDPETAL] SHORT x4 (EOD_2340_SQUARE_OFF) | Entry \u20b912,587.00 -> Exit \u20b912,468.00 | Net P&L: +\u20b9376.00"
     },
     {
-      "time_ist": "2026-12-29 23:44 IST",
+      "time_ist": "2026-12-29 23:47 IST",
       "message": "NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off)."
     }
   ],
