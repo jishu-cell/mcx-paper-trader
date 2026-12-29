@@ -8,25 +8,24 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-29 18:59 IST` | **Macro Regime:** `NORMAL | VIX +2.46% | DXY +0.09% | USDINR ₹93.57`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹94,109.60`** (🔴 **Net P&L:** `-₹5,890.40` / `-5.89%` | **Fees Paid:** `₹6,490.00`)
+- **Updated:** `2026-12-29 19:01 IST` | **Macro Regime:** `NORMAL | VIX +2.46% | DXY +0.08% | USDINR ₹93.57`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹93,817.60`** (🔴 **Net P&L:** `-₹6,182.40` / `-6.18%` | **Fees Paid:** `₹6,640.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹94,109.60 | Net P&L: -₹5,890.40 (-5.89%) | Cash: ₹33,401.64 | Margin: ₹58,965.96
-+ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,561.00 -> Live ₹7,479.00 | P&L: +₹1,640.00
-+ OPEN [GOLDPETAL] SHORT x6 | Entry ₹12,588.00 -> Live ₹12,571.00 | P&L: +₹102.00
+- EQUITY  | ₹93,817.60 | Net P&L: -₹6,182.40 (-6.18%) | Cash: ₹42,315.00 | Margin: ₹49,902.60
++ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,561.00 -> Live ₹7,481.00 | P&L: +₹1,600.00
 ```
 
-## Active Open Positions (2)
+## Active Open Positions (1)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹49,902.60 | ₹7,561.00 | **₹7,479.00** | ₹7,527.21 | ₹7,471.82 / ₹7,394.54 | 🟢 **+₹1,640.00** |
-| **GOLDPETAL** (`GOLD`) | SHORT (x6) | ₹9,063.36 | ₹12,588.00 | **₹12,571.00** | ₹12,588.00 | ₹12,495.36 / ₹12,415.07 | 🟢 **+₹102.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹49,902.60 | ₹7,561.00 | **₹7,481.00** | ₹7,527.21 | ₹7,471.82 / ₹7,394.54 | 🟢 **+₹1,600.00** |
 
-## Recent Closed Trades (39)
+## Recent Closed Trades (40)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
 | :--- | :--- | ---: | :--- | ---: | ---: | :--- |
+| **GOLDPETAL** | SHORT x6 | ₹12,588.00 → ₹12,588.00 | BREAKEVEN_TRAIL_STOP | ₹150.00 | 🔴 **-₹150.00** | 2026-12-29 19:01 IST |
 | **GOLDPETAL** | SHORT x9 | ₹12,561.00 → ₹12,646.08 | STOP_LOSS | ₹225.00 | 🔴 **-₹990.72** | 2026-12-29 12:02 IST |
 | **CRUDEOILM** | SHORT x1 | ₹7,534.00 → ₹7,492.22 | BREAKEVEN_TRAIL_STOP | ₹90.00 | 🟢 **+₹327.80** | 2026-12-29 10:04 IST |
 | **CRUDEOILM** | SHORT x2 | ₹7,529.00 → ₹7,502.00 | EOD_2340_SQUARE_OFF | ₹180.00 | 🟢 **+₹360.00** | 2026-12-25 23:40 IST |
@@ -46,10 +45,10 @@
 | **NATGASMINI** | SHORT x1 | ₹324.90 → ₹324.90 | BREAKEVEN_TRAIL_STOP | ₹80.00 | 🔴 **-₹80.00** | 2026-12-21 18:49 IST |
 | **NATGASMINI** | SHORT x1 | ₹332.20 → ₹330.70 | EOD_2340_SQUARE_OFF | ₹80.00 | 🟢 **+₹295.00** | 2026-12-18 23:40 IST |
 | **GOLDPETAL** | SHORT x6 | ₹12,661.00 → ₹12,587.00 | EOD_2340_SQUARE_OFF | ₹150.00 | 🟢 **+₹294.00** | 2026-12-18 23:40 IST |
-| **CRUDEOILM** | SHORT x1 | ₹7,450.00 → ₹7,509.60 | STOP_LOSS | ₹90.00 | 🔴 **-₹686.00** | 2026-12-18 21:03 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-29 18:56 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
+- **[2026-12-29 19:01 IST]** CLOSED [GOLDPETAL] SHORT x6 (BREAKEVEN_TRAIL_STOP) | Entry ₹12,588.00 -> Exit ₹12,588.00 | Net P&L: -₹150.00
+- **[2026-12-29 18:59 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
 - **[2026-12-29 18:44 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 33.9, 15m RSI 48.3).
 - **[2026-12-29 18:41 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 37.9, 15m RSI 54.5).
 - **[2026-12-29 18:38 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 38.2, 15m RSI 58.7).
@@ -68,4 +67,3 @@
 - **[2026-12-29 17:58 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 35.4, 15m RSI 52.8).
 - **[2026-12-29 17:55 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 37.5, 15m RSI 58.9).
 - **[2026-12-29 17:52 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 36.5, 15m RSI 56.9).
-- **[2026-12-29 17:48 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 36.9, 15m RSI 58.6).
