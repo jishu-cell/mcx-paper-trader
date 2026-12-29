@@ -8,21 +8,21 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-29 18:27 IST` | **Macro Regime:** `NORMAL | VIX +2.98% | DXY +0.06% | USDINR ₹93.57`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹93,763.60`** (🔴 **Net P&L:** `-₹6,236.40` / `-6.24%` | **Fees Paid:** `₹6,490.00`)
+- **Updated:** `2026-12-29 18:29 IST` | **Macro Regime:** `NORMAL | VIX +2.72% | DXY +0.06% | USDINR ₹93.57`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹93,999.60`** (🔴 **Net P&L:** `-₹6,000.40` / `-6.00%` | **Fees Paid:** `₹6,490.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹93,763.60 | Net P&L: -₹6,236.40 (-6.24%) | Cash: ₹33,401.64 | Margin: ₹58,965.96
-+ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,561.00 -> Live ₹7,499.00 | P&L: +₹1,240.00
-+ OPEN [GOLDPETAL] SHORT x6 | Entry ₹12,588.00 -> Live ₹12,562.00 | P&L: +₹156.00
+- EQUITY  | ₹93,999.60 | Net P&L: -₹6,000.40 (-6.00%) | Cash: ₹33,401.64 | Margin: ₹58,965.96
++ OPEN [CRUDEOILM] SHORT x2 | Entry ₹7,561.00 -> Live ₹7,486.00 | P&L: +₹1,500.00
++ OPEN [GOLDPETAL] SHORT x6 | Entry ₹12,588.00 -> Live ₹12,566.00 | P&L: +₹132.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹49,902.60 | ₹7,561.00 | **₹7,499.00** | ₹7,534.21 | ₹7,471.82 / ₹7,394.54 | 🟢 **+₹1,240.00** |
-| **GOLDPETAL** (`GOLD`) | SHORT (x6) | ₹9,063.36 | ₹12,588.00 | **₹12,562.00** | ₹12,649.76 | ₹12,495.36 / ₹12,415.07 | 🟢 **+₹156.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x2) | ₹49,902.60 | ₹7,561.00 | **₹7,486.00** | ₹7,534.21 | ₹7,471.82 / ₹7,394.54 | 🟢 **+₹1,500.00** |
+| **GOLDPETAL** (`GOLD`) | SHORT (x6) | ₹9,063.36 | ₹12,588.00 | **₹12,566.00** | ₹12,649.76 | ₹12,495.36 / ₹12,415.07 | 🟢 **+₹132.00** |
 
 ## Recent Closed Trades (39)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -49,6 +49,7 @@
 | **CRUDEOILM** | SHORT x1 | ₹7,450.00 → ₹7,509.60 | STOP_LOSS | ₹90.00 | 🔴 **-₹686.00** | 2026-12-18 21:03 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-29 18:28 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 36.7, 15m RSI 56.4).
 - **[2026-12-29 18:25 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 35.6, 15m RSI 53.4).
 - **[2026-12-29 18:22 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 35.2, 15m RSI 52.1).
 - **[2026-12-29 18:16 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 34.6, 15m RSI 50.2).
@@ -68,4 +69,3 @@
 - **[2026-12-29 17:11 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 31.1, 15m RSI 48.0).
 - **[2026-12-29 17:08 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 32.1, 15m RSI 50.3).
 - **[2026-12-29 17:07 IST]** RISK-FREE [CRUDEOILM] +1.15R reached -> SL shifted to Breakeven ₹7,561.00
-- **[2026-12-29 17:05 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 33.8, 15m RSI 54.9).
