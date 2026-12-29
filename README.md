@@ -8,21 +8,21 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-29 22:47 IST` | **Macro Regime:** `NORMAL | VIX +1.49% | DXY +0.29% | USDINR ₹93.57`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹94,943.44`** (🔴 **Net P&L:** `-₹5,056.56` / `-5.06%` | **Fees Paid:** `₹6,805.00`)
+- **Updated:** `2026-12-29 23:07 IST` | **Macro Regime:** `NORMAL | VIX +2.20% | DXY +0.27% | USDINR ₹93.57`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹94,791.44`** (🔴 **Net P&L:** `-₹5,208.56` / `-5.21%` | **Fees Paid:** `₹6,805.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹94,943.44 | Net P&L: -₹5,056.56 (-5.06%) | Cash: ₹62,220.38 | Margin: ₹30,993.06
-+ OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,561.00 -> Live ₹7,430.00 | P&L: +₹1,310.00
-+ OPEN [GOLDPETAL] SHORT x4 | Entry ₹12,587.00 -> Live ₹12,482.00 | P&L: +₹420.00
+- EQUITY  | ₹94,791.44 | Net P&L: -₹5,208.56 (-5.21%) | Cash: ₹62,220.38 | Margin: ₹30,993.06
++ OPEN [CRUDEOILM] SHORT x1 | Entry ₹7,561.00 -> Live ₹7,446.00 | P&L: +₹1,150.00
++ OPEN [GOLDPETAL] SHORT x4 | Entry ₹12,587.00 -> Live ₹12,480.00 | P&L: +₹428.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹24,951.30 | ₹7,561.00 | **₹7,430.00** | ₹7,485.21 | ₹7,471.82 / ₹7,394.54 | 🟢 **+₹1,310.00** |
-| **GOLDPETAL** (`GOLD`) | SHORT (x4) | ₹6,041.76 | ₹12,587.00 | **₹12,482.00** | ₹12,527.52 | ₹12,497.32 / ₹12,419.59 | 🟢 **+₹420.00** |
+| **CRUDEOILM** (`CRUDEOIL`) | SHORT (x1) | ₹24,951.30 | ₹7,561.00 | **₹7,446.00** | ₹7,481.21 | ₹7,471.82 / ₹7,394.54 | 🟢 **+₹1,150.00** |
+| **GOLDPETAL** (`GOLD`) | SHORT (x4) | ₹6,041.76 | ₹12,587.00 | **₹12,480.00** | ₹12,527.52 | ₹12,497.32 / ₹12,419.59 | 🟢 **+₹428.00** |
 
 ## Recent Closed Trades (42)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -49,7 +49,7 @@
 | **NATGASMINI** | SHORT x1 | ₹324.90 → ₹324.90 | BREAKEVEN_TRAIL_STOP | ₹80.00 | 🔴 **-₹80.00** | 2026-12-21 18:49 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-29 22:44 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
+- **[2026-12-29 23:07 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-29 22:13 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 43.9, 15m RSI 56.2).
 - **[2026-12-29 22:10 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 43.6, 15m RSI 55.8).
 - **[2026-12-29 22:07 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.5, 15m RSI 52.9).
