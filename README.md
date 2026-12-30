@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-30 10:34 IST` | **Macro Regime:** `NORMAL | VIX +0.78% | DXY -0.08% | USDINR ₹93.60`
+- **Updated:** `2026-12-30 10:36 IST` | **Macro Regime:** `NORMAL | VIX +0.78% | DXY -0.06% | USDINR ₹93.62`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹94,739.44`** (🔴 **Net P&L:** `-₹5,260.56` / `-5.26%` | **Fees Paid:** `₹6,995.00`)
 
 ## Live Green/Red P&L Ticker
@@ -46,6 +46,10 @@
 | **NATGASMINI** | SHORT x1 | ₹326.40 → ₹323.02 | BREAKEVEN_TRAIL_STOP | ₹80.00 | 🟢 **+₹765.00** | 2026-12-21 22:15 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-30 10:36 IST]** CAPITAL PROTECTED (₹94,739.44 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-30 10:36 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 49.9, 15m RSI 51.3).
+- **[2026-12-30 10:36 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 37.6, 15m RSI 56.7).
+- **[2026-12-30 10:36 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 24.2, 15m RSI 28.9) — avoiding short-into-bounce trap.
 - **[2026-12-30 10:32 IST]** CAPITAL PROTECTED (₹94,739.44 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-30 10:32 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.8, 15m RSI 53.2).
 - **[2026-12-30 10:32 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 38.0, 15m RSI 57.1).
@@ -62,7 +66,3 @@
 - **[2026-12-30 10:23 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.7, 15m RSI 54.1).
 - **[2026-12-30 10:23 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 30.9, 15m RSI 48.9).
 - **[2026-12-30 10:23 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 24.7, 15m RSI 31.0) — avoiding short-into-bounce trap.
-- **[2026-12-30 10:23 IST]** NEW MCX SESSION STARTED (2026-12-30 09:00 IST) — tracking 09:00-09:45 IST Opening Range.
-- **[2026-12-29 23:53 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
-- **[2026-12-29 23:40 IST]** CLOSED [GOLDPETAL] SHORT x4 (EOD_2340_SQUARE_OFF) | Entry ₹12,587.00 -> Exit ₹12,468.00 | Net P&L: +₹376.00
-- **[2026-12-29 23:40 IST]** CLOSED [CRUDEOILM] SHORT x1 (EOD_2340_SQUARE_OFF) | Entry ₹7,561.00 -> Exit ₹7,437.00 | Net P&L: +₹1,150.00
