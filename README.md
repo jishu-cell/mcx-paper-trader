@@ -8,21 +8,21 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-30 16:39 IST` | **Macro Regime:** `NORMAL | VIX +0.77% | DXY +0.09% | USDINR ₹93.67`
-- **Portfolio Value:** `₹1,00,000.00` → **`₹94,703.44`** (🔴 **Net P&L:** `-₹5,296.56` / `-5.30%` | **Fees Paid:** `₹6,995.00`)
+- **Updated:** `2026-12-30 16:41 IST` | **Macro Regime:** `NORMAL | VIX +0.77% | DXY +0.07% | USDINR ₹93.67`
+- **Portfolio Value:** `₹1,00,000.00` → **`₹94,721.44`** (🔴 **Net P&L:** `-₹5,278.56` / `-5.28%` | **Fees Paid:** `₹6,995.00`)
 
 ## Live Green/Red P&L Ticker
 ```diff
-- EQUITY  | ₹94,703.44 | Net P&L: -₹5,296.56 (-5.30%) | Cash: ₹33,316.10 | Margin: ₹61,423.34
+- EQUITY  | ₹94,721.44 | Net P&L: -₹5,278.56 (-5.28%) | Cash: ₹33,316.10 | Margin: ₹61,423.34
 + OPEN [NATGASMINI] SHORT x2 | Entry ₹276.70 -> Live ₹276.70 | P&L: ₹0.00
-- OPEN [GOLDPETAL] SHORT x18 | Entry ₹12,424.00 -> Live ₹12,426.00 | P&L: -₹36.00
+- OPEN [GOLDPETAL] SHORT x18 | Entry ₹12,424.00 -> Live ₹12,425.00 | P&L: -₹18.00
 ```
 
 ## Active Open Positions (2)
 | Contract | Side | Margin | Entry | Live Price | Stop-Loss | T1 / T2 | Unrealized P&L |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | **NATGASMINI** (`NATURALGAS`) | SHORT (x2) | ₹34,587.50 | ₹276.70 | **₹276.70** | ₹279.53 | ₹272.45 / ₹268.78 | 🟢 **₹0.00** |
-| **GOLDPETAL** (`GOLD`) | SHORT (x18) | ₹26,835.84 | ₹12,424.00 | **₹12,426.00** | ₹12,476.84 | ₹12,344.74 / ₹12,276.05 | 🔴 **-₹36.00** |
+| **GOLDPETAL** (`GOLD`) | SHORT (x18) | ₹26,835.84 | ₹12,424.00 | **₹12,425.00** | ₹12,476.84 | ₹12,344.74 / ₹12,276.05 | 🔴 **-₹18.00** |
 
 ## Recent Closed Trades (44)
 | Contract | Side | Entry → Exit | Exit Reason | Fees | Net P&L | Closed At |
@@ -49,6 +49,7 @@
 | **NATGASMINI** | SHORT x1 | ₹326.40 → ₹323.02 | BREAKEVEN_TRAIL_STOP | ₹80.00 | 🟢 **+₹765.00** | 2026-12-21 22:15 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-30 16:41 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 23.3, 15m RSI 33.5) — avoiding short-into-bounce trap.
 - **[2026-12-30 16:38 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 22.9, 15m RSI 33.1) — avoiding short-into-bounce trap.
 - **[2026-12-30 16:35 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 21.9, 15m RSI 32.0) — avoiding short-into-bounce trap.
 - **[2026-12-30 16:32 IST]** OPENED [GOLDPETAL] SHORT x18 @ ₹12,424.00 | Margin ₹26,836 | SL ₹12,476.84 | T1 ₹12,344.74 | T2 ₹12,276.05
@@ -68,4 +69,3 @@
 - **[2026-12-30 15:45 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 36.4, 15m RSI 39.4).
 - **[2026-12-30 15:45 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 24.2, 15m RSI 29.9) — avoiding short-into-bounce trap.
 - **[2026-12-30 14:33 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.1, 15m RSI 47.6).
-- **[2026-12-30 14:33 IST]** SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 32.8, 15m RSI 50.8).
