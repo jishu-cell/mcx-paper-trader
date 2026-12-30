@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-30",
   "market_close_ist": "2026-12-30 23:55 IST",
   "auto_squareoff_ist": "2026-12-30 23:40 IST",
-  "last_updated_ist": "2026-12-30 11:18 IST",
+  "last_updated_ist": "2026-12-30 11:20 IST",
   "starting_capital": 100000.0,
   "equity": 94739.44,
   "cash_inr": 60151.94,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 11.14,
   "wins": 16,
   "losses": 24,
-  "macro_regime": "NORMAL | VIX +0.78% | DXY -0.04% | USDINR \u20b993.64",
+  "macro_regime": "NORMAL | VIX +0.78% | DXY -0.04% | USDINR \u20b993.66",
   "shock_mode": false,
   "open_trades": [
     {
@@ -764,14 +764,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-29 22:39 IST",
-      "equity": 94687.44
-    },
-    {
-      "time_ist": "2026-12-29 22:40 IST",
-      "equity": 94719.44
-    },
-    {
       "time_ist": "2026-12-29 22:41 IST",
       "equity": 94765.44
     },
@@ -1242,17 +1234,17 @@
     {
       "time_ist": "2026-12-30 11:18 IST",
       "equity": 94739.44
+    },
+    {
+      "time_ist": "2026-12-30 11:19 IST",
+      "equity": 94739.44
+    },
+    {
+      "time_ist": "2026-12-30 11:20 IST",
+      "equity": 94739.44
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-29 22:04 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 42.9, 15m RSI 54.3)."
-    },
-    {
-      "time_ist": "2026-12-29 22:07 IST",
-      "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.5, 15m RSI 52.9)."
-    },
     {
       "time_ist": "2026-12-29 22:10 IST",
       "message": "SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 43.6, 15m RSI 55.8)."
@@ -1564,6 +1556,14 @@
     {
       "time_ist": "2026-12-30 11:16 IST",
       "message": "OPENED [NATGASMINI] SHORT x2 @ \u20b9276.70 | Margin \u20b934,588 | SL \u20b9279.53 | T1 \u20b9272.45 | T2 \u20b9268.78"
+    },
+    {
+      "time_ist": "2026-12-30 11:19 IST",
+      "message": "SKIPPED [CRUDEOILM]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 27.3, 15m RSI 38.2)."
+    },
+    {
+      "time_ist": "2026-12-30 11:19 IST",
+      "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 48.2, 15m RSI 67.2)."
     }
   ],
   "audit_as_booked_snapshot": {
