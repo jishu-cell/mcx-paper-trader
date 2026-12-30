@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-30 10:25 IST` | **Macro Regime:** `NORMAL | VIX +0.78% | DXY -0.03% | USDINR ₹93.67`
+- **Updated:** `2026-12-30 10:27 IST` | **Macro Regime:** `NORMAL | VIX +0.78% | DXY -0.02% | USDINR ₹93.66`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹94,739.44`** (🔴 **Net P&L:** `-₹5,260.56` / `-5.26%` | **Fees Paid:** `₹6,995.00`)
 
 ## Live Green/Red P&L Ticker
@@ -46,6 +46,10 @@
 | **NATGASMINI** | SHORT x1 | ₹326.40 → ₹323.02 | BREAKEVEN_TRAIL_STOP | ₹80.00 | 🟢 **+₹765.00** | 2026-12-21 22:15 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-30 10:26 IST]** CAPITAL PROTECTED (₹94,739.44 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2026-12-30 10:26 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 51.1, 15m RSI 53.9).
+- **[2026-12-30 10:26 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 31.7, 15m RSI 50.9).
+- **[2026-12-30 10:26 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 24.8, 15m RSI 31.2) — avoiding short-into-bounce trap.
 - **[2026-12-30 10:23 IST]** CAPITAL PROTECTED (₹94,739.44 100% Cash): Evaluated 3 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2026-12-30 10:23 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 50.7, 15m RSI 54.1).
 - **[2026-12-30 10:23 IST]** SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 30.9, 15m RSI 48.9).
@@ -62,7 +66,3 @@
 - **[2026-12-29 22:01 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 42.1, 15m RSI 53.8).
 - **[2026-12-29 21:58 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 42.4, 15m RSI 54.3).
 - **[2026-12-29 21:55 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 42.0, 15m RSI 53.6).
-- **[2026-12-29 21:55 IST]** TRAIL ARMED [CRUDEOILM] reached T1 ₹7,471.82 -> SL moved to Breakeven ₹7,561.00
-- **[2026-12-29 21:55 IST]** CLOSED [CRUDEOILM] SHORT x1 (T1_PARTIAL_1.5R) | Entry ₹7,561.00 -> Exit ₹7,471.82 | Net P&L: +₹801.80
-- **[2026-12-29 21:24 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 41.8, 15m RSI 54.4).
-- **[2026-12-29 21:21 IST]** SKIPPED [NATGASMINI]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 42.4, 15m RSI 55.4).
