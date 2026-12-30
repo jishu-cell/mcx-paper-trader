@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-30 19:11 IST` | **Macro Regime:** `NORMAL | VIX +0.00% | DXY +0.15% | USDINR ₹93.67`
+- **Updated:** `2026-12-30 19:13 IST` | **Macro Regime:** `NORMAL | VIX +0.32% | DXY +0.13% | USDINR ₹93.67`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹95,225.44`** (🔴 **Net P&L:** `-₹4,774.56` / `-4.77%` | **Fees Paid:** `₹6,995.00`)
 
 ## Live Green/Red P&L Ticker
@@ -49,7 +49,7 @@
 | **NATGASMINI** | SHORT x1 | ₹326.40 → ₹323.02 | BREAKEVEN_TRAIL_STOP | ₹80.00 | 🟢 **+₹765.00** | 2026-12-21 22:15 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-30 19:09 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
+- **[2026-12-30 19:12 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
 - **[2026-12-30 18:44 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 23.4, 15m RSI 35.2) — avoiding short-into-bounce trap.
 - **[2026-12-30 18:41 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 23.5, 15m RSI 35.2) — avoiding short-into-bounce trap.
 - **[2026-12-30 18:38 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 19.6, 15m RSI 29.4) — avoiding short-into-bounce trap.
