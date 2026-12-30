@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-30 21:34 IST` | **Macro Regime:** `NORMAL | VIX +3.22% | DXY +0.00% | USDINR ₹93.67`
+- **Updated:** `2026-12-30 21:36 IST` | **Macro Regime:** `NORMAL | VIX +3.02% | DXY +0.00% | USDINR ₹93.67`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹94,885.36`** (🔴 **Net P&L:** `-₹5,114.64` / `-5.11%` | **Fees Paid:** `₹7,445.00`)
 
 ## Live Green/Red P&L Ticker
@@ -49,6 +49,7 @@
 | **GOLDPETAL** | SHORT x10 | ₹12,558.00 → ₹12,492.00 | EOD_2340_SQUARE_OFF | ₹250.00 | 🟢 **+₹410.00** | 2026-12-21 23:40 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-30 21:35 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 26.3, 15m RSI 39.8) — avoiding short-into-bounce trap.
 - **[2026-12-30 21:32 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 28.6, 15m RSI 43.2) — avoiding short-into-bounce trap.
 - **[2026-12-30 21:29 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 28.8, 15m RSI 44.0) — avoiding short-into-bounce trap.
 - **[2026-12-30 21:26 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 28.2, 15m RSI 42.4) — avoiding short-into-bounce trap.
@@ -68,4 +69,3 @@
 - **[2026-12-30 19:47 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 29.2, 15m RSI 44.0) — avoiding short-into-bounce trap.
 - **[2026-12-30 19:44 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 29.4, 15m RSI 44.6) — avoiding short-into-bounce trap.
 - **[2026-12-30 19:41 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 28.4, 15m RSI 42.4) — avoiding short-into-bounce trap.
-- **[2026-12-30 19:37 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 27.4, 15m RSI 42.3) — avoiding short-into-bounce trap.
