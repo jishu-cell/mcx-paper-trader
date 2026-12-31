@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-31 16:48 IST` | **Macro Regime:** `NORMAL | VIX +4.99% | DXY +0.02% | USDINR ₹93.46`
+- **Updated:** `2026-12-31 17:06 IST` | **Macro Regime:** `NORMAL | VIX +4.93% | DXY +0.01% | USDINR ₹93.46`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹92,944.47`** (🔴 **Net P&L:** `-₹7,055.53` / `-7.06%` | **Fees Paid:** `₹7,870.00`)
 
 ## Live Green/Red P&L Ticker
