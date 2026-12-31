@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-31 23:43 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +14.74% | DXY +0.38% | USDINR ₹93.58`
+- **Updated:** `2026-12-31 23:46 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +13.91% | DXY +0.37% | USDINR ₹93.58`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹92,784.47`** (🔴 **Net P&L:** `-₹7,215.53` / `-7.22%` | **Fees Paid:** `₹8,030.00`)
 
 ## Live Green/Red P&L Ticker
@@ -46,7 +46,7 @@
 | **CRUDEOILM** | LONG x1 | ₹7,661.00 → ₹7,808.92 | T2_TARGET_2.8R | ₹90.00 | 🟢 **+₹1,389.20** | 2026-12-22 18:30 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-31 23:41 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
+- **[2026-12-31 23:44 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-31 23:40 IST]** CLOSED [NATGASMINI] SHORT x2 (EOD_2340_SQUARE_OFF) | Entry ₹276.70 -> Exit ₹276.70 | Net P&L: -₹160.00
 - **[2026-12-31 23:38 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-31 19:11 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
