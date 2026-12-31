@@ -3,7 +3,7 @@
   "session_date_ist": "2026-12-31",
   "market_close_ist": "2026-12-31 23:55 IST",
   "auto_squareoff_ist": "2026-12-31 23:40 IST",
-  "last_updated_ist": "2026-12-31 18:42 IST",
+  "last_updated_ist": "2026-12-31 20:35 IST",
   "starting_capital": 100000.0,
   "equity": 92944.47,
   "cash_inr": 58356.97,
@@ -15,7 +15,7 @@
   "max_drawdown_pct": 11.14,
   "wins": 16,
   "losses": 26,
-  "macro_regime": "SHOCK_VOLATILITY | VIX +7.31% | DXY +0.03% | USDINR \u20b993.46",
+  "macro_regime": "SHOCK_VOLATILITY | VIX +7.02% | DXY +0.18% | USDINR \u20b993.46",
   "shock_mode": true,
   "open_trades": [
     {
@@ -796,18 +796,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2026-12-31 15:24 IST",
-      "equity": 92944.47
-    },
-    {
-      "time_ist": "2026-12-31 15:25 IST",
-      "equity": 92944.47
-    },
-    {
-      "time_ist": "2026-12-31 15:26 IST",
-      "equity": 92944.47
-    },
-    {
       "time_ist": "2026-12-31 15:27 IST",
       "equity": 92944.47
     },
@@ -1274,13 +1262,21 @@
     {
       "time_ist": "2026-12-31 18:42 IST",
       "equity": 92944.47
+    },
+    {
+      "time_ist": "2026-12-31 18:43 IST",
+      "equity": 92944.47
+    },
+    {
+      "time_ist": "2026-12-31 19:11 IST",
+      "equity": 92944.47
+    },
+    {
+      "time_ist": "2026-12-31 20:35 IST",
+      "equity": 92944.47
     }
   ],
   "decision_logs": [
-    {
-      "time_ist": "2026-12-30 15:54 IST",
-      "message": "SKIPPED [CRUDEOILM]: Oversold (1H RSI 25.3, 15m RSI 31.9) \u2014 avoiding short-into-bounce trap."
-    },
     {
       "time_ist": "2026-12-30 15:54 IST",
       "message": "SKIPPED [GOLDPETAL]: No clean ORB + 1H/1D EMA20 alignment (1H RSI 36.1, 15m RSI 42.5)."
@@ -1596,6 +1592,10 @@
     {
       "time_ist": "2026-12-31 10:40 IST",
       "message": "NEW MCX SESSION STARTED (2026-12-31 09:00 IST) \u2014 tracking 09:00-09:45 IST Opening Range."
+    },
+    {
+      "time_ist": "2026-12-31 19:11 IST",
+      "message": "WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) \u2014 waiting for spike to settle."
     }
   ],
   "audit_as_booked_snapshot": {

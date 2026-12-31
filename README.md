@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-31 18:42 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +7.31% | DXY +0.03% | USDINR ₹93.46`
+- **Updated:** `2026-12-31 20:35 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +7.02% | DXY +0.18% | USDINR ₹93.46`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹92,944.47`** (🔴 **Net P&L:** `-₹7,055.53` / `-7.06%` | **Fees Paid:** `₹7,870.00`)
 
 ## Live Green/Red P&L Ticker
@@ -47,6 +47,7 @@
 | **NATGASMINI** | SHORT x1 | ₹323.30 → ₹324.40 | EOD_2340_SQUARE_OFF | ₹80.00 | 🔴 **-₹355.00** | 2026-12-21 23:40 IST |
 
 ## Risk Manager & Decision Log
+- **[2026-12-31 19:11 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
 - **[2026-12-31 10:40 IST]** NEW MCX SESSION STARTED (2026-12-31 09:00 IST) — tracking 09:00-09:45 IST Opening Range.
 - **[2026-12-31 10:40 IST]** CLOSED [GOLDPETAL] SHORT x17 (STOP_LOSS) | Entry ₹12,444.00 -> Exit ₹12,500.17 | Net P&L: -₹1,379.89
 - **[2026-12-30 22:45 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
@@ -66,4 +67,3 @@
 - **[2026-12-30 21:10 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 27.3, 15m RSI 41.6) — avoiding short-into-bounce trap.
 - **[2026-12-30 21:07 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 28.4, 15m RSI 42.4) — avoiding short-into-bounce trap.
 - **[2026-12-30 21:01 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 27.6, 15m RSI 41.2) — avoiding short-into-bounce trap.
-- **[2026-12-30 20:21 IST]** SKIPPED [CRUDEOILM]: Oversold (1H RSI 25.8, 15m RSI 37.6) — avoiding short-into-bounce trap.
