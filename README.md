@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2026-12-31 23:12 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +10.82% | DXY +0.36% | USDINR ₹93.58`
+- **Updated:** `2026-12-31 23:14 IST` | **Macro Regime:** `SHOCK_VOLATILITY | VIX +11.06% | DXY +0.37% | USDINR ₹93.58`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹92,944.47`** (🔴 **Net P&L:** `-₹7,055.53` / `-7.06%` | **Fees Paid:** `₹7,870.00`)
 
 ## Live Green/Red P&L Ticker
@@ -47,7 +47,7 @@
 | **NATGASMINI** | SHORT x1 | ₹323.30 → ₹324.40 | EOD_2340_SQUARE_OFF | ₹80.00 | 🔴 **-₹355.00** | 2026-12-21 23:40 IST |
 
 ## Risk Manager & Decision Log
-- **[2026-12-31 23:10 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
+- **[2026-12-31 23:13 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-31 19:11 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
 - **[2026-12-31 10:40 IST]** NEW MCX SESSION STARTED (2026-12-31 09:00 IST) — tracking 09:00-09:45 IST Opening Range.
 - **[2026-12-31 10:40 IST]** CLOSED [GOLDPETAL] SHORT x17 (STOP_LOSS) | Entry ₹12,444.00 -> Exit ₹12,500.17 | Net P&L: -₹1,379.89
