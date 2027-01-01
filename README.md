@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2027-01-01 18:08 IST` | **Macro Regime:** `NORMAL | VIX +5.17% | DXY +0.42% | USDINR ₹93.56`
+- **Updated:** `2027-01-01 18:34 IST` | **Macro Regime:** `NORMAL | VIX +5.17% | DXY +0.42% | USDINR ₹93.56`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹92,784.47`** (🔴 **Net P&L:** `-₹7,215.53` / `-7.22%` | **Fees Paid:** `₹8,030.00`)
 
 ## Live Green/Red P&L Ticker
@@ -46,7 +46,7 @@
 | **CRUDEOILM** | LONG x1 | ₹7,661.00 → ₹7,808.92 | T2_TARGET_2.8R | ₹90.00 | 🟢 **+₹1,389.20** | 2026-12-22 18:30 IST |
 
 ## Risk Manager & Decision Log
-- **[2027-01-01 18:07 IST]** CAPITAL PROTECTED (₹92,784.47 100% Cash): Evaluated 0 contracts — none passed strict Anti-Chase & Risk filters right now.
+- **[2027-01-01 18:34 IST]** CAPITAL PROTECTED (₹92,784.47 100% Cash): Evaluated 0 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2027-01-01 09:00 IST]** NEW MCX SESSION STARTED (2027-01-01 09:00 IST) — tracking 09:00-09:45 IST Opening Range.
 - **[2026-12-31 23:53 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
 - **[2026-12-31 23:40 IST]** CLOSED [NATGASMINI] SHORT x2 (EOD_2340_SQUARE_OFF) | Entry ₹276.70 -> Exit ₹276.70 | Net P&L: -₹160.00
