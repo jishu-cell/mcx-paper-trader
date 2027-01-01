@@ -3,7 +3,7 @@
   "session_date_ist": "2027-01-01",
   "market_close_ist": "2027-01-01 23:55 IST",
   "auto_squareoff_ist": "2027-01-01 23:40 IST",
-  "last_updated_ist": "2027-01-01 20:11 IST",
+  "last_updated_ist": "2027-01-01 20:13 IST",
   "starting_capital": 100000.0,
   "equity": 92784.47,
   "cash_inr": 92784.47,
@@ -784,14 +784,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2027-01-01 16:51 IST",
-      "equity": 92784.47
-    },
-    {
-      "time_ist": "2027-01-01 16:52 IST",
-      "equity": 92784.47
-    },
-    {
       "time_ist": "2027-01-01 16:53 IST",
       "equity": 92784.47
     },
@@ -1262,6 +1254,14 @@
     {
       "time_ist": "2027-01-01 20:11 IST",
       "equity": 92784.47
+    },
+    {
+      "time_ist": "2027-01-01 20:12 IST",
+      "equity": 92784.47
+    },
+    {
+      "time_ist": "2027-01-01 20:13 IST",
+      "equity": 92784.47
     }
   ],
   "decision_logs": [
@@ -1582,7 +1582,7 @@
       "message": "WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) \u2014 waiting for spike to settle."
     },
     {
-      "time_ist": "2027-01-01 20:09 IST",
+      "time_ist": "2027-01-01 20:12 IST",
       "message": "CAPITAL PROTECTED (\u20b992,784.47 100% Cash): Evaluated 0 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     }
   ],
