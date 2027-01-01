@@ -8,7 +8,7 @@
 
 ![Portfolio Equity Curve](./reports/equity_chart.svg)
 
-- **Updated:** `2027-01-01 18:54 IST` | **Macro Regime:** `NORMAL | VIX +5.17% | DXY +0.42% | USDINR ₹93.56`
+- **Updated:** `2027-01-01 18:56 IST` | **Macro Regime:** `NORMAL | VIX +5.17% | DXY +0.42% | USDINR ₹93.56`
 - **Portfolio Value:** `₹1,00,000.00` → **`₹92,784.47`** (🔴 **Net P&L:** `-₹7,215.53` / `-7.22%` | **Fees Paid:** `₹8,030.00`)
 
 ## Live Green/Red P&L Ticker
@@ -46,7 +46,7 @@
 | **CRUDEOILM** | LONG x1 | ₹7,661.00 → ₹7,808.92 | T2_TARGET_2.8R | ₹90.00 | 🟢 **+₹1,389.20** | 2026-12-22 18:30 IST |
 
 ## Risk Manager & Decision Log
-- **[2027-01-01 18:52 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
+- **[2027-01-01 18:55 IST]** WAIT (EVENT BLACKOUT): High-impact US macro / NFP window (18:45-19:15 IST) — waiting for spike to settle.
 - **[2027-01-01 18:43 IST]** CAPITAL PROTECTED (₹92,784.47 100% Cash): Evaluated 0 contracts — none passed strict Anti-Chase & Risk filters right now.
 - **[2027-01-01 09:00 IST]** NEW MCX SESSION STARTED (2027-01-01 09:00 IST) — tracking 09:00-09:45 IST Opening Range.
 - **[2026-12-31 23:53 IST]** NO NEW ENTRY: Past 22:30 IST cutoff (avoiding late-session illiquidity before 23:40 square-off).
