@@ -3,7 +3,7 @@
   "session_date_ist": "2027-01-01",
   "market_close_ist": "2027-01-01 23:55 IST",
   "auto_squareoff_ist": "2027-01-01 23:40 IST",
-  "last_updated_ist": "2027-01-01 11:44 IST",
+  "last_updated_ist": "2027-01-01 14:38 IST",
   "starting_capital": 100000.0,
   "equity": 92784.47,
   "cash_inr": 92784.47,
@@ -784,22 +784,6 @@
   ],
   "equity_history": [
     {
-      "time_ist": "2027-01-01 09:41 IST",
-      "equity": 92784.47
-    },
-    {
-      "time_ist": "2027-01-01 09:42 IST",
-      "equity": 92784.47
-    },
-    {
-      "time_ist": "2027-01-01 09:43 IST",
-      "equity": 92784.47
-    },
-    {
-      "time_ist": "2027-01-01 09:44 IST",
-      "equity": 92784.47
-    },
-    {
       "time_ist": "2027-01-01 09:45 IST",
       "equity": 92784.47
     },
@@ -1262,6 +1246,22 @@
     {
       "time_ist": "2027-01-01 11:44 IST",
       "equity": 92784.47
+    },
+    {
+      "time_ist": "2027-01-01 11:45 IST",
+      "equity": 92784.47
+    },
+    {
+      "time_ist": "2027-01-01 11:46 IST",
+      "equity": 92784.47
+    },
+    {
+      "time_ist": "2027-01-01 14:37 IST",
+      "equity": 92784.47
+    },
+    {
+      "time_ist": "2027-01-01 14:38 IST",
+      "equity": 92784.47
     }
   ],
   "decision_logs": [
@@ -1582,7 +1582,7 @@
       "message": "NEW MCX SESSION STARTED (2027-01-01 09:00 IST) \u2014 tracking 09:00-09:45 IST Opening Range."
     },
     {
-      "time_ist": "2027-01-01 11:43 IST",
+      "time_ist": "2027-01-01 14:37 IST",
       "message": "CAPITAL PROTECTED (\u20b992,784.47 100% Cash): Evaluated 0 contracts \u2014 none passed strict Anti-Chase & Risk filters right now."
     }
   ],
